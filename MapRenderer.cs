@@ -1,3 +1,5 @@
+#nullable disable
+
 using System;
 using System.Drawing;
 using System.Windows.Forms;
@@ -27,8 +29,8 @@ namespace MapRendererApp
         public MapRenderer()
         {
             this.DoubleBuffered = true;
-            this.Paint += MapRenderer_Paint;
-            this.MouseMove += MapRenderer_MouseMove;
+            this.Paint += (object? sender, PaintEventArgs e) => MapRenderer_Paint(sender, e);
+            this.MouseMove += (object? sender, MouseEventArgs e) => MapRenderer_MouseMove(sender, e);
         }
 
         private void MapRenderer_Paint(object sender, PaintEventArgs e)
