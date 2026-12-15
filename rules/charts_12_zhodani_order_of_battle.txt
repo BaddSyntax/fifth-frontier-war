@@ -1,0 +1,104 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 27 (header "ZHODANI ORDER OF BATTLE CHART" left, "FIFTH FRONTIER WAR" right; no printed page number)
+CHART: ZHODANI ORDER OF BATTLE CHART (also covers Ine Givar Guerrillas, Sword Worlds Forces, Vargr Forces)
+
+Ine Givar Guerrillas
+The Zhodani player places the ten guerrilla units before any other units are deployed. At
+least three must be placed on Efate (hex 2108), and at least one must be placed on Ruie
+(hex 2213). The remaining six may be placed on any Imperial controlled worlds that have
+defense battalion factors and are not interdicted; they may be placed singly or in groups.
+
+[EDITOR'S NOTE - not printed text: Efate is in hex 2109 on the map, not 2108 (Consolidated Errata A, Required Placements 1).]
+
+Zhodani Forces
+Zhodani forces (with the exception of their guerrilla troops) are placed following
+Imperial deployment. Unless a specific unit is indicated (for example, the Fulacin
+battalion), units are selected at random by type from the available counters. The Sword
+Worlds admiral serving with the Zhodani is selected at random from the Sword Worlds
+admirals.
+Forces Available Initially:
+   7x (all) named colonial squadrons.
+   9x (all) numbered colonial squadrons.
+   8x (all) named colonial troops.
+   8x (all) numbered colonial troops.
+  23x regular battle squadrons.
+  14x regular cruiser squadrons.
+   2x regular tanker squadrons.
+   6x regular assault carrier squadrons.
+   6x regular scout squadrons.
+   7x 5C-factor troops.
+  10x 1C-factor troops.
+  16x 20-factor troops.
+   2x 10-factor troops.
+   2x 5-factor troops.
+   7x fleets.
+   7x admirals (one must be the Provincial Governor).
+   1x Sword Worlds admiral.
+   1x 1-factor troop (Fulacin battalion).
+
+[EDITOR'S NOTE - not printed text: Fifth Frontier War Consolidated Errata (11-Mar-2011), see errata_consolidated_2011.txt, item B.1-2: "In the first four listings, the words squadrons
+ and troops should be interchanged." and "There are seven named and nine numbered colonial troops. There are
+ eight named and eight numbered colonial squadrons." Corrected first four lines therefore read:
+   7x (all) named colonial troops.     9x (all) numbered colonial troops.
+   8x (all) named colonial squadrons.  8x (all) numbered colonial squadrons.
+ CAUTION: this correction does NOT fully match the printed countersheets. The counters are 7 named + 9 numbered
+ colonial SQUADRONS (exactly as this chart prints them) and 7 named + 9 numbered colonial TROOPS (as the errata
+ says). The errata's "8 named + 8 numbered squadrons" has no counter support. Note one numbered troop (476,
+ 20-13) is printed in the named-troop row; counted with them it gives this chart's original 8 + 8. Safest
+ reading: squadrons 7 named + 9 numbered (as printed); troops = the 16 counters as printed. See counters_90.]
+Named colonial units are placed in their correspondingly named locations. Troop units are
+placed on world boxes; squadrons are placed in system hexes. Numbered colonial units may be
+placed anywhere a named colonial unit may be placed. The Zhodani Fulacin battalion uses the
+secret base rule. The provincial governor must be placed at Cronor (hex 0708).
+All other Zhodani forces are placed in any system within Zhodani territory. Troops may be
+placed on worlds or embarked on squadrons. Squadrons must be placed in systems. Fleets may
+be formed from accumulations of squadrons. Admirals may be placed with any squadrons.
+Reinforcements: Reinforcements become available on turns 10 and 20; they are placed in the
+reinforcements box during the reinforcements step of the appropriate turn.
+
+Zhodani Reinforcements
+On Turn 10                    | On Turn 20
+13x battle squadrons.         | 10x battle squadrons.
+ 7x cruiser squadrons.        |  7x cruiser squadrons.
+ 1x assault carrier squadron. |  1x assault carrier squadron.
+ 1x 5C-factor troop.          |  1x 5C-factor troop.
+ 1x 1C-factor troop.          |  1x 1C-factor troop.
+ 1x 20-factor troop.          |  1x 20-factor troop.
+ 1x 10-factor troop.          |  1x 10-factor troop.
+ 1x 5-factor troop.           |  3x fleets.
+ 4x fleets.                   |  3x admirals.
+ 4x admirals.                 |
+(The redux scan shows a stray speck before "1x 20-factor troop." in the Turn 10 column;
+ the second-edition scan is clean - it is not part of the text.)
+
+Zhodani Replacements (Rule 6)
+type     | Initial | Turn 10 | Turn 20 | Turn 40+
+squadron | 30      | 15      | 15      | 2
+troop    | 10      | 5       | 5       | 1
+(The "type" column has no printed heading; row labels are "squadron" and "troop".)
+
+Sword Worlds Forces
+Sword Worlds forces are deployed at the same time as Zhodani forces. They must be placed in
+Sword Worlds systems.
+Forces Available Initially:
+  2x battle squadrons.   | 1x 10-factor troop.
+  1x cruiser squadron.   | 2x fleets.
+  1x tanker squadron.    | 2x admirals.
+Reinforcements: Reinforcements include all remaining Sword Worlds forces. They are placed in
+the Sword Worlds forces box and may be brought into play at any time during the game when
+organized into fleets.
+  4x battle squadrons.          | 4x cruiser squadrons.
+  2x assault carrier squadrons. | 5x 1C-factor troops.
+  1x 50-factor troop.           | 1x 10-factor troop.
+Replacements: There are no replacements for the Sword Worlds forces.
+
+Vargr Forces
+Vargr forces are deployed at the same time as the Zhodani forces. They must be placed in
+Vargr systems.
+Forces Available Initially:
+  2x battle squadrons.          | 1x 5C-factor troop.
+  3x cruiser squadrons.         | 3x 1C-factor troops.
+  1x tanker squadron.           | 4x 20-factor troops.
+  1x assault carrier squadron.  | 2x fleets.
+                                | 2x admirals.
+Reinforcements and Replacements: There are no reinforcements or replacements for the Vargr
+forces.

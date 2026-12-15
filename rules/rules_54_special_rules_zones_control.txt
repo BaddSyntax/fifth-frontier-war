@@ -1,0 +1,16 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 15 (printed page(s) 14)
+SECTION: 5. SPECIAL RULES - Travel Zones; Control; Surrender; Special Situations
+
+5. SPECIAL RULES
+
+Travel Zones: Amber zones are shown on the stellar display solely for background information; they have no effect on play. Red zones designate worlds that are normally interdicted to Imperial forces. Imperial squadrons may jump to an interdicted system. However, Imperial troops and admirals may not be landed on the world and Imperial squadrons may not use the world's starport or ocean (if any) until after a unit of the Zhodani player enters the system. Once this occurs, Imperial forces may operate on the world for the rest of the game. Imperial forces may use the system's gas giant (if any) freely.
+
+Control: At the start of the game, the Zhodani player controls the worlds within the Zhodani, Sword Worlds, and Vargr borders; the Imperial player controls the worlds within the borders of the Imperium; and the worlds outside these borders are controlled by neither player. Special exceptions to the preceding are discussed below. Control is important for the use of oceans, starports, and bases for refuelling.
+
+A player gains control of a world by destroying all enemy squadrons and SDBs in the system and all enemy troops and defense battalions on the world. To maintain control, the world must be garrisonned by troops. The strength of the garrison must equal at least 1% of the full strength defense battalion factor of the world. For example, the Zhodani player must have at least 15 factors of troops to garrison Regina (hex 2314). If the garrison is understrength, control of the world reverts to its original owner. If the world has no defense battalion factor, then a troop unit of any strength is sufficient to garrison the world.
+
+Surrender: A world with no atmosphere will surrender to the enemy under certain conditions. Such a world surrenders when there is at least one enemy squadron in the system with an attack factor (not bombardment factor) greater than 0 and there are no friendly squadrons or active SDBs in the system. When a world surrenders, its defense battalions and all friendly troop units on the world are disarmed; thus, treat such units as taking 100% losses upon the world's surrender. A surrendered world must be garrisonned, or control reverts to the original owner. It may be garrisonned as described above, or the garrison may consist of any squadron with an attack factor greater than 0 remaining in the system.
+
+Special Situations: Esalin (hex 1408) is a co-dominium between the Zhodani Consulate and the Imperium, having settlers from both states. Both sides thus have forces starting the game on Esalin. Esalin is considered to be controlled by neither player until the standard conditions of control are met by a player. Once controlled, a garrison is required to maintain control. If the garrison is not maintained, then Esalin is again considered to be controlled by neither player.
+
+Quar (hex 1212) and Zircon (hex 1514) are outside the Imperium but contain Imperial bases. For game purposes, consider these worlds to be controlled by the Imperium.

@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 23 (landscape; header "IMPERIAL FLEET COMPOSITION CHART" left, "FIFTH FRONTIER WAR" right; no printed page number)
+CHART: IMPERIAL FLEET COMPOSITION CHART (with COUNTER COLOR CODES)
+
+== WHAT THE CHART IS ==
+A player-aid sheet: a grid of large empty rectangular holding boxes, one per Imperial
+fleet. Each box shows only a printed fleet counter (top-left corner of the box); the rest
+of the box is blank space for placing that fleet's squadron counters. The chart itself
+lists NO squadrons, numbers or factors - only the fleet names below.
+Printing: monochrome. Black grid lines, black text; each fleet counter is a small square
+with a black outline, a black round sun-burst (fleet) symbol and black text beneath it.
+The redux scan is on plain cream/white paper. (The second-edition scan of the same chart
+is printed on PINK paper, rotated 90 degrees; contents are identical.)
+
+== GRID LAYOUT (3 rows x 5 columns; the top-left cell is not a box - it holds the
+   heading "Imperial Fleets") ==
+Row | Col 1             | Col 2       | Col 3       | Col 4        | Col 5
+1   | [heading: "Imperial Fleets"] | 212th Fleet | 213th Fleet | 214th Fleet | 193rd Fleet
+2   | Corridor Fleet    | 18th Fleet  | 43rd Fleet  | 23rd Fleet   | 100th Fleet
+3   | 125th Fleet       | 151st Fleet | 187th Fleet | 1st Provis.  | TF 17
+
+Fleet boxes (14), exactly as printed on the fleet counters:
+212th Fleet; 213th Fleet; 214th Fleet; 193rd Fleet; Corridor Fleet; 18th Fleet;
+43rd Fleet; 23rd Fleet; 100th Fleet; 125th Fleet; 151st Fleet; 187th Fleet;
+1st Provis. [printed abbreviation, two lines "1st / Provis."]; TF 17 [no word "Fleet"].
+
+== COUNTER COLOR CODES ==
+(format: units | counter colours as printed, "<text colour> on <background colour>")
+Imperial
+  colonial units          | white on red
+  regular units           | black on red
+  marines                 | red on white
+  huscarles               | red on white
+  mercenaries             | white on orange
+Zhodani
+  colonial units          | white on blue
+  regular units           | black on blue
+  psionic troops          | black on light blue
+  Ine Givar guerrillas    | black on light blue
+Vargr
+  all units               | black on orange
+Sword Worlds
+  all units               | black on green
+(Spelling as printed: "huscarles", "Ine Givar".)

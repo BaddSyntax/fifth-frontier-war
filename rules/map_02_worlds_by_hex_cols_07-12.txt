@@ -1,0 +1,32 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), stellar display
+World hexes, columns 07-12 (23 worlds). One line per world hex.
+# Field key: name_style normal = mixed-case white; CAPS-high-pop = ALL-CAPS name (High Population World);
+#   red-subsector-capital = name printed in red (Subsector Capital). disc: white = no zone, amber-zone = yellow disc,
+#   red-zone = red disc. water: the stellar display has NO water coding (rules: water is shown only by the dot in the
+#   world box); value in brackets is copied from the world-box files map_11..14 for convenience. gas_giant = small dot
+#   upper right of the starport letter. bases: naval-imperial = star, scout = triangle, non-imperial-naval = diamond.
+#   Every hex number checked against the printed number AND a fitted pixel->hex transform. [?] = uncertain.
+hex | name (as printed) | name_style | starport | disc | water | gas_giant | bases | notes
+0707 | Gesentown | normal | B | white | not shown on display (box: yes) | yes | non-imperial-naval
+0708 | CRONOR | red-subsector-capital + CAPS-high-pop | A | white | not shown on display (box: yes) | no | non-imperial-naval | name printed in red capitals
+0711 | Atsa | normal | B | white | not shown on display (box: yes) | no | non-imperial-naval
+0715 | Mizan-Fel | normal | B | white | not shown on display (box: yes) | yes | none
+0816 | Sansibar | normal | B | white | not shown on display (box: no) | yes | non-imperial-naval
+0907 | Whenge | normal | D | white | not shown on display (box: yes) | no | none
+0915 | Terra Nova | normal | C | white | not shown on display (box: yes) | yes | none
+0916 | Asmodeus | normal | E | white | not shown on display (box: yes) | yes | none
+1009 | Algebaster | normal | C | white | not shown on display (box: yes) | no | none
+1011 | Rasatt | normal | E | white | not shown on display (box: yes) | no | none
+1012 | Ninjar | normal | A | white | not shown on display (box: yes) | no | non-imperial-naval
+1014 | Sheyou | normal | B | white | not shown on display (box: yes) | yes | non-imperial-naval
+1017 | Lebeau | normal | B | white | not shown on display (box: yes) | yes | none
+1018 | Querion | red-subsector-capital | B | white | not shown on display (box: yes) | yes | non-imperial-naval
+1107 | Indo | normal | E | white | not shown on display (box: yes) | no | none
+1108 | Nerewhon | normal | E | white | not shown on display (box: yes) | no | none
+1109 | Cipango | normal | A | white | not shown on display (box: yes) | yes | non-imperial-naval
+1114 | Stave | normal | E | white | not shown on display (box: yes) | yes | none
+1116 | Rapp's World | normal | C | white | not shown on display (box: yes) | yes | non-imperial-naval
+1209 | Narval | normal | D | amber-zone | not shown on display (box: yes) | yes | non-imperial-naval
+1211 | Plaven | normal | E | white | not shown on display (box: yes) | no | none
+1212 | Quar | normal | B | amber-zone | not shown on display (box: yes) | yes | naval-imperial
+1214 | Frond | normal | E | white | not shown on display (box: no) | yes | none

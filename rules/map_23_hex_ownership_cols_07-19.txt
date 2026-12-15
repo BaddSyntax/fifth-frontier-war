@@ -1,0 +1,28 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map)
+FILE: map_23_hex_ownership_cols_07-19.txt - political ownership of every display hex, cols 07-19.
+FORMAT: per column, entries HHHHx where HHHH = hex, x = code.
+CODES: Z=Zhodani (inside Zhodani border)  I=Imperial (inside Imperial border)
+S=Sword Worlds  V=Vargr  D=Demilitarized Independent Region (inside the cream border)
+N=neither: outside every border (rules p.15: "controlled by neither player")
+E=Esalin co-dominium (hex 1408; rules p.15 special situation)
+Suffix * = hex contains a world.  Suffix p = partial hex cut by the map outline (ownership
+(inferred) from the border lines + outline; no world in any partial hex).
+METHOD: hexes grouped into regions bounded by the printed border hexsides (map_21/22) and the
+map outline; each region named by its label/capital (Cronor 0708 Z, Jewell 1510 I, Gram
+1627 S, Gireel/Uthilh/Balent V, Quar 1212 D). Every display hex appears exactly once.
+SPECIAL (rules p.15): Quar 1212 and Zircon 1514 are D on the map but count as Imperial-
+controlled for game purposes. Ownership of regions N is "neither player".
+
+col 07: 0707Z* 0708Z* 0709Z 0710Z 0711Z* 0712N 0713N 0714N 0715N* 0716N 0717N 0718Np
+col 08: 0806N 0807Z 0808Z 0809Z 0810Z 0811Z 0812N 0813N 0814N 0815N 0816Z* 0817Z 0818Np
+col 09: 0907N* 0908Z 0909Z 0910Z 0911Z 0912Z 0913N 0914N 0915Z* 0916Z* 0917Z 0918Z 0919Np
+col 10: 1006N 1007N 1008Z 1009N* 1010N 1011N* 1012Z* 1013Z 1014Z* 1015Z 1016Z 1017Z* 1018Z* 1019Np
+col 11: 1107N* 1108N* 1109Z* 1110N 1111N 1112N 1113N 1114N* 1115Z 1116Z* 1117Z 1118N 1119N 1120Np
+col 12: 1206N 1207N 1208Z 1209N* 1210N 1211D* 1212D* 1213N 1214N* 1215N 1216N 1217N 1218N 1219N 1220Np
+col 13: 1307N 1308Z* 1309N 1310N 1311N 1312D 1313D* 1314D 1315D* 1316D* 1317D 1318D 1319D* 1320N 1321N 1322Np
+col 14: 1406N 1407Z 1408E* 1409I* 1410I* 1411N 1412D 1413D 1414D* 1415D* 1416D 1417D 1418D 1419N 1420N 1421N 1422Ip
+col 15: 1505N 1506Z* 1507Z* 1508N 1509I 1510I* 1511N 1512N 1513D 1514D* 1515D 1516N 1517N 1518N 1519N 1520I* 1521I 1522I* 1523I* 1524N 1525S* 1526S 1527S* 1528Sp
+col 16: 1605Z* 1606Z 1607N 1608I* 1609I 1610I 1611N 1612N 1613D* 1614D* 1615N 1616N* 1617N* 1618I* 1619I 1620I* 1621I* 1622I 1623N 1624N 1625S* 1626S 1627S*
+col 17: 1705N 1706Z 1707Z 1708N 1709I* 1710I 1711I* 1712N 1713D 1714D 1715D* 1716N 1717I 1718I 1719I* 1720I 1721I 1722I 1723I 1724I* 1725N 1726S 1727S 1728Sp
+col 18: 1805Z* 1806Z* 1807N 1808N 1809I 1810I 1811I 1812N 1813D 1814D 1815N* 1816I 1817I* 1818I 1819I 1820I 1821I* 1822I 1823I 1824I 1825N 1826Sp
+col 19: 1905N 1906N 1907N 1908N 1909I 1910I 1911I 1912N 1913N 1914D* 1915N* 1916I 1917I 1918I 1919I* 1920I 1921I 1922I 1923I* 1924I* 1925N 1926Np

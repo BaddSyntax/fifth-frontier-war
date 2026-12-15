@@ -1,0 +1,24 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 12-12 (printed page(s) 11-11)
+SECTION: 4. COMBAT (introduction, Combat Results Tables, Static Defenses)
+
+4. COMBAT
+
+All combat occurs during the combat phase, in the order as specified in the sequence of play. Follow the sequence to resolve all combat in a single hex before proceding to resolve combat in another hex.
+
+Combat Results Tables: The game contains a number of combat results tables, which allow the resolution of combat among and between the squadrons, troops, and static defenses of worlds (system defense boats and defense battalions).
+
+  Space Combat Results Table: This table is used during the space combat step to resolve combat between opposing squadrons.
+
+  Squadron Against SDB Combat Table: This table is used during the interface combat step to resolve attacks by squadrons upon system defense boats (SDBs).
+
+  SDB Against Squadron Combat Table: This table is used during the interface combat step to resolve attacks by SDBs upon squadrons.
+
+  Surface Bombing Table: This table is used during the interface combat step to resolve bombing attacks made by squadrons and SDBs upon troops and defense battalions.
+
+  Troop Combat Results Table: This table is used during the surface combat step to resolve combat combat between invading troops and the troops and/or defense battalions on a world's surface.
+
+Static Defenses: Worlds may be protected by defense battalions, representing indigenous forces such as local militia, raised to protect the world from invasion by enemy troops. Worlds having defense battalions are indicated by the presence of a combat factor in the defense battalion position on the world box. The tech level of the defense battalions located at a world is the tech level of the world. Defense battalions at a single world are treated as single unit; for convenience the term defense unit is used to refer to the defense battalions at a world.
+
+Worlds may also be protected by system defense boats (SDBs), used to attack enemy squadrons in the world's system. Worlds with SDBs are indicated by the presence of a strength factor in the SDB position on the world box. The tech level of the SDBs at a world is the tech level of the world. SDBs at a single world are treated as a single unit; for convenience, the term SBD unit is used to refer to the SDBs at a world.
+
+SDBs and defense battalions are static defenses. They may not be transported from their worlds to any other hex.

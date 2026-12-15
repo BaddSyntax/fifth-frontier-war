@@ -1,0 +1,65 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf (rules PDF pp 7-17, charts pp 21-27, counters pp 28-33, map p 34),
+cross-checked against the retyped edition ("Game 04 - Fifth Frontier War.pdf"), the Consolidated Errata
+(11-Mar-2011, errata_consolidated_2011.txt) and the "5th Frontier War Counter Inventory.xlsx" spreadsheet.
+TOPIC: Places where the ORIGINAL PRINTED GAME is wrong or contradicts itself. Every item was confirmed by
+looking at the scan. The extracted files keep the printed text and carry an [EDITOR'S NOTE] at each spot.
+"ERRATA" = the Consolidated Errata says the same thing. Unofficial house rules: errata_unofficial_house_rules.txt
+(NOT applied anywhere).
+
+1. SDB combat example (rules_51, PDF p13) - ERRATA D.3
+   Printed "is a 60 ... result is 30". Table (charts_05) cell 36 col / 1C row = 70; three rows down = 40.
+   USE: 70, result 40.
+2. World name colours and water coding (rules_02, PDF p7) - ERRATA D.1, D.2
+   Red NAME = subsector capital; ALL-CAPS name = high population; zone = colour of the world DISC
+   (red/yellow), not of the name. No water coding on the stellar display; water = dot in the world box only.
+3. Efate is hex 2109, not 2108 (charts_10, charts_12) - ERRATA A
+4. Imperial reinforcement entry hex: Jae Tellona 3218, not 2218 (rules_07) - ERRATA A
+5. Surface combat example (rules_53, PDF p14) - ERRATA D.4
+   1:5 shifted four right = 1:1 (not 1.5:1); a 6 then gives 10% (not 20%). Errata: assume a 5 was rolled.
+   Verified against charts_08; every other step of the example matches the table.
+6. Imperial Order of Battle numbers (charts_10) - ERRATA A
+   Huscarles 6 (not 8); mercenaries 10 (not 9); reinforcements 30 battle + 20 cruiser squadrons (not 32/26);
+   the GV colonial troop is deployed at Garda-Vilis (hex 1522; errata spells it "Garda Villa").
+7. Zhodani Order of Battle, first four lines (charts_12) - ERRATA B, PARTLY CONTRADICTED BY THE COUNTERS
+   Errata: swap "squadrons" and "troops" -> 7 named + 9 numbered colonial troops; 8 + 8 colonial squadrons.
+   Countersheets: squadrons are 7 named + 9 numbered (= the chart AS PRINTED); troops are 7 named + 9
+   numbered (= errata), but numbered troop 476 sits in the named-troop row (with it, 8 + 8 = as printed).
+   The errata's 8 + 8 squadrons has no counter support. Use the 16 + 16 counters as printed.
+8. Zhodani 5-2-5 cruiser S2F r13c05 has no refuelling symbol on its front - ERRATA C.1: it is streamlined.
+   (Its back, CR 3, does print the streamlined open circle.)
+
+NOT COVERED BY THE ERRATA (still unresolved; both editions print them this way):
+9.  Efate bases: world box shows naval base only; stellar display hex 2109 shows naval AND scout base.
+10. Esalin (1408) zone: world box has an AMBER frame; stellar display disc is WHITE (no zone).
+11. Spelling: display "Foelen" vs box "Feolen" (hex 1805); display "Tremous Dex" vs box "Tremous" (1715).
+12. Two different worlds are both named Kinorb: 2606 (A, tech 5) and 2916 (C, tech 9).
+13. Misprints kept verbatim in the rules: "SBD"/"SBDs" (= SDB), "combat combat", "proceding",
+    "Sworld Worlds", "begin to the win the space combat".
+14. Chart oddities: Tech Level Modifiers go +2 then 0 (no +1) (charts_08); Imperial Reinforcements roll 6 =
+    Battle 1 (charts_10); Imperial Replacements columns "Turns 10-20" then "Turns 30+" (21-29 missing).
+15. Counter mix vs Order of Battle still unmatched after the errata (counters_90): Zhodani 20-factor troops
+    14 regular (+5 Guards) printed; 10-factor 5; 5-factor 4; 1C troops match only if the psionic "GD" counts;
+    Sword Worlds cruisers 7 vs 5; Sword Worlds 1C troops 6 vs 5.
+16. Counter front/back oddities: Imperial and Zhodani cruiser backs show jump one lower than the front
+    (e.g. C4 -> C3; Vargr do not); Zhodani tanker backs read C2 although fronts are T3; Zhodani 3-3-6
+    cruisers streamlined on front, partially streamlined on back; some scouts drop a jump on the back;
+    Imperial assault carriers are numbered "TR" on their backs; mercenary Omega (1-14) is printed with the
+    III (regiment) size symbol although it has only 1 factor.
+
+COUNTER INVENTORY SPREADSHEET CROSS-CHECK (2026-11-02): all 480 counters of sheets 1-2 and the sheet-3
+loss-marker totals were compared field by field. Where they differed, the scan was re-zoomed:
+ - Spreadsheet right, extraction corrected: Omega size III (was recorded II).
+ - Extraction right, spreadsheet wrong: S1F r04c11 Mongo is II (not III); S1F r12c12-14 backs are 1-0-1
+   (D=1, not 2); S2F r10c08-15 are B3 (not jump 4); S2F r06c08 is "4 Gd" (not "3 Gd"); S2B "BR 26" (not
+   "RB 26"); S1B "TR 1" (spreadsheet "T3 1"); admiral spreadsheet "Romao" is printed "Romão" (with tilde);
+   4/4518 and 5/4518 are armored cavalry and 6/4518 jump troops (spreadsheet: mechanized infantry).
+ - Wording only: the spreadsheet's "Mechanized Infantry"/"Wheeled" are its own terms; the game's Unit
+   Identification Chart (charts_01) says "Armored Infantry"/"Motorized", which the counters files use.
+
+HIGH-RESOLUTION RE-VERIFICATION (2026-11-02): the map (4 high-res pieces) and all three countersheets
+(front and back, high-res scans supplied by the user) were re-checked field by field against every file.
+Map: no world-data changes; all 146 boxes, 146 world hexes, 42 Xboat segments and the border chains agree.
+All printed inconsistencies above (Esalin, Feolen/Foelen, Tremous, Efate bases, Kinorb x2) re-confirmed.
+Counters: 720/720 checked. Changes: S1F r04c12 id "Extol" -> "Extol." (period printed); S1F r11c15 and
+r12c15 silhouette "bust" -> "large bust". Re-confirmed: Omega III, Mongo II, S2F r13c05 no refuel circle,
+"4 Gd", B3 x8, "Romão", "98" (S2F r02c14, now certain). Still uncertain: S1F r07c03 id 95 (could be 96).

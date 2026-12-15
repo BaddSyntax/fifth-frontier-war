@@ -1,0 +1,26 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 16-17 (printed page(s) 15-16)
+SECTION: 6. REINFORCEMENTS AND REPLACEMENTS
+
+6. REINFORCEMENTS AND REPLACEMENTS
+
+Reinforcements: Each player receives reinforcements after play has begun.
+
+Zhodani reinforcements become available in two groups; for convenience place their turn 10 reinforcements in the Zhodani reinforcement box and their turn 20 reinforcements in the additional Zhodani reinforcements box. Sword Worlds reinforcements are available from the start of the game and are placed in the Sword Worlds forces box.
+
+Imperial colonial reinforcements are available on turn 6 and are placed in the Imperial rimward forces box. Regular Imperial reinforcements are available starting on turn 10 and are placed when they become available in the Imperial reinforcements box. These reinforcements are divided into six groups: battle squadrons, cruiser squadrons, troop units, fleet markers, admirals, and the special group (containing tanker and assault carrier squadrons and the warrant). On each turn starting with turn 10, the Imperial player rolls one die and consults the Imperial reinforcements table. This table specifies the number of battle squadrons, cruiser squadrons, and fleet markers that are available as reinforcements on that turn. Randomly choose the specified number of counters from the appropriate groups. For example, if the Imperial player rolled a 4, he would select at random three battle squadrons and two cruiser squadrons. In addition to the die roll, other reinforcements are available. Whenever a fleet appears as a reinforcement, an admiral is selected at random from the admirals group and one counter is selected at random from the special group. All troops in the troops group are available on turn 10, although their actual entry into play depends upon the arrival of squadrons to transport them.
+
+In the reinforcements step of turn 2, the Imperial player randomly selects three fleet markers from the fleet group, three admirals from the admirals group, and three counters from the special group. These reinforcements may be placed in Imperial reinforcements box and/or the Imperial rimward forces box.
+
+The entry of reinforcements from their boxes to the stellar display is described in Rule 3. Note that most reinforcements will not be able to enter the stellar display on the turn they become available due to the requirements of fleet organization and plotting.
+
+Replacements: During the replacements step, both players receive replacement points (RPs) and may use these RPs plus any accumulated RPs. Only Zhodani and Imperial forces receive replacements; Sword Worlds and Vargr forces do not.
+
+The order of battle charts show the RPs available to the players. The initial column shows the accumulated RPs available at the start of the game for each player. Other columns specify the turn or turns RPs are received and the amount received. If more than one turn is indicated, then the specified number of RPs is received on each of the indicated turns. Note that a player will not receive RPs on every turn of the game.
+
+RPs are divided into two types: squadron RPs and troop RPs.
+
+Squadron RPs are used to replace or rebuild squadrons. A reduced strength squadron may be rebuilt at any friendly base within the borders of its state. However, only scout squadrons may be rebuilt at scout bases. One RP will rebuild a squadron: flip the squadron to its full strength side. Squadron RPs may be used to replace eliminated squadrons. Three RPs will replace a squadron: place the squadron, at full strength, on the appropriate reinforcements box. In either case, squadron RPs may be used for any type of squadron.
+
+Troop RPs may be used to replace or rebuild troop units. Each troop RP replaces one combat factor of troops. A totally eliminated troop unit may be replaced by spending a number of RPs equal to its full combat factor; the full strength troop unit is then placed on the appropriate reinforcement box. A troop unit suffering percentage losses may be rebuilt by spending a number of RPs to raise its current strength to its full strength; the troop unit must be on a friendly controlled world with no enemy troop units present. Two RPs are required to replace each combat factor of an armor unit. Elite units may not be replaced or rebuilt.
+
+Admirals, SBDs, and defense battalions may not be replaced. Guerrilla units recover from losses as described in Rule 5 and may not use RPs.

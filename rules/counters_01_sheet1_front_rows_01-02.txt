@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 28 (countersheet 1, front)
+Rows 1-2. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S1F r01c01 | bg=red fg=black | Imperial | FLEET name="212th Fleet" symbol=sunburst | back S1B r01c15: blank
+S1F r01c02 | bg=red fg=black | Imperial | FLEET name="213th Fleet" symbol=sunburst | back S1B r01c14: blank
+S1F r01c03 | bg=red fg=black | Imperial | FLEET name="214th Fleet" symbol=sunburst | back S1B r01c13: blank
+S1F r01c04 | bg=red fg=black | Imperial | FLEET name="193rd Fleet" symbol=sunburst | back S1B r01c12: blank
+S1F r01c05 | bg=red fg=black | Imperial | FLEET name="Corridor Fleet" symbol=sunburst | back S1B r01c11: blank
+S1F r01c06 | bg=red fg=black | Imperial | FLEET name="18th Fleet" symbol=sunburst | back S1B r01c10: blank
+S1F r01c07 | bg=red fg=black | Imperial | FLEET name="43rd Fleet" symbol=sunburst | back S1B r01c09: blank
+S1F r01c08 | bg=red fg=black | Imperial | ADMIRAL prec=1 stars=2 plan=4 tac=-1 | back S1B r01c08: prec 1, name "Liang"
+S1F r01c09 | bg=red fg=black | Imperial | ADMIRAL prec=2 stars=2 plan=1 tac=+1 | back S1B r01c07: prec 2, name "Shumii"
+S1F r01c10 | bg=red fg=black | Imperial | ADMIRAL prec=3 stars=2 plan=4 tac=0 | back S1B r01c06: prec 3, name "Shanashar"
+S1F r01c11 | bg=red fg=black | Imperial | ADMIRAL prec=4 stars=2 plan=0 tac=+2 | back S1B r01c05: prec 4, name "Mtume"
+S1F r01c12 | bg=red fg=black | Imperial | ADMIRAL prec=5 stars=2 plan=0 tac=+3 | back S1B r01c04: prec 5, name "Goolan- / zoon"
+S1F r01c13 | bg=red fg=black | Imperial | ADMIRAL prec=6 stars=2 plan=4 tac=+1 | back S1B r01c03: prec 6, name "Santano- / cheev"
+S1F r01c14 | bg=red fg=black | Imperial | ADMIRAL prec=7 stars=1 plan=3 tac=0 | back S1B r01c02: prec 7, name "Elphinstone"
+S1F r01c15 | bg=red fg=black | Imperial warrant | WARRANT: document symbol (tilted sheet of paper with text lines and a seal dot); no numbers | back S1B r01c01: blank
+
+S1F r02c01 | bg=red fg=black | Imperial | FLEET name="23rd Fleet" symbol=sunburst | back S1B r02c15: blank
+S1F r02c02 | bg=red fg=black | Imperial | FLEET name="100th Fleet" symbol=sunburst | back S1B r02c14: blank
+S1F r02c03 | bg=red fg=black | Imperial | FLEET name="125th Fleet" symbol=sunburst | back S1B r02c13: blank
+S1F r02c04 | bg=red fg=black | Imperial | FLEET name="151st Fleet" symbol=sunburst | back S1B r02c12: blank
+S1F r02c05 | bg=red fg=black | Imperial | FLEET name="187th Fleet" symbol=sunburst | back S1B r02c11: blank
+S1F r02c06 | bg=red fg=black | Imperial | FLEET name="1st Provis." symbol=sunburst | back S1B r02c10: blank
+S1F r02c07 | bg=red fg=black | Imperial | FLEET name="TF 17" symbol=sunburst | back S1B r02c09: blank
+S1F r02c08 | bg=red fg=black | Imperial | ADMIRAL prec=8 stars=1 plan=2 tac=+2 | back S1B r02c08: prec 8, name "Ashluda"
+S1F r02c09 | bg=red fg=black | Imperial | ADMIRAL prec=9 stars=1 plan=4 tac=+3 | back S1B r02c07: prec 9, name "Djoulikian"
+S1F r02c10 | bg=red fg=black | Imperial | ADMIRAL prec=10 stars=1 plan=4 tac=+1 | back S1B r02c06: prec 10, name "Vasilyev"
+S1F r02c11 | bg=red fg=black | Imperial | ADMIRAL prec=11 stars=1 plan=0 tac=0 | back S1B r02c05: prec 11, name "Duke of / Regina / Aledon"
+S1F r02c12 | bg=red fg=black | Imperial | ADMIRAL prec=12 stars=1 plan=4 tac=+1 | back S1B r02c04: prec 12, name "Romão"
+S1F r02c13 | bg=red fg=black | Imperial | ADMIRAL prec=13 stars=1 plan=1 tac=-1 | back S1B r02c03: prec 13, name "Stvi"
+S1F r02c14 | bg=red fg=black | Imperial | ADMIRAL prec=14 stars=1 plan=4 tac=-1 | back S1B r02c02: prec 14, name "Gascogne"
+S1F r02c15 | bg=red fg=- | blank | BLANK: plain red square, nothing printed (back also blank) | back S1B r02c01: blank
+

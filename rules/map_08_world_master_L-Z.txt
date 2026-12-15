@@ -1,0 +1,82 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map) - MERGED master world table, worlds L-Z and numbered (75)
+# Built by joining the stellar display (map_02..06: hex, display name, bases, gas giant, zone disc, name style)
+# with the world boxes (map_11..14: box name, starport, tech, system ships, battalions, water, atmosphere, zone frame).
+# Starport agrees between display and box for all 146 worlds. Bases agree for all except Efate (see map_29_map_errata).
+# zone shows both sources only where they disagree. Values: C = x100, K = x1000 (e.g. 1K = 1000, 15C = 1500).
+# bases: naval-imperial = star, scout = triangle, non-imperial-naval = diamond. name_style from display.
+name (display) | hex | box name | starport | tech | bases | gas_giant | zone | atmosphere | water | system_ships | battalions | name_style
+La'Belle | 2820 | La'Belle | C | 3 | none | yes | none | hospitable | yes | - | - | normal
+Lanth | 2123 | Lanth | A | 11 | naval-imperial, scout | no | none | inhospitable | yes | - | - | red-subsector-capital
+Lebeau | 1017 | Lebeau | B | 12 | none | yes | none | hospitable | yes | - | 1 | normal
+LOUZY | 2008 | Louzy | D | 8 | none | no | none | inhospitable | yes | 5C | 20K | CAPS-high-pop
+Lysen | 1711 | Lysen | B | 10 | scout | yes | none | inhospitable | yes | - | 1 | normal
+Macene | 3016 | Macene | B | 14 | naval-imperial | yes | none | vacuum | no | - | - | normal
+MENORB | 2207 | Menorb | C | 7 | none | no | none | hospitable | yes | 50 | 20K | CAPS-high-pop
+Mirriam | 1719 | Mirriam | E | 8 | naval-imperial | no | none | inhospitable | yes | - | - | normal
+Mizan-Fel | 0715 | Mizan-Fel | B | 8 | none | yes | none | hospitable | yes | - | 2 | normal
+Mjolnir | 1525 | Mjolnir | B | 10 | non-imperial-naval | yes | none | inhospitable | no | - | - | normal
+Mongo | 1608 | Mongo | A | 10 | naval-imperial, scout | no | none | hospitable | yes | - | 15 | normal
+Moughas | 2810 | Moughas | C | 11 | none | yes | none | hospitable | yes | - | 1 | normal
+Nakege | 1709 | Nakege | D | 2 | none | yes | amber | inhospitable | yes | - | - | normal
+Narval | 1209 | Narval | D | 6 | non-imperial-naval | yes | amber | inhospitable | yes | - | 3 | normal
+Nerewhon | 1108 | Nerewhon | E | 7 | none | no | none | inhospitable | yes | - | - | normal
+Ninjar | 1012 | Ninjar | A | 12 | non-imperial-naval | no | none | vacuum | yes | - | 1 | normal
+Pandrin | 2604 | Pandrin | B | 3 | none | no | none | hospitable | no | - | - | normal
+Paya | 2913 | Paya | A | 9 | naval-imperial | yes | none | hospitable | yes | - | - | normal
+Pequan | 1614 | Pequan | E | 4 | none | no | none | hospitable | yes | - | - | normal
+Phlume | 2015 | Phlume | C | 8 | none | no | none | hospitable | yes | - | 20 | normal
+Pirema | 2718 | Pirema | D | 5 | none | yes | none | inhospitable | yes | - | - | normal
+Pixie | 2307 | Pixie | A | 13 | naval-imperial | yes | none | vacuum | no | - | - | normal
+Plaven | 1211 | Plaven | E | 3 | none | no | none | inhospitable | yes | - | - | normal
+POROZLO | 3119 | Porozlo | A | 10 | none | yes | none | hospitable | yes | 1K | 150K | CAPS-high-pop
+Pscias | 2510 | Pscias | X | 1 | none | yes | red | hospitable | yes | - | - | normal
+Quar | 1212 | Quar | B | 11 | naval-imperial | yes | amber | inhospitable | yes | 1 | 12 | normal
+Quare | 1319 | Quare | B | 9 | none | yes | none | vacuum | no | - | - | normal
+Querion | 1018 | Querion | B | 9 | non-imperial-naval | yes | none | hospitable | yes | 1 | 150 | red-subsector-capital
+Quopist | 2619 | Quopist | B | 10 | none | yes | amber | hospitable | yes | - | 15 | normal
+Rangent | 1815 | Rangent | E | 7 | none | yes | none | inhospitable | yes | - | 2 | normal
+Rapp's World | 1116 | Rapp's W. | C | 8 | non-imperial-naval | yes | none | inhospitable | yes | - | - | normal
+Rasatt | 1011 | Rasatt | E | 7 | none | no | none | hospitable | yes | - | 1 | normal
+Rech | 2516 | Rech | D | 6 | none | yes | none | inhospitable | yes | - | 3 | normal
+Regina | 2314 | Regina | A | 10 | naval-imperial, scout | yes | none | hospitable | yes | 10 | 15C | red-subsector-capital
+RETHE | 2812 | Rethe | E | 8 | none | yes | none | inhospitable | no | 5C | 20K | CAPS-high-pop
+Rhise | 2721 | Rhise | C | 10 | none | no | amber | vacuum | no | - | - | normal
+RHYLANOR | 3120 | Rhylanor | A | 15 | naval-imperial, scout | no | none | inhospitable | yes | 2C | 5C | red-subsector-capital + CAPS-high-pop
+Risek | 3116 | Risek | A | 10 | naval-imperial | yes | none | inhospitable | yes | - | - | normal
+RIVERLAND | 1506 | Riverland | C | 9 | none | yes | amber | hospitable | yes | 1K | 150K | CAPS-high-pop
+ROUP | 2411 | Roup | C | 6 | scout | yes | amber | inhospitable | yes | - | 3K | CAPS-high-pop
+Ruby | 1409 | Ruby | B | 11 | scout | yes | none | vacuum | no | - | - | normal
+RUIE | 2213 | Ruie | C | 7 | none | yes | amber | inhospitable | yes | 50 | 2K | CAPS-high-pop
+Sansibar | 0816 | Sansibar | B | 10 | non-imperial-naval | yes | none | vacuum | no | - | - | normal
+Saurus | 1724 | Saurus | D | 7 | none | no | none | hospitable | yes | - | 2 | normal
+Sheyou | 1014 | Sheyou | B | 10 | non-imperial-naval | yes | none | hospitable | yes | 1 | 150 | normal
+Shionthy | 2710 | Shionthy | X | 8 | none | yes | red | vacuum | no | - | 20 | normal
+Sonthert | 2322 | Sonthert | X | 3 | none | yes | red | inhospitable | yes | - | - | normal
+Stave | 1114 | Stave | E | 2 | none | yes | none | hospitable | yes | - | - | normal
+Stellatio | 1620 | Stellatio | D | 4 | none | no | none | inhospitable | no | - | - | normal
+Tavonni | 1924 | Tavonni | E | 0 | none | yes | none | hospitable | yes | - | - | normal
+Terra Nova | 0915 | Terra Nova | C | 10 | none | yes | none | hospitable | yes | - | - | normal
+Tionale | 1915 | Tionale | C | 8 | none | no | amber | inhospitable | yes | - | - | normal
+Treece | 2715 | Treece | D | 8 | none | no | none | inhospitable | yes | 5 | 2C | normal
+Tremous Dex | 1715 | Tremous | B | 12 | none | yes | none | vacuum | yes | - | - | normal
+Tureded | 2818 | Tureded | C | 9 | none | yes | none | hospitable | yes | - | 1 | normal
+Uakye | 2209 | Uakye | B | 13 | none | no | none | inhospitable | yes | - | - | normal
+Uthilh | 2703 | Uthilh | A | 10 | non-imperial-naval | yes | none | hospitable | yes | - | - | normal
+Utoland | 1613 | Utoland | C | 7 | none | no | none | inhospitable | yes | - | - | normal
+Valhalla | 3215 | Valhalla | E | 5 | none | yes | none | hospitable | yes | - | - | normal
+Victoria | 2221 | Victoria | X | 4 | none | yes | red | inhospitable | yes | - | - | normal
+VILIS | 1523 | Vilis | A | 10 | none | no | none | inhospitable | yes | 1C | 15C | CAPS-high-pop
+Violante | 3112 | Violante | C | 10 | none | no | none | hospitable | yes | - | - | normal
+Vreibefger | 2819 | Vreibefger | E | 2 | none | yes | none | hospitable | yes | - | - | normal
+Whanga | 2210 | Whanga | E | 7 | none | yes | none | inhospitable | yes | - | - | normal
+Whenge | 0907 | Whenge | D | 8 | none | no | none | inhospitable | yes | - | 1 | normal
+Wochiers | 2611 | Wochiers | E | 9 | none | yes | none | inhospitable | no | 10 | 150 | normal
+Wypoc | 2415 | Wypoc | C | 12 | none | yes | amber | inhospitable | no | - | - | normal
+Ylaven | 2320 | Ylaven | X | 4 | none | yes | red | hospitable | yes | - | - | normal
+Yorbund | 2707 | Yorbund | C | 7 | none | no | none | inhospitable | no | - | 1 | normal
+Yori | 2514 | Yori | C | 13 | none | yes | none | hospitable | no | 1 | 1C | normal
+Yres | 2206 | Yres | B | 7 | none | yes | none | inhospitable | no | - | 20 | normal
+Yurst | 2713 | Yurst | E | 5 | none | yes | none | inhospitable | no | - | - | normal
+Zenopit | 1414 | Zenopit | D | 7 | none | yes | none | inhospitable | no | - | 1 | normal
+Zircon | 1514 | Zircon | C | 9 | scout | yes | none | inhospitable | yes | - | 1 | normal
+ZIVIJE | 3216 | Zivije | C | 11 | none | yes | none | inhospitable | no | 120 | 12C | CAPS-high-pop

@@ -1,0 +1,60 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map)
+FILE: map_20_hex_grid_extent.txt - which hexes form the stellar display (playable hex map).
+FORMAT: one line per column: "col CC: rows a-b" (all rows in range are on the display).
+Hex numbers are CCRR (column, row). Flat-topped hexes in vertical columns; EVEN columns are
+offset half a hex DOWN (so 0807 lies between 0707 and 0708). Neighbours of odd-column hex CCRR:
+N CC(RR-1), S CC(RR+1), NE (CC+1)(RR-1), SE (CC+1)RR, NW (CC-1)(RR-1), SW (CC-1)RR.
+Neighbours of even-column hex: N, S, NE (CC+1)RR, SE (CC+1)(RR+1), NW (CC-1)RR, SW (CC-1)(RR+1).
+METHOD: hex lattice fitted to the printed hex numbers (4 scan quadrants fitted separately,
+residual < 4 px of a ~275 px hex); display area = region inside the cream/white map outline;
+every boundary hex checked on zoomed crops. A hex marked (p) is cut by the outline but its
+hex number is printed inside the outline (partial hex, counted as on the display).
+col 07: rows 07-18   partial(p): 0718
+col 08: rows 06-18   partial(p): 0818
+col 09: rows 07-19   partial(p): 0919
+col 10: rows 06-19   partial(p): 1019
+col 11: rows 07-20   partial(p): 1120
+col 12: rows 06-20   partial(p): 1220
+col 13: rows 07-22   partial(p): 1322
+col 14: rows 06-22   partial(p): 1422
+col 15: rows 05-28   partial(p): 1528
+col 16: rows 05-27
+col 17: rows 05-28   partial(p): 1728
+col 18: rows 05-26   partial(p): 1826
+col 19: rows 05-26   partial(p): 1926
+col 20: rows 05-25   partial(p): 2025
+col 21: rows 05-25   partial(p): 2125
+col 22: rows 05-24   partial(p): 2224
+col 23: rows 05-24
+col 24: rows 05-24   partial(p): 2424
+col 25: rows 05-24
+col 26: rows 01-24   partial(p): 2624
+col 27: rows 02-24   partial(p): 2724
+col 28: rows 01-23   partial(p): 2823
+col 29: rows 11-23   partial(p): 2923
+col 30: rows 11-22   partial(p): 3022
+col 31: rows 12-22   partial(p): 3122
+col 32: rows 12-21   partial(p): 3221
+
+TOTAL: 467 hexes on the display = 444 full + 23 partial(p). Columns 07-32, rows 01-28.
+Worlds: 146 hexes contain a world symbol (matches rules p.7 "146 worlds").
+SHAPE: Top edge: cols 07-13 begin at row 07 (odd cols) / row 06 (even cols); col 14 at row 06;
+cols 15-25 at row 05 (the top edge here is the straight row-04/05 line, which cuts even-col
+row-04 hexes in half). NORTHERN SPUR cols 26-28 rows 01-04 joins the main body (2701 is a
+cut half-hex with no number, so col 27 starts at 02). Right edge: col 28 is the right edge
+for rows 01-10; cols 29-32 begin at rows 11/11/12/12 (diagonal edge) and end at rows
+23/22/22/21. Bottom edge: diagonal from 3221 down-left to 2125, then the SOUTHERN TAIL
+cols 15-17 rows 24-28 (plus col 18 to row 26, col 19 to row 26). Left edge: straight
+vertical just left of col 07 (rows 07-17), then a diagonal down-right from 0718 to
+1322/1422, then the straight left side of the tail (left of col 15, rows 23-28).
+EXCLUDED (not on display, no printed number): unnumbered edge fragments/slivers of
+col 06 rows 06-17; odd-col half hexes 0706 0906 1106 1306 1405; even-col half hexes
+1604 1804 2004 2204 2404 (upper halves outside the top edge); spur fragments 2501-2504,
+2701 (lower half only), 2901-2910; 1221 1423-1427 1827 2325 2525 3010 3111 3211 3312;
+col 33 rows 12-21 slivers.
+LEGEND INSET (NOT part of play): separate cream-outlined hex panel at the right of the spur
+(about cols 30-32, rows 05-10, printed numbers 3005-3210). It is a sample/key: worlds Primus
+3005, Secundus 3206, Tertius 3107, QUATERNUS 3008, Quintus 3208, with captions (see map_26).
+Its hex numbers duplicate numbers that are NOT on the display.
+DOUBTS [?]: whether partial(p) hexes are playable is not stated on the map; they are listed
+because their hex numbers are printed inside the outline. None of them contains a world.

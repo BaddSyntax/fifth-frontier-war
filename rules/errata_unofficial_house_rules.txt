@@ -1,0 +1,126 @@
+SOURCE: ..\..\FFW ERRATA.doc (text extracted with antiword, verbatim; only this header added)
+TITLE: FIFTH FRONTIER WAR - UNOFFICIAL ERRATA, ADDENDA and CLARIFICATIONS (author unknown)
+WARNING: These are UNOFFICIAL house rules / variants, NOT corrections of printing errors. Several CHANGE
+the game (new squadrons, altered jump numbers, new combat rules). They are NOT applied to any other file.
+Use only if the players agree to adopt them.
+
+                             FIFTH FRONTIER WAR
+                UNOFFICIAL ERRATA, ADDENDA and CLARIFICATIONS
+
+RULE #3 - Refueling (ADDITION): The first sentence in the  fourth  paragraph
+of this section should read  "Refueling  occurs  at  any  point  during  the
+movement phase." A squadron therefore  may  refuel  and  jump  in  the  same
+Movement Phase. One could, for example, jump into an enemy  system,  conquer
+its  world  the  same  turn,  then  (Refueling  Code  and/or  Fuel   Sources
+permitting) refuel in zero time at the start of  the  next  turn's  Movement
+Phase and jump out immediately.
+
+RULE #3  -  Refueling  -  Tankers  (CLARIFICATION):  Tankers  do  not  allow
+squadrons to jump to hexes  without  systems,  refuel,  and  jump  again  --
+unless the owning player is willing to leave the  tanker  permanently  stuck
+in deep space. The key rules section reads as follows:
+
+   "A tanker squadron may refuel squadrons in zero time, regardless  of  the
+   squadrons' refueling codes.  A  tanker  may  refuel  itself  (or  another
+   tanker), counting as all six squadrons it may refuel; this allows  it  to
+   jump again but does not replenish its ability to refuel squadrons. If any
+   or all of a tanker's ability to refuel squadrons is used in a turn,  then
+   the tanker may not refuel any squadron until after the tanker itself  has
+   refueled at any fuel source other than a tanker."
+
+   The language is a bit dense, but a careful reading reveals the intent.  A
+tanker that jumps to a hex without a system can  either  refuel  itself  and
+jump out, OR refuel up  to  four  squadrons  and  remain  there  permanently
+(because there's no way to refuel it -- even with another tanker).  Of  what
+use are tankers, then? The answer  is  that  a  tanker  converts  a  limited
+number of  unstreamlined  squadrons  (equal  to  its  Defense  Factor)  into
+partially-streamlined ones. It works like this. A fleet jumps into a  system
+with a gas giant where its unstreamlined squadrons would  normally  have  to
+delay in order to refuel. However, a tanker  with  the  fleet  refuels  four
+unstreamlined squadrons in zero time after jumping in, refuels  itself  from
+the gas giant in zero time at the start of the next Movement Phase, and  the
+fleet jumps on without any delay.
+
+RULE #4 - Combat  -  Space  Combat  (ADDITION):  If  hostile  squadrons  are
+located in the same hex but none of them has an Attack Factor,  each  player
+is given a notional Attack Factor of one (1) for each three  such  squadrons
+(or fraction thereof) which he has present in the hex.
+
+Rationale: Combat between hostile squadrons in the same  hex  is  mandatory,
+but the existing rules do not explain how to resolve  situations  where  all
+of them lack Attack Factors.
+
+RULE #4 - Combat - Disengaging (CLARIFICATION): Any fueled squadron  with  a
+Jump Number greater than zero may disengage even if it  is  not  part  of  a
+fleet. However,  all  squadrons  that  belong  to  a  fleet  must  disengage
+together; they cannot disengage to different hexes.
+
+Rationale: This does away with absurd situations  where  detached  squadrons
+capable of jumping are forced to fight to the death  against  massive  enemy
+forces simply because they are not in a fleet.
+
+RULE #4 - Combat - Interface Combat (CLARIFICATION): The  lowest  column  on
+the SDB vs. Squadron Combat Table requires firing SDBs  to  have  a  current
+strength of 10 or greater. If a world's SDBs  have  a  current  strength  of
+less than 10 (even when at full strength)  they  cannot  inflict  damage  on
+enemy squadrons -- though they can  still  engage  in  Surface  Bombing  and
+block the transfer of enemy ground troops to and from hostile fleets.
+
+RULE #6 - Reinforcements and Replacements - Regular Imperial  Reinforcements
+(ADDITION): In all cases where the result of the  die  rolled  for  Imperial
+Reinforcements  cannot  be  fully  applied  because  there  are  no   longer
+sufficient units of the indicated type(s)  available,  the  Imperial  Player
+receives only those units that are still available and ignores the  rest  of
+the  result.  For  example,  the   Imperial   player   rolls   a   "1"   for
+reinforcements, indicating that he should receive 5 cruiser squadrons and  1
+fleet. If, however, there are only 2 cruiser squadrons and  no  fleets  that
+are not already in play, he  receives  only  the  2  cruiser  squadrons  and
+ignores the rest of the result. This means  that  it  is  possible  for  the
+Imperial Player to roll an Imperial Reinforcements  result  that  cannot  be
+implemented at all -- in which  case  he  receives  no  reinforcements  that
+turn.
+
+COUNTERS - Named Imperial  Colonial  Squadrons  (ADDITION):  Two  new  named
+colonial squadrons (J2  BatRon  2-3-4  Unstreamlined  and  J2  CruRon  0-2-4
+Partial) are placed at Vilis and one (J2  CruRon  0-2-4  Partial)  at  Garda
+Vilis as part of the Imperial initial deployment.
+
+Rationale: All worlds with populations of 8+ and  tech  levels  of  9+  have
+colonial squadrons -- except Rhylanor, Vilis and Garda Vilis.  There  is  no
+logical reason for these omissions, though adding  several  TL-15  squadrons
+(likely J-4) at Rhylanor could significantly impact  game  balance  and  the
+course of play. That rationale does not apply in  the  cases  of  Vilis  and
+Garda Vilis.
+
+COUNTERS - Named Imperial Colonial Squadrons (CHANGE): The Jump  Numbers  of
+all named Imperial colonial squadrons except  those  at  Jewell,  Efate  and
+Wochiers are raised by one.
+
+Rationale: Except for those at Efate, Jewel, and  Wochiers,  named  Imperial
+colonial squadrons are badly underrated in jump number.  Regina,  Alell  and
+Extolay, all TL-10 systems capable of building J-2 ships have  J-1  colonial
+squadrons. Feri and Equus, TL-11 systems with J-3 technology, both have  J-2
+colonial squadrons, while Zivije and Porozlo, also TL-11, have J-1  colonial
+squadrons! Most Zhodani colonial squadrons, by contrast,  have  the  maximum
+jump available at their system's tech level. The  only  exceptions  are  the
+three at TL-9 Riverland, which are J-2 even though  Jump-1  is  the  maximum
+possible at TL-9! One could assume that the Zhodani colonial squadrons  were
+not built in their home systems, but instead were "cascaded" down  from  the
+regular naval forces as more advanced ships  became  available.  Yet,  since
+the Imperial Navy is more advanced technologically, applying the same  logic
+to Imperial colonial squadrons would suggest that they  should  have  higher
+jump numbers than their Zhodani counterparts -- not lower.
+
+COUNTERS - Numbered Imperial Colonial Squadrons (CHANGE): The  Jump  Numbers
+of the two numbered 3-3-6 colonial battle squadrons and three numbered  1-2-
+6 colonial cruiser squadrons should be reduced to three.
+
+Rationale: This counterbalances the upgrading  of  named  Imperial  colonial
+squadrons and also reflects common sense. Since the Imperial Rimward  Forces
+comprise those colonial squadrons in Lunion and Mora subsectors,  there  are
+only six systems from which they can come -- Adabicci and  Fornice  (TL-12),
+Lunion and Strouden (TL-13), Pallique (TL-14), and Mora  (TL-15).  The  last
+four can manufacture J-4 starships (and therefore supply the 5-4-8  Batrons,
+and 3-2-8 and 2-2-8  CruRons),  but  the  first  two  are  only  capable  of
+building J-3 starships.
+

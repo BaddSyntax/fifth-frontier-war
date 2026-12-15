@@ -1,0 +1,47 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), world boxes
+Worlds S-Z plus numbered worlds (36 boxes)
+# One line per world box. Fields transcribed exactly as printed; "-" = a dash printed in that position (none);
+# bases "-" = nothing printed between starport and tech level. hex is blank: the boxes print NO hex number
+# (hexes come from the stellar display; to be merged separately). water yes = dot printed (water fuel available).
+# atmosphere from inner-box colour (light blue=hospitable, grey=inhospitable, white/cream=vacuum), zone from outer frame
+# (red=Red Zone, yellow=Amber Zone, plain dark=none); both classified by pixel sampling. map_block: TL/TC/TR/BL/BR =
+# top-left/top-centre/top-right/bottom-left/bottom-right box block; c/r = column/row within block counted from its top-left.
+# Full field meanings: see map_10_world_box_legend.txt.
+name | hex | starport | tech | bases | system_ships | battalions | water | atmosphere | zone | map_block(col,row) | note
+Sansibar |  | B | 10 | non-Imperial naval(◆) | - | - | no | vacuum | none | BL c5 r2 |
+Saurus |  | D | 7 | - | - | 2 | yes | hospitable | none | BL c5 r3 |
+Sheyou |  | B | 10 | non-Imperial naval(◆) | 1 | 150 | yes | hospitable | none | TL c7 r3 |
+Shionthy |  | X | 8 | - | - | 20 | no | vacuum | red | TR c5 r8 |
+Sonthert |  | X | 3 | - | - | - | yes | inhospitable | red | BR c5 r8 |
+Stave |  | E | 2 | - | - | - | yes | hospitable | none | TL c8 r1 |
+Stellatio |  | D | 4 | - | - | - | no | inhospitable | none | BL c5 r4 |
+Tavonni |  | E | 0 | - | - | - | yes | hospitable | none | BL c5 r5 |
+Terra Nova |  | C | 10 | - | - | - | yes | hospitable | none | BL c5 r6 |
+Tionale |  | C | 8 | - | - | - | yes | inhospitable | amber | BL c6 r2 |
+Treece |  | D | 8 | - | 5 | 2C | yes | inhospitable | none | BR c6 r1 |
+Tremous |  | B | 12 | - | - | - | yes | vacuum | none | BL c6 r3 |
+Tureded |  | C | 9 | - | - | 1 | yes | hospitable | none | BR c6 r2 |
+Uakye |  | B | 13 | - | - | - | yes | inhospitable | none | TR c6 r1 |
+Uthilh |  | A | 10 | non-Imperial naval(◆) | - | - | yes | hospitable | none | TC c2 r2 |
+Utoland |  | C | 7 | - | - | - | yes | inhospitable | none | TL c8 r2 |
+Valhalla |  | E | 5 | - | - | - | yes | hospitable | none | BR c6 r3 |
+Victoria |  | X | 4 | - | - | - | yes | inhospitable | red | BR c6 r4 |
+Vilis |  | A | 10 | - | 1C | 15C | yes | inhospitable | none | BL c6 r4 |
+Violante |  | C | 10 | - | - | - | yes | hospitable | none | TR c6 r2 |
+Vreibefger |  | E | 2 | - | - | - | yes | hospitable | none | BR c6 r5 |
+Whanga |  | E | 7 | - | - | - | yes | inhospitable | none | TR c6 r3 |
+Whenge |  | D | 8 | - | - | 1 | yes | inhospitable | none | TL c9 r1 |
+Wochiers |  | E | 9 | - | 10 | 150 | no | inhospitable | none | TR c6 r4 |
+Wypoc |  | C | 12 | - | - | - | no | inhospitable | amber | BR c6 r6 |
+Ylaven |  | X | 4 | - | - | - | yes | hospitable | red | BR c6 r7 |
+Yorbund |  | C | 7 | - | - | 1 | no | inhospitable | none | TR c6 r5 |
+Yori |  | C | 13 | - | 1 | 1C | no | hospitable | none | TR c6 r6 |
+Yres |  | B | 7 | - | - | 20 | no | inhospitable | none | TR c6 r7 |
+Yurst |  | E | 5 | - | - | - | no | inhospitable | none | TR c6 r8 |
+Zenopit |  | D | 7 | - | - | 1 | no | inhospitable | none | TL c9 r2 |
+Zircon |  | C | 9 | scout(▲) | - | 1 | yes | inhospitable | none | TL c10 r1 |
+Zivije |  | C | 11 | - | 120 | 12C | no | inhospitable | none | BR c6 r8 |
+# Numbered worlds (names are catalogue numbers):
+728-907 |  | D | 0 | - | - | - | yes | hospitable | none | BL c6 r5 |
+871-438 |  | E | 0 | - | - | - | no | vacuum | none | TL c10 r2 |
+899-076 |  | E | 8 | - | - | - | yes | vacuum | none | BL c6 r6 |

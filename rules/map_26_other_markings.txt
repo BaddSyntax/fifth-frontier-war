@@ -1,0 +1,48 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map)
+FILE: map_26_other_markings.txt - all other line-work and printed text on the map sheet.
+FORMAT: numbered items: what it is - exact printed text in quotes - location (hexes, or
+sheet position as fractions x from left / y from top where no hex applies).
+
+1. BORDER-NAME LABELS (small italic text set beside the border lines; NOT separate lines):
+   "Zhodani Border" (blue, diagonal) along the 0811/0812 - 0912/0913 hexsides, below Atsa 0711.
+   "Zhodani Border" (blue, vertical) at 1215-1216, east of Rapp's World 1116.
+   "Demilitarized Independent Region Border" (cream, vertical) beside cols 12/13 rows 15-19,
+     and again beside cols 14/15 rows 16-19.
+   "Imperial Border" (red, diagonal) at 1912/2012 (below Grant 2011); at 2705/2805 (spur);
+     and in the southern tail at 1725.
+   "Vargr Border" (blue) at 2704/2705, under Balent 2704.
+   "Sword Worlds Border" (blue, diagonal) at 1625-1726, just under the tail's
+     "Imperial Border" label.
+   No arrows and no dashed lines exist on the map. The small red/blue diagonal marks seen at
+   reduced size near 1912, 2705, 1725 and 0812 are these labels. Nothing is printed at 2104
+   (checked on a zoomed crop).
+2. SUBSECTOR LINES: thin straight cream lines - see map_28.
+3. MAP OUTLINE: cream/white line enclosing the display; it cuts the partial hexes (map_20).
+4. FOLDS / SCAN SEAMS: the sheet is scanned in quadrants; the folds coincide with the
+   subsector lines between cols 20|21 and between rows 14|15. Small misregistration (a few
+   px) along them, e.g. through hex 1914; no printed content is lost.
+5. SUBSECTOR CAPITAL NAMES printed in red (legend: "Subsector Capital World Name (in red)"):
+   CRONOR 0708, JEWELL 1510, Regina 2314, Querion 1018, Frenzie 1520, Lanth 2123,
+   RHYLANOR 3120, GRAM 1627 - the same 8 hexes as the rules p.17 capital list.
+6. Red world symbols (legend "Red Zone World") and yellow symbols ("Amber Zone World") are
+   world data - see the world transcription files; not repeated here.
+7. TITLE: "FIFTH FRONTIER WAR" in large red letters on three lines, below the bottom edge of
+   the display between the southern tail and the key box (sheet x~0.44-0.52, y~0.90-0.98,
+   outside the display, south of 1826-2025).
+8. COPYRIGHT (dark text on the blue surround, right side just above the IMPERIAL
+   REINFORCEMENTS box, sheet x~0.89-0.99, y~0.51): "Copyright (c) 1981, Game Designers' Workshop" [re-verified vs high-res scan 2026-11-02: was "...Workshop." - no period printed]
+   / "All rights reserved. Printed in U.S.A." (the (c) is the circled-c symbol).
+9. KEY BOX (cream panel below the display, sheet x~0.53-0.68, y~0.87-1.00): three sample world
+   boxes with callouts "Starport type", "Tech level", "Naval base", "Scout base",
+   "System ships", "Battalions", "HOSPITABLE WORLD" (sample named Primus), "INHOSPITABLE
+   WORLD" (red frame, sample Secundus), "VACUUM WORLD" (yellow frame, sample Tertius),
+   "World name", "Water fuel available", "Red Zone code", "Amber Zone code".
+10. STELLAR LEGEND INSET (cream-outlined hex panel east of the spur, NOT part of play; printed
+   numbers 3005-3210): callouts "Imperial Naval Base", "Gas Giant (if present)",
+   "Location Number", "World Name", "Scout Base", "Border" (blue sample line), "Red Zone World",
+   "X-Boat Jump Route" (green sample lines), "Amber Zone World", "Non-Imperial Naval Base",
+   "High Population World Name", "Subsector Capital World Name (in red)"; sample worlds
+   Primus 3005, Secundus 3206, Tertius 3107 (red symbol), QUATERNUS 3008 (yellow symbol),
+   Quintus 3208 (name in red).
+11. WORLD-BOX PANELS (dark grey panels of world boxes) surround the display; transcribed in
+   other files.

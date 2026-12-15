@@ -1,0 +1,52 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), world boxes
+Worlds L-R (42 boxes)
+# One line per world box. Fields transcribed exactly as printed; "-" = a dash printed in that position (none);
+# bases "-" = nothing printed between starport and tech level. hex is blank: the boxes print NO hex number
+# (hexes come from the stellar display; to be merged separately). water yes = dot printed (water fuel available).
+# atmosphere from inner-box colour (light blue=hospitable, grey=inhospitable, white/cream=vacuum), zone from outer frame
+# (red=Red Zone, yellow=Amber Zone, plain dark=none); both classified by pixel sampling. map_block: TL/TC/TR/BL/BR =
+# top-left/top-centre/top-right/bottom-left/bottom-right box block; c/r = column/row within block counted from its top-left.
+# Full field meanings: see map_10_world_box_legend.txt.
+name | hex | starport | tech | bases | system_ships | battalions | water | atmosphere | zone | map_block(col,row) | note
+La'Belle |  | C | 3 | - | - | - | yes | hospitable | none | BR c4 r6 |
+Lanth |  | A | 11 | scout+naval(▲★) | - | - | yes | inhospitable | none | BR c4 r7 |
+Lebeau |  | B | 12 | - | - | 1 | yes | hospitable | none | BL c3 r4 |
+Louzy |  | D | 8 | - | 5C | 20K | yes | inhospitable | none | TL c3 r2 |
+Lysen |  | B | 10 | scout(▲) | - | 1 | yes | inhospitable | none | TL c3 r3 |
+Macene |  | B | 14 | naval(★) | - | - | no | vacuum | none | BR c4 r8 |
+Menorb |  | C | 7 | - | 50 | 20K | yes | hospitable | none | TR c4 r7 |
+Mirriam |  | E | 8 | naval(★) | - | - | yes | inhospitable | none | BL c3 r5 |
+Mizan-Fel |  | B | 8 | - | - | 2 | yes | hospitable | none | BL c3 r6 |
+Mjolnir |  | B | 10 | non-Imperial naval(◆) | - | - | no | inhospitable | none | BL c4 r1 |
+Mongo |  | A | 10 | scout+naval(▲★) | - | 15 | yes | hospitable | none | TL c4 r1 |
+Moughas |  | C | 11 | - | - | 1 | yes | hospitable | none | TR c4 r8 |
+Nakege |  | D | 2 | - | - | - | yes | inhospitable | amber | TL c4 r2 |
+Narval |  | D | 6 | non-Imperial naval(◆) | - | 3 | yes | inhospitable | amber | TL c4 r3 |
+Nerewhon |  | E | 7 | - | - | - | yes | inhospitable | none | TL c5 r1 |
+Ninjar |  | A | 12 | non-Imperial naval(◆) | - | 1 | yes | vacuum | none | TL c5 r2 |
+Pandrin |  | B | 3 | - | - | - | no | hospitable | none | TC c2 r1 |
+Paya |  | A | 9 | naval(★) | - | - | yes | hospitable | none | TR c5 r1 |
+Pequan |  | E | 4 | - | - | - | yes | hospitable | none | TL c5 r3 |
+Phlume |  | C | 8 | - | - | 20 | yes | hospitable | none | BL c4 r2 |
+Pirema |  | D | 5 | - | - | - | yes | inhospitable | none | BR c5 r1 |
+Pixie |  | A | 13 | naval(★) | - | - | no | vacuum | none | TR c5 r2 |
+Plaven |  | E | 3 | - | - | - | yes | inhospitable | none | TL c6 r1 |
+Porozlo |  | A | 10 | - | 1K | 150K | yes | hospitable | none | BR c5 r2 |
+Pscias |  | X | 1 | - | - | - | yes | hospitable | red | TR c5 r3 |
+Quar |  | B | 11 | naval(★) | 1 | 12 | yes | inhospitable | amber | TL c6 r2 |
+Quare |  | B | 9 | - | - | - | no | vacuum | none | BL c4 r3 |
+Querion |  | B | 9 | non-Imperial naval(◆) | 1 | 150 | yes | hospitable | none | BL c4 r4 |
+Quopist |  | B | 10 | - | - | 15 | yes | hospitable | amber | BR c5 r3 |
+Rangent |  | E | 7 | - | - | 2 | yes | inhospitable | none | BL c4 r5 |
+Rapp's W. |  | C | 8 | non-Imperial naval(◆) | - | - | yes | inhospitable | none | BL c4 r6 | abbrev. of Rapp's World (name printed in stellar display)
+Rasatt |  | E | 7 | - | - | 1 | yes | hospitable | none | TL c6 r3 |
+Rech |  | D | 6 | - | - | 3 | yes | inhospitable | none | BR c5 r4 |
+Regina |  | A | 10 | scout+naval(▲★) | 10 | 15C | yes | hospitable | none | TR c5 r4 |
+Rethe |  | E | 8 | - | 5C | 20K | no | inhospitable | none | TR c5 r5 |
+Rhise |  | C | 10 | - | - | - | no | vacuum | amber | BR c5 r5 |
+Rhylanor |  | A | 15 | scout+naval(▲★) | 2C | 5C | yes | inhospitable | none | BR c5 r6 |
+Risek |  | A | 10 | naval(★) | - | - | yes | inhospitable | none | BR c5 r7 |
+Riverland |  | C | 9 | - | 1K | 150K | yes | hospitable | amber | TL c7 r1 |
+Roup |  | C | 6 | scout(▲) | - | 3K | yes | inhospitable | amber | TR c5 r6 |
+Ruby |  | B | 11 | scout(▲) | - | - | no | vacuum | none | TL c7 r2 |
+Ruie |  | C | 7 | - | 50 | 2K | yes | inhospitable | amber | TR c5 r7 |

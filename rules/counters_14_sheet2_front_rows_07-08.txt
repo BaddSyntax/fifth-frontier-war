@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 30 (countersheet 2, front)
+Rows 7-8. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S2F r07c01 | bg=blue fg=black | Zhodani regular | TROOP size=XXXX(field army) type=infantry mob=grav id=1 CF-TL=5C-14 elite=no | back S2B r07c15: blank
+S2F r07c02 | bg=blue fg=black | Zhodani regular | TROOP size=XXXX(field army) type=infantry mob=grav id=2 CF-TL=5C-14 elite=no | back S2B r07c14: blank
+S2F r07c03 | bg=blue fg=black | Zhodani regular | TROOP size=XXXX(field army) type=infantry mob=grav id=3 CF-TL=5C-14 elite=no | back S2B r07c13: blank
+S2F r07c04 | bg=blue fg=black | Zhodani regular | TROOP size=XXXX(field army) type=infantry mob=grav id=4 CF-TL=5C-14 elite=no | back S2B r07c12: blank
+S2F r07c05 | bg=blue fg=black | Zhodani regular | TROOP size=XXXX(field army) type=infantry mob=grav id=5 CF-TL=5C-14 elite=no | back S2B r07c11: blank
+S2F r07c06 | bg=blue fg=black | Zhodani regular | TROOP size=XXXX(field army) type=infantry mob=grav id=7 CF-TL=5C-14 elite=no | back S2B r07c10: blank
+S2F r07c07 | bg=blue fg=black | Zhodani regular | TROOP size=XXXX(field army) type=infantry mob=grav id=10 CF-TL=5C-14 elite=no | back S2B r07c09: blank
+S2F r07c08 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=tank mob=grav id=1 CF-TL=20-14 elite=yes(dot) | back S2B r07c08: blank
+S2F r07c09 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=tank mob=grav id=2 CF-TL=20-14 elite=no | back S2B r07c07: blank
+S2F r07c10 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=armored cavalry mob=grav id=1 CF-TL=20-14 elite=no | back S2B r07c06: blank
+S2F r07c11 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=infantry mob=grav id=1 CF-TL=20-14 elite=no | back S2B r07c05: blank
+S2F r07c12 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=jump troop mob=grav id=1 CF-TL=20-14 elite=no | back S2B r07c04: blank
+S2F r07c13 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=tank mob=grav id=3 CF-TL=20-14 elite=no | back S2B r07c03: blank
+S2F r07c14 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=armored infantry mob=grav id=6 CF-TL=20-14 elite=no | back S2B r07c02: blank
+S2F r07c15 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=armored infantry mob=grav id=7 CF-TL=20-14 elite=no | back S2B r07c01: blank
+
+S2F r08c01 | bg=blue fg=black | Zhodani regular | TROOP size=XXX(corps) type=armored cavalry mob=grav id=8 CF-TL=1C-14 elite=yes(dot) | back S2B r08c15: blank
+S2F r08c02 | bg=blue fg=black | Zhodani regular | TROOP size=XXX(corps) type=infantry mob=grav id=2 CF-TL=1C-14 elite=no | back S2B r08c14: blank
+S2F r08c03 | bg=blue fg=black | Zhodani regular | TROOP size=XXX(corps) type=tank mob=grav id=5 CF-TL=1C-14 elite=no | back S2B r08c13: blank
+S2F r08c04 | bg=blue fg=black | Zhodani regular | TROOP size=XXX(corps) type=tank mob=grav id=7 CF-TL=1C-14 elite=no | back S2B r08c12: blank
+S2F r08c05 | bg=blue fg=black | Zhodani regular | TROOP size=XXX(corps) type=infantry mob=grav id=39 CF-TL=1C-14 elite=no | back S2B r08c11: blank
+S2F r08c06 | bg=blue fg=black | Zhodani regular | TROOP size=XXXX(field army) type=tank mob=grav id=48 CF-TL=5C-13 elite=no | back S2B r08c10: blank
+S2F r08c07 | bg=blue fg=black | Zhodani regular | TROOP size=XXXX(field army) type=tank mob=grav id=17 CF-TL=5C-14 elite=no | back S2B r08c09: blank
+S2F r08c08 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=infantry mob=grav id=23 CF-TL=20-14 elite=no | back S2B r08c08: blank
+S2F r08c09 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=armored cavalry mob=grav id=75 CF-TL=20-13 elite=no | back S2B r08c07: blank
+S2F r08c10 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=infantry mob=grav id=100 CF-TL=20-13 elite=no | back S2B r08c06: blank
+S2F r08c11 | bg=blue fg=black | Zhodani regular | TROOP size=XX(division) type=tank mob=grav id=43 CF-TL=20-13 elite=yes(dot) | back S2B r08c05: blank
+S2F r08c12 | bg=blue fg=black | Zhodani regular | TROOP size=III(regiment) type=armored infantry mob=grav id=1017 CF-TL=5-14 elite=no | back S2B r08c04: blank
+S2F r08c13 | bg=blue fg=black | Zhodani regular | TROOP size=III(regiment) type=infantry mob=grav id=1391 CF-TL=5-14 elite=no | back S2B r08c03: blank
+S2F r08c14 | bg=blue fg=black | Zhodani regular | TROOP size=III(regiment) type=infantry mob=grav id=1572 CF-TL=5-13 elite=no | back S2B r08c02: blank
+S2F r08c15 | bg=blue fg=black | Zhodani regular | TROOP size=III(regiment) type=tank mob=grav id=84 CF-TL=5-13 elite=no | back S2B r08c01: blank
+

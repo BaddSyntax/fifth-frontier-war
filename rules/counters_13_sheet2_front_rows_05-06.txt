@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 30 (countersheet 2, front)
+Rows 5-6. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S2F r05c01 | bg=blue fg=black | Zhodani regular squadron | SQUADRON A3(assault carrier,jump 3) ref=S sil=finned rocket A-B-D=0-0-4 | back S2B r05c15: A3 ref=S "AR 36" A-B-D=0-0-2
+S2F r05c02 | bg=blue fg=black | Zhodani regular squadron | SQUADRON A3(assault carrier,jump 3) ref=S sil=finned rocket A-B-D=0-0-4 | back S2B r05c14: A3 ref=S "AR 35" A-B-D=0-0-2
+S2F r05c03 | bg=blue fg=black | Zhodani regular squadron | SQUADRON A3(assault carrier,jump 3) ref=S sil=finned rocket A-B-D=0-0-4 | back S2B r05c13: A3 ref=S "AR 34" A-B-D=0-0-2
+S2F r05c04 | bg=blue fg=black | Zhodani regular squadron | SQUADRON A3(assault carrier,jump 3) ref=S sil=finned rocket A-B-D=0-0-4 | back S2B r05c12: A3 ref=S "AR 33" A-B-D=0-0-2
+S2F r05c05 | bg=blue fg=black | Zhodani regular squadron | SQUADRON S3(scout,jump 3) ref=S sil=small cone A-B-D=0-6-3 | back S2B r05c11: S2 ref=S "SR 67" A-B-D=0-3-2 [front/back differ: jump 3->2]
+S2F r05c06 | bg=blue fg=black | Zhodani regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-8-4 | back S2B r05c10: ID only "SR 72" (no code/ref/factors)
+S2F r05c07 | bg=blue fg=black | Zhodani regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-4-4 | back S2B r05c09: ID only "SR 71" (no code/ref/factors)
+S2F r05c08 | bg=light blue fg=black | Zhodani psionic troops (Guards) | TROOP size=XX(division) type=armored infantry mob=grav id=1 Gd CF-TL=20-14 elite=no | back S2B r05c08: blank
+S2F r05c09 | bg=light blue fg=black | Zhodani psionic troops (Guards) | TROOP size=XX(division) type=armored infantry mob=grav id=2 Gd CF-TL=20-14 elite=no | back S2B r05c07: blank
+S2F r05c10 | bg=light blue fg=black | Zhodani psionic troops (Guards) | TROOP size=XX(division) type=jump troop mob=grav id=3 Gd CF-TL=20-14 elite=no | back S2B r05c06: blank
+S2F r05c11 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter A (printed rotated) at right of box, word 'Covert' below; no size/factors | back S2B r05c05: GUERRILLA back: boxed 'G', ID letter A (rotated), word 'Overt'
+S2F r05c12 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter B (printed rotated) at right of box, word 'Covert' below; no size/factors | back S2B r05c04: GUERRILLA back: boxed 'G', ID letter B (rotated), word 'Overt'
+S2F r05c13 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter C (printed rotated) at right of box, word 'Covert' below; no size/factors | back S2B r05c03: GUERRILLA back: boxed 'G', ID letter C (rotated), word 'Overt'
+S2F r05c14 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter D (printed rotated) at right of box, word 'Covert' below; no size/factors | back S2B r05c02: GUERRILLA back: boxed 'G', ID letter D (rotated), word 'Overt'
+S2F r05c15 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter E (printed rotated) at right of box, word 'Covert' below; no size/factors | back S2B r05c01: GUERRILLA back: boxed 'G', ID letter E (rotated), word 'Overt'
+
+S2F r06c01 | bg=blue fg=black | Zhodani regular squadron | SQUADRON A3(assault carrier,jump 3) ref=S sil=finned rocket A-B-D=0-0-4 | back S2B r06c15: A3 ref=S "AR 40" A-B-D=0-0-2
+S2F r06c02 | bg=blue fg=black | Zhodani regular squadron | SQUADRON A3(assault carrier,jump 3) ref=S sil=finned rocket A-B-D=0-0-4 | back S2B r06c14: A3 ref=S "AR 39" A-B-D=0-0-2
+S2F r06c03 | bg=blue fg=black | Zhodani regular squadron | SQUADRON A3(assault carrier,jump 3) ref=S sil=finned rocket A-B-D=0-0-4 | back S2B r06c13: A3 ref=S "AR 38" A-B-D=0-0-2
+S2F r06c04 | bg=blue fg=black | Zhodani regular squadron | SQUADRON A3(assault carrier,jump 3) ref=S sil=finned rocket A-B-D=0-0-4 | back S2B r06c12: A3 ref=S "AR 37" A-B-D=0-0-2
+S2F r06c05 | bg=blue fg=black | Zhodani regular squadron | SQUADRON S3(scout,jump 3) ref=S sil=small cone A-B-D=0-7-7 | back S2B r06c11: S2 ref=S "SR 68" A-B-D=0-3-3 [front/back differ: jump 3->2]
+S2F r06c06 | bg=blue fg=black | Zhodani regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-8-5 | back S2B r06c10: ID only "SR 74" (no code/ref/factors)
+S2F r06c07 | bg=blue fg=black | Zhodani regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-6-4 | back S2B r06c09: ID only "SR 73" (no code/ref/factors)
+S2F r06c08 | bg=light blue fg=black | Zhodani psionic troops (Guards) | TROOP size=XX(division) type=armored infantry mob=grav id=4 Gd CF-TL=20-14 elite=no | back S2B r06c08: blank
+S2F r06c09 | bg=light blue fg=black | Zhodani psionic troops (Guards) | TROOP size=XXX(corps) type=infantry mob=grav id=GD CF-TL=1C-14 elite=no | back S2B r06c07: blank
+S2F r06c10 | bg=light blue fg=black | Zhodani psionic troops (Guards) | TROOP size=XX(division) type=jump troop mob=grav id=5 Gd CF-TL=20-14 elite=no | back S2B r06c06: blank
+S2F r06c11 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter F (printed rotated) at right of box, word 'Covert' below; no size/factors | back S2B r06c05: GUERRILLA back: boxed 'G', ID letter F (rotated), word 'Overt'
+S2F r06c12 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter G (printed rotated) at right of box, word 'Covert' below; no size/factors | back S2B r06c04: GUERRILLA back: boxed 'G', ID letter G (rotated), word 'Overt'
+S2F r06c13 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter H (printed rotated) at right of box, word 'Covert' below; no size/factors | back S2B r06c03: GUERRILLA back: boxed 'G', ID letter H (rotated), word 'Overt'
+S2F r06c14 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter I (printed rotated; looks like '-') at right of box, word 'Covert' below; no size/factors | back S2B r06c02: GUERRILLA back: boxed 'G', ID letter I (rotated), word 'Overt'
+S2F r06c15 | bg=light blue fg=black | Zhodani Ine Givar guerrilla | GUERRILLA: boxed 'G' symbol, ID letter J (printed rotated) at right of box, word 'Covert' below; no size/factors | back S2B r06c01: GUERRILLA back: boxed 'G', ID letter J (rotated), word 'Overt'
+

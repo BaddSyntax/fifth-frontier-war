@@ -1,0 +1,25 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 22 (page header "COMBAT RESULTS TABLES" / "FIFTH FRONTIER WAR"; no printed page number)
+CHART: SQUADRON AGAINST SDB COMBAT TABLE
+Column group header: "Total Bombardment Factor". Row header: "SD Boats" (printed at both
+the left and right edge). "d" = printed lower-case d. "-" = no result (printed dash).
+Abbreviations: C = 100, K = 1000.
+
+SD Boats |  1 |  3 |  6 | 12 | 18 | 24 | 30 | 36 | 42 | 48 | SD Boats
+1        | 80 | 90 |  d |  d |  d |  d |  d |  d |  d |  d | 1
+2        | 70 | 80 | 90 |  d |  d |  d |  d |  d |  d |  d | 2
+5        | 60 | 70 | 80 | 90 |  d |  d |  d |  d |  d |  d | 5
+10       | 50 | 60 | 70 | 80 | 90 |  d |  d |  d |  d |  d | 10
+12       | 40 | 50 | 60 | 70 | 80 | 90 |  d |  d |  d |  d | 12
+15       | 30 | 40 | 50 | 60 | 70 | 80 | 90 |  d |  d |  d | 15
+20       | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 |  d |  d | 20
+50       | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 |  d | 50
+1C       |  - | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 1C
+120      |  - |  - | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 120
+150      |  - |  - |  - | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 150
+2C       |  - |  - |  - |  - | 10 | 20 | 30 | 40 | 50 | 60 | 2C
+5C       |  - |  - |  - |  - |  - | 10 | 20 | 30 | 40 | 50 | 5C
+1K       |  - |  - |  - |  - |  - |  - | 10 | 20 | 30 | 40 | 1K
+12C      |  - |  - |  - |  - |  - |  - |  - | 10 | 20 | 30 | 12C
+15C      |  - |  - |  - |  - |  - |  - |  - |  - | 10 | 20 | 15C
+2K       |  - |  - |  - |  - |  - |  - |  - |  - |  - | 10 | 2K
+5K       |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 5K

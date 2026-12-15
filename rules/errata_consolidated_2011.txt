@@ -1,0 +1,63 @@
+SOURCE: ..\..fw_consolidated_errata.txt (copied verbatim; only this header added)
+TITLE: Fifth Frontier War -- Consolidated Errata (11-Mar-2011)
+NOTE: Every item below was checked against the extracted data; see errata_printed_inconsistencies.txt.
+
+   Fifth Frontier War -- Consolidated Errata (11-Mar-2011)
+
+A. Imperial Order of Battle
+
+   Imperial Forces
+
+   1. There are six, not eight huscarle troop units.
+   2. There are ten, not nine mercenary units.
+   3. The GV colonial troop unit is deployed at Garda Villa.
+
+   Required Placements
+
+   1. Efate is in hex 2109, not 2108.
+
+   Reinforcements
+
+   1. There are 30 battle squadrons and 20 cruiser squadrons available as
+      reinforcements, rather than 32 and 26, as indicated.
+
+   
+2. The entry hex for Imperial Reinforcements is 3218, not 2218.
+
+B. Zhodani Order of Battle
+
+   Zhodani Forces
+
+   1. In the first four listings, the words squadrons and troops should be
+      interchanged.
+
+   2. There are seven named and nine numbered colonial troops. There are
+      eight named and eight numbered colonial squadrons.
+      
+C. Counters
+
+   1. The Zhodani 5-2-5 cruiser with no streamlining code is streamlined.
+   
+D. The Rules
+
+   1. Game Components, The Map: There is no water coding of worlds on the 
+      stellar display; the coding is on the world boxes only.
+   
+   2. Game Components, The Map: 
+        The names of subsector capitals are in red. 
+        Capital letters show high population worlds.  
+        Travel Zone amber and
+ red worlds are shown by thecolor of the world symbol, not the color of the world name.
+      
+   3. Combat, Interface, System Defense: The example on squadrons attacking 
+      SDBs is somewhat mis-stated.  the last three sentences should read: 
+      "On the table, the intersection of the 36 column (used for the 40 
+      bombardment factors) and the 1C row (used for the 100 SDBs) is a 70.  
+      If the modified roll was 0, then this 70 would be the combat result.  
+      Since the modified roll was -3, counting three columns shows that the 
+      combat result for this attack is 40."
+
+   4. Combat, Surface: The example contains a mistake. A four column shift
+      to the right would result in 1:1 odds, not 1.5:1 as is stated. A die
+      roll of 6 would cause 10% losses instead of 20%. To keep the rest of
+      the example consistent, assume a 5 was rolled instead.

@@ -1,0 +1,21 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 12-12 (printed page(s) 11-11)
+SECTION: 4. COMBAT (continued: Losses and the Percentage Loss Table, Space Combat)
+
+Losses and the Percentage Loss Table: Troop units, defense units, and SDB units receive percentage losses in combat. These losses are always based on the full (printed) strength of the unit. Thus, multiple percentage losses to a unit are additive. Example: A troop unit receives 10% losses in a combat. In a subsequent combat, the troop unit receives 40% losses; thus, its total losses are now at 50%. In a later combat, the unit receives 50% losses, and it now has suffered 100% loss.
+
+When the percentage loss to a unit reaches or exceeds 100%, the unit is totally eliminated. For a troop unit, simply remove its counter from play. For a defense or SDB unit, simply consider the world as no longer having any such unit.
+
+Losses are shown through the use of casualty markers. Stack an appropriate casualty marker under a troop unit to show losses to the unit, and exchange the marker for one of greater value when the unit takes more losses. For example, a troop unit receiving 20% losses would have a 20 casualty marker stacked under the unit, and if the unit later receives 10% losses then this marker would be exchanged for a 30 casualty marker. Losses to a defense or SDB unit are shown by placing the casualty marker on top of the appropriate factor on the world box. When such a unit suffers 100% losses, place a blank marker over the factor on the world box.
+
+Troop, defense, and SDB units which have taken losses use their current strengths in combat, not their full strengths. The current strength of a unit can be found on the percentage loss table, by cross-indexing the full factor of the unit with the percentage loss of the unit. Thus, a 50-factor corps that has suffered 40% losses would have a current strength of 30.
+
+The current strength of a troop unit is used for transport purposes. For example, a 50-factor corps that has suffered 60% losses would have a current strength of 20 and thus could be transported by a battle squadron.
+
+Squadrons do not take percentage losses. Instead, most squadrons are backprinted, allowing the squadrons to operate at reduced strengths after taking battle damage. Squadrons operating at reduced strength are eliminated upon taking further battle damage. Various scout squadrons are not backprinted and are totally eliminated upon taking battle damage.
+
+Space Combat: Combat between opposing squadrons occupying the same hex is mandatory. Space combat is fought in a series of combat rounds, continuing until one side or the other is destroyed or disengages.
+
+Each combat round consists of a simultaneous exchange of fire between the opposing squadrons. Each player totals the attack factors of his squadrons and uses this total to determine the column used on the space combat results table. A player uses the column that most closely approximates without exceeding his total attack factor. For example, a total of 29 attack factors would fire using the 24 column. Each player rolls one die and cross-indexes his roll with the correct column to determine the combat result. The combat result will be either a number, representing the battle damage inflicted upon the enemy squadrons, or a dash, indicating that the fire had no effect. Combat results are assessed at the end of the round.
+
+If a player's total attack factor exceeds 48 (the highest numbered column on the table), then the player splits his total attack factor to make a multiple attack that round. The attack factor is split into multiples of 48 until a remainder less than 48 is reached. One attack is made on the 48 column for
+[continued in next file]

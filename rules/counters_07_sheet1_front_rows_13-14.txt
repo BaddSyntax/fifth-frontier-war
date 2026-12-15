@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 28 (countersheet 1, front)
+Rows 13-14. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S1F r13c01 | bg=red fg=black | Imperial regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=4-4-6 | back S1B r13c15: C3 ref=P "CR 216" A-B-D=2-2-3 [front/back differ: jump 4->3]
+S1F r13c02 | bg=red fg=black | Imperial regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=4-4-6 | back S1B r13c14: C3 ref=P "CR 215" A-B-D=2-2-3 [front/back differ: jump 4->3]
+S1F r13c03 | bg=red fg=black | Imperial regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=4-4-6 | back S1B r13c13: C3 ref=P "CR 214" A-B-D=2-2-3 [front/back differ: jump 4->3]
+S1F r13c04 | bg=red fg=black | Imperial regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=4-4-6 | back S1B r13c12: C3 ref=P "CR 213" A-B-D=2-2-3 [front/back differ: jump 4->3]
+S1F r13c05 | bg=red fg=black | Imperial regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=4-4-6 | back S1B r13c11: C3 ref=P "CR 212" A-B-D=2-2-3 [front/back differ: jump 4->3]
+S1F r13c06 | bg=red fg=black | Imperial regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=4-4-6 | back S1B r13c10: C3 ref=P "CR 211" A-B-D=2-2-2 [front/back differ: jump 4->3]
+S1F r13c07 | bg=red fg=black | Imperial regular squadron | SQUADRON T3(tanker,jump 3) ref=P sil=tanker block A-B-D=0-0-4 | back S1B r13c09: T3 ref=P "TR 10" A-B-D=0-0-2
+S1F r13c08 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=8-0-4 | back S1B r13c08: B4 ref=U "BR 502" A-B-D=4-0-2 [front/back differ: jump 3->4]
+S1F r13c09 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=8-0-4 | back S1B r13c07: B4 ref=U "BR 503" A-B-D=4-0-2 [front/back differ: jump 3->4]
+S1F r13c10 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=8-0-4 | back S1B r13c06: B4 ref=U "BR 501" A-B-D=4-0-2 [front/back differ: jump 3->4]
+S1F r13c11 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=4-4-4 | back S1B r13c05: B4 ref=U "BR 646" A-B-D=2-2-2 [front/back differ: jump 3->4]
+S1F r13c12 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=4-4-4 | back S1B r13c04: B4 ref=U "BR 645" A-B-D=2-2-2 [front/back differ: jump 3->4]
+S1F r13c13 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=4-4-4 | back S1B r13c03: B4 ref=U "BR 644" A-B-D=2-2-2 [front/back differ: jump 3->4]
+S1F r13c14 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=4-4-4 | back S1B r13c02: B4 ref=U "BR 643" A-B-D=2-2-2 [front/back differ: jump 3->4]
+S1F r13c15 | bg=red fg=black | Imperial regular squadron | SQUADRON B2(battle,jump 2) ref=P sil=bust A-B-D=5-1-3 | back S1B r13c01: B2 ref=P "BR 780" A-B-D=2-0-2
+
+S1F r14c01 | bg=red fg=black | Imperial regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-4-6 | back S1B r14c15: C2 ref=S "CR 893" A-B-D=1-2-3 [front/back differ: jump 3->2]
+S1F r14c02 | bg=red fg=black | Imperial regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-4-6 | back S1B r14c14: C2 ref=S "CR 381" A-B-D=1-2-3 [front/back differ: jump 3->2]
+S1F r14c03 | bg=red fg=black | Imperial regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-4-6 | back S1B r14c13: C2 ref=S "CR 363" A-B-D=1-2-3 [front/back differ: jump 3->2]
+S1F r14c04 | bg=red fg=black | Imperial regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-4-6 | back S1B r14c12: C2 ref=S "CR 359" A-B-D=1-2-3 [front/back differ: jump 3->2]
+S1F r14c05 | bg=red fg=black | Imperial regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-4-6 | back S1B r14c11: C2 ref=S "CR 358" A-B-D=1-2-3 [front/back differ: jump 3->2]
+S1F r14c06 | bg=red fg=black | Imperial regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-4-6 | back S1B r14c10: C2 ref=S "CR 356" A-B-D=1-2-3 [front/back differ: jump 3->2]
+S1F r14c07 | bg=red fg=black | Imperial regular squadron | SQUADRON T3(tanker,jump 3) ref=P sil=tanker block A-B-D=0-0-4 | back S1B r14c09: T3 ref=P "TR 11" A-B-D=0-0-2
+S1F r14c08 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=8-0-4 | back S1B r14c08: B4 ref=U "BR 507" A-B-D=4-0-2 [front/back differ: jump 3->4]
+S1F r14c09 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=8-0-4 | back S1B r14c07: B4 ref=U "BR 505" A-B-D=4-0-2 [front/back differ: jump 3->4]
+S1F r14c10 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=8-0-4 | back S1B r14c06: B4 ref=U "BR 504" A-B-D=4-0-2 [front/back differ: jump 3->4]
+S1F r14c11 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=4-4-4 | back S1B r14c05: B4 ref=U "BR 649" A-B-D=2-2-2 [front/back differ: jump 3->4]
+S1F r14c12 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=4-4-4 | back S1B r14c04: B4 ref=U "BR 642" A-B-D=2-2-2 [front/back differ: jump 3->4]
+S1F r14c13 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=2-2-2 | back S1B r14c03: B4 ref=U "BR 667" A-B-D=1-1-1 [front/back differ: jump 3->4]
+S1F r14c14 | bg=red fg=black | Imperial regular squadron | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=2-2-2 | back S1B r14c02: B4 ref=U "BR 648" A-B-D=1-1-1 [front/back differ: jump 3->4]
+S1F r14c15 | bg=red fg=black | Imperial regular squadron | SQUADRON B2(battle,jump 2) ref=P sil=bust A-B-D=5-1-3 | back S1B r14c01: B2 ref=P "BR 890" A-B-D=2-0-2
+

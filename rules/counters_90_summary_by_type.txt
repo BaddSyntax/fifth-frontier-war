@@ -1,0 +1,70 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF pages 28-33 (countersheets 1-3), counted from the counters_01..24 files;
+order-of-battle figures from PDF page 24 (Imperial OOB) and PDF page 27 (Zhodani/Sword Worlds/Vargr OOB).
+FILE: counters_90_summary_by_type.txt - counts per side/category/type, and cross-check against the orders of battle.
+
+== GRID / TOTALS ==
+Each sheet: 16 rows x 15 columns = 240 counter positions per side (counted on both sides of every sheet).
+Sheet 1 (Imperials, p28/p29): 239 printed counters + 1 blank (S1F r02c15). Sheet 2 (Zhodani, p30/p31): 240.
+Sheet 3 (Markers, p32/p33): 240 casualty markers. Total positions 720.
+
+== IMPERIAL (sheet 1) ==  count | category | what
+ 14 fleets (212th, 213th, 214th, 193rd, Corridor, 18th, 43rd, 23rd, 100th, 125th, 151st, 187th, 1st Provis., TF 17)
+ 14 admirals (precedence 1-14; #11 = Duke of Regina Aledon) | 1 warrant | 1 blank counter
+ Colonial troops (white on red) 30 = 14 numbered + 16 named:
+    XXX corps 1C x14, XXX corps 50 x1, XXXX field army 5C x5, X brigade 10 x6, XX division 20 x2,
+    III regiment 5 x1, II battalion 2 x1
+ Colonial squadrons (white on red) 30 = 14 numbered + 16 named: battle 10, cruiser 19, assault carrier 1
+ Regular troops (black on red) 30: XXXX 5C x8, XXX 1C x6, XX 20 x8, X 10 x4, III 5 x4
+ Regular squadrons (black on red) 76: battle 32, cruiser 26, assault carrier 8, scout 8, tanker 2
+ Marines (red on white) 8: III regiment 5-15 (2 elite)
+ Huscarles (red on white) 6: II battalions 1/4518-6/4518, all 1-15 elite (identified as huscarles by color
+    and because they are not marines; the counters do not print the word)
+ Mercenaries (white on orange) 10: II battalions Alpha, Beta, Gamma, Delta, Epsilon (elite), Phi, Psi;
+    Omega 1-14 printed with III (regiment) size symbol despite 1 factor;
+    XX division PSG 20-14; X brigade SPL 10-12
+== VARGR (sheet 1, black on orange) ==
+ 2 fleets (Gireel, Uthith) | 3 admirals (Thuekhs 1, Orzaekh 2, Gvungughz 3)
+ Squadrons 7: battle 2, cruiser 3, tanker 1, assault carrier 1 | Troops 8: 5C x1, 1C x3, 20 x4
+== ZHODANI (sheet 2) ==
+ 14 fleets (40th, 68th, 65th, 67th, 47th, 28th, 35th Fleet; 14th-17th Colonial; 1st-3rd Assault)
+ 14 admirals (precedence 1-14; #11 = Province Governor Shtaliajtlas)
+ Colonial troops (white on blue) 16 = 7 named (Cronor, Atsa, Sheyou, Cipango, Chwisty, Clan, Esalin)
+    + 9 numbered (476, 1067, 3112, 46, 509, 840, 397, 98, 998): 1C x2, 20 x6, 10 x4, 2 x4
+ Colonial squadrons (white on blue) 16 = 7 named + 9 numbered: battle 6, cruiser 10
+ Regular troops (black on blue) 44: 5C x9, 1C x11, 20 x14, 10 x5, 5 x4, 1 x1 (Fulacin, elite)
+ Regular squadrons (black on blue) 90: battle 46, cruiser 28, assault carrier 8, scout 6, tanker 2
+ Psionic troops (black on light blue) 6: 1 Gd-5 Gd (XX 20-14) and GD (XXX 1C-14)
+ Ine Givar guerrillas (black on light blue) 10: A-J, Covert/Overt
+== SWORD WORLDS (sheet 2, black on green) ==
+ 2 fleets (Joyeuse, Gram) | 3 admirals (Riksdattar 1, Eyolfsson 2, Tryggvesson 3)
+ Squadrons 16: battle 6, cruiser 7, assault carrier 2, tanker 1 | Troops 9: 1C x6, 50 x1, 10 x2
+== MARKERS (sheet 3) == casualty markers 240: 10 x32, 20 x32, 30 x24, 40 x24, 50 x24, 60 x24, 70 x24,
+ 80 x24, 90 x32 (same value both sides).
+
+== CROSS-CHECK AGAINST ORDERS OF BATTLE (OK = counters match) ==
+Imperial (p24): fleets 4+10=14 OK; admirals 4+10=14 OK; warrant 1 OK; named colonial squadrons 16 OK,
+ named colonial troops 16 OK, numbered colonial squadrons 14 OK, numbered colonial troops 14 OK;
+ marines 8 OK; scouts 8 OK; assault carriers 1+7=8 OK; tankers 2 OK; 1C troops 1+5=6 OK;
+ 5C troops 8 OK; 20-factor troops 8 OK; 10-factor 4 OK; 5-factor 4 OK.
+ RESOLVED BY ERRATA (A): battle squadrons: OOB 2 initial + 32 reinforcements = 34; regular counters = 32.
+   Consolidated Errata: reinforcements are 30 battle (not 32) -> 2 + 30 = 32 = counters.
+ RESOLVED BY ERRATA (A): cruiser squadrons: OOB 6 + 26 = 32; regular counters = 26.
+   Consolidated Errata: reinforcements are 20 cruisers (not 26) -> 6 + 20 = 26 = counters.
+ RESOLVED BY ERRATA (A: "six, not eight huscarle troop units"): huscarles: OOB "8x (all) huscarle troops"; red-on-white non-marine counters = 6 (4518 bns).
+ RESOLVED BY ERRATA (A: "ten, not nine mercenary units"): mercenaries: OOB "9x (all) mercenary troops"; white-on-orange counters = 10 (incl. PSG, SPL).
+Vargr (p27): battle 2, cruiser 3, tanker 1, assault carrier 1, 5C 1, 1C 3, 20 x4, fleets 2 - all OK;
+ admirals 2 + 1 serving the Imperium = 3 OK.
+Zhodani (p27): fleets 7+4+3=14 OK; admirals 14 OK; battle 23+13+10=46 OK; cruiser 14+7+7=28 OK;
+ tankers 2 OK; assault carriers 6+1+1=8 OK; scouts 6 OK; colonial squadrons 7 named + 9 numbered OK;
+ 5C troops 7+1+1=9 OK; 1-factor (Fulacin) 1 OK; guerrillas 10 OK.
+ ERRATA B.2 says troops are 7 named + 9 numbered (matches counters) BUT also says squadrons are 8 + 8,
+   which the counters do NOT support (squadrons are 7 named + 9 numbered, as the chart prints). colonial troops: OOB 8 named + 8 numbered; counters 7 named + 9 numbered (total 16 agrees;
+    "476" may be intended as a named/other unit).
+ 1C troops: OOB 10+1+1=12; regular counters 11 (+ psionic GD 1C = 12) - matches only if GD counted.
+ MISMATCH 20-factor: OOB 16+1+1=18; regular 14 (+5 Guards = 19).
+ MISMATCH 10-factor: OOB 2+1+1=4; counters 5 (17, 101, 92, 18, 3).
+ MISMATCH 5-factor: OOB 2+1=3; counters 4 (1017, 1391, 1572, 84).
+ (The OOB never names psionic troops; how the Guards are counted is not stated.)
+Sword Worlds (p27): battle 2+4=6 OK; assault carriers 2 OK; tanker 1 OK; 10-factor 1+1=2 OK; 50-factor 1 OK;
+ fleets 2 OK; admirals 2 + 1 serving the Zhodani = 3 OK.
+ MISMATCH cruisers: OOB 1+4=5; counters 7.  MISMATCH 1C troops: OOB 5; counters 6.

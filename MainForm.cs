@@ -1,60 +1,43 @@
+#nullable disable
 using System;
+using System.Drawing;
 using System.Windows.Forms;
 
-namespace MapRendererApp
+namespace FifthFrontierWar
 {
     public partial class MainForm : Form
     {
         private MapRenderer mapRenderer;
+        private StatusStrip statusStrip;
+        private ToolStripStatusLabel statusLabel;
 
         public MainForm()
         {
-            InitializeComponent();
-            InitializeMapRenderer();
-        }
+            Text = "Fifth Frontier War - Tabletop Wargame";
+            Size = new Size(1280, 800);
+            StartPosition = FormStartPosition.CenterScreen;
 
-        private void InitializeMapRenderer()
-        {
-            mapRenderer = new MapRenderer();
-            this.Controls.Add(mapRenderer);
-            mapRenderer.Dock = DockStyle.Fill;
+            // Instantiate status strip
+            statusStrip = new StatusStrip();
+            statusLabel = new ToolStripStatusLabel("Ready");
+            statusStrip.Items.Add(statusLabel);
+            Controls.Add(statusStrip);
 
-            // Initialize menu bar
+            // Instantiate map renderer canvas
+            mapRenderer = new MapRenderer
+            {
+                Dock = DockStyle.Fill
+            };
+            Controls.Add(mapRenderer);
+
+            // Set up basic menu
             MenuStrip menuStrip = new MenuStrip();
-            this.Controls.Add(menuStrip);
-
-            ToolStripMenuItem fileMenu = new ToolStripMenuItem("File");
-            menuStrip.Items.Add(fileMenu);
-
-            ToolStripMenuItem exitMenuItem = new ToolStripMenuItem("Exit");
+            ToolStripMenuItem fileMenu = new ToolStripMenuItem("&File");
+            ToolStripMenuItem exitMenuItem = new ToolStripMenuItem("&Exit", null, (s, e) => Close());
             fileMenu.DropDownItems.Add(exitMenuItem);
-            exitMenuItem.Click += (object? sender, EventArgs e) => ExitMenuItem_Click(sender, e);
-
-            // Initialize side panel
-            Panel sidePanel = new Panel();
-            sidePanel.Dock = DockStyle.Right;
-            sidePanel.Width = 200;
-            this.Controls.Add(sidePanel);
-
-            // Initialize hex hover readouts
-            // Example: mapRenderer.HexHover += MapRenderer_HexHover;
-
-            // Initialize turn-phase control buttons
-            Panel buttonPanel = new Panel();
-            buttonPanel.Dock = DockStyle.Bottom;
-            buttonPanel.Height = 50;
-            this.Controls.Add(buttonPanel);
-
-            // Add turn-phase control buttons
-            // Example: buttonPanel.Controls.Add(new Button { Text = "Reinforcement Selection" });
-            // Example: buttonPanel.Controls.Add(new Button { Text = "Movement" });
-            // Example: buttonPanel.Controls.Add(new Button { Text = "Combat" });
-            // Example: buttonPanel.Controls.Add(new Button { Text = "Plotting and Reorganization" });
-        }
-
-        private void ExitMenuItem_Click(object sender, EventArgs e)
-        {
-            this.Close();
+            menuStrip.Items.Add(fileMenu);
+            MainMenuStrip = menuStrip;
+            Controls.Add(menuStrip);
         }
     }
 }

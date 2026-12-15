@@ -1,0 +1,98 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), world boxes
+World box totals (computed from map_11..map_14 files; the 3 legend example boxes Primus/Secundus/Tertius are NOT counted).
+
+TOTAL WORLD BOXES: 146 (expected 146 - matches)
+
+By map block:
+  TL top-left block (Zhodani side)                    37
+  TC top-centre block (Balent, Gireel, Pandrin, Uthilh) 4
+  TR top-right block                                  36
+  BL bottom-left block (Sword Worlds side)            34
+  BR bottom-right block                               35
+
+By starport:
+  A                            22
+  B                            38
+  C                            35
+  D                            14
+  E                            29
+  X                            8
+  (sum)                        146
+
+By zone (outer frame):
+  none                         120
+  amber                        17
+  red                          9
+  (sum)                        146
+
+By atmosphere (inner box colour):
+  hospitable                   52
+  inhospitable                 74
+  vacuum                       20
+  (sum)                        146
+
+By bases printed:
+  -                            92
+  naval(★)                     13
+  scout(▲)                     14
+  scout+naval(▲★)              7
+  non-Imperial naval(◆)        20
+  (sum)                        146
+
+  worlds with an Imperial naval base (★, alone or with ▲): 20
+  worlds with a scout base (▲, alone or with ★): 21
+  worlds with a non-Imperial naval base (◆): 20
+
+By water fuel (dot):
+  yes                          114
+  no                           32
+  (sum)                        146
+
+Worlds with system ships printed (not "-"): 33
+Worlds with battalions printed (not "-"): 67
+
+Red Zone worlds: Algine, Asgard, Djinni, Grant, Pscias, Shionthy, Sonthert, Victoria, Ylaven
+Amber Zone worlds: Clan, Edinina, Esalin, Farreach, Feolen, Gougeste, Joyeuse, Nakege, Narval, Quar, Quopist, Rhise, Riverland, Roup, Ruie, Tionale, Wypoc
+
+Duplicate names: Kinorb appears twice (TR c4 r5: starport A, tech 5; BR c4 r5: starport C, tech 9).
+
+Box arrangement check: within every block the boxes read down the columns in alphabetical order
+(as the rules state); verified for all 5 blocks, no gaps. Printed-order quirks kept as printed: D'Ganzio follows
+Dinomn (BR c1), KKirka precedes Kinorb (BR c4); numbered worlds come last (TL c10, BL c6). Columns are not all
+full height: TL c3-c10 and TR c1-c2 hold only the top rows; BL c5/c6 start at row 2; BR c1 starts at row 6.
+Column contents (top to bottom):
+  TL c1: Algebaster, Ao-Dai, Atsa, Chwisty., Cipango, Clan, Cronor, Emerald
+  TL c2: Esalin, Farreach, Feolen, Frond, Gesentwn., Gougeste, Grant, Indo
+  TL c3: Jewell, Louzy, Lysen
+  TL c4: Mongo, Nakege, Narval
+  TL c5: Nerewhon, Ninjar, Pequan
+  TL c6: Plaven, Quar, Rasatt
+  TL c7: Riverland, Ruby, Sheyou
+  TL c8: Stave, Utoland
+  TL c9: Whenge, Zenopit
+  TL c10: Zircon, 871-438
+  TC c1: Balent, Gireel
+  TC c2: Pandrin, Uthilh
+  TR c1: Alell, Algine
+  TR c2: Beck's W., Boughene
+  TR c3: Dentus, Dhian, Efate, Enope, Feri, Focaline, Forboldn, Hefry
+  TR c4: Heya, Inthe, Jenghe, Keng, Kinorb, Knorbes, Menorb, Moughas
+  TR c5: Paya, Pixie, Pscias, Regina, Rethe, Roup, Ruie, Shionthy
+  TR c6: Uakye, Violante, Whanga, Wochiers, Yorbund, Yori, Yres, Yurst
+  BL c1: Arden, Arkadia, Asgard, Asmodeus, Calit, Caloran
+  BL c2: Denotam, Digitis, Edinina, Ficant, Frenzie, Garda-Vilis
+  BL c3: Gram, Gungnir, Joyeuse, Lebeau, Mirriam, Mizan-Fel
+  BL c4: Mjolnir, Phlume, Quare, Querion, Rangent, Rapp's W.
+  BL c5: Sansibar, Saurus, Stellatio, Tavonni, Terra Nova
+  BL c6: Tionale, Tremous, Vilis, 728-907, 899-076
+  BR c1: Dinom, Dinomn, D'Ganzio
+  BR c2: Djinni, Echiste, Equus, Extolay
+  BR c3: Fulacin, Ghandi, Gileden, Icetina, Ivendo, Jae Tellona
+  BR c4: Keanou, KKirka, Kinorb, La'Belle, Lanth, Macene
+  BR c5: Pirema, Porozlo, Quopist, Rech, Rhise, Rhylanor, Risek, Sonthert
+  BR c6: Treece, Tureded, Valhalla, Victoria, Vreibefger, Wypoc, Ylaven, Zivije
+
+Colour classification (PIL, median of brightest 60% of inner-box pixels; frame = median of a 20-px ring just outside the inner box):
+  vacuum: inner R >= 240 (vacuum boxes sampled R 254-255; all others R <= 224)
+  hospitable: inner G-R >= 8 (sampled +12..+20); inhospitable: G-R <= 4 (sampled -12..+4). Clean gap 4..12.
+  red frame: R>200 and G<130 (sampled ~245,62,60); amber: R>200, G>180, B<80 (sampled ~255,224,20); none: dark ~(75-101).

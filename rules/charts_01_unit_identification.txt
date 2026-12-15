@@ -1,0 +1,56 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 21 (printed page number -20-)
+CHART: UNIT IDENTIFICATION CHART (left column: troop units)
+NOTE: Page header reads "UNIT IDENTIFICATION CHART" (left) and "FIFTH FRONTIER WAR" (right).
+      The squadron, refuelling, admiral, fleet and starport parts of this page are in
+      charts_02_squadron_and_counter_formats.txt.
+
+== TROOP UNIT COUNTER FORMAT ==
+[Diagram: a square counter. Example printed contents: a small dot, the size symbol "XX",
+ a tank symbol (rounded oval inside a small box), a short dash to its right, and the
+ numbers "20-14" along the bottom.]
+Labels and what they point to:
+  Unit Size .................. the "XX" above the unit-type box (top centre)
+  Quality .................... the small dot left of "XX" (dot = elite; see UNIT QUALITY)
+  Unit Type .................. the box symbol in the centre (here: tank symbol)
+  Unit Identification ........ the space/dash to the right of the unit-type box
+  Mobility ................... the space just below the unit-type box (no mobility mark
+                               is shown in the example; see TROOP TYPES AND MOBILITY)
+  Combat Factor .............. first number at bottom ("20" in "20-14")
+  Tech Level ................. second number at bottom ("14" in "20-14")
+
+== TROOP UNIT SIZES ==
+Symbol | Unit Size  | Combat Factor
+II     | Battalion  | 1 or 2
+III    | Regiment   | 5
+X      | Brigade    | 10
+XX     | Division   | 20
+XXX    | Corps      | 50-1C
+XXXX   | Field Army | 5C
+
+== TROOP TYPES AND MOBILITY ==
+Symbol                                              | Type or Mobility
+[box with X (diagonal cross)]                       | Infantry; Lift Infantry
+[box with X and small oval over the cross]          | Armored Infantry; Lift Infantry
+[box with one diagonal line]                        | Cavalry; Lift Cavalry
+[box with one diagonal line and small oval]         | Armored Cavalry; Lift Cavalry
+[box with rounded oval (tank tread)]                | Tank; Grav Tank
+[box with a five-pointed star]                      | Marine
+[box with X plus a vertical line (six-armed star)]  | Jump Troop
+[box with letter G]                                 | Guerrilla
+[short horizontal line]                             | Lift, Grav
+[two dots side by side]                             | Motorized
+(Note: "Armored Infantry; Lift Infantry" is printed exactly so - not "Lift Armored Infantry".)
+
+All units with the tank symbol (armored infantry, armored cavalry, tank) are doubled in
+combat factor in combat.
+Guerrilla units have special abilities.
+
+== UNIT QUALITY ==
+Symbol      | Quality Level
+blank       | Standard Quality
+[solid dot] | Elite Unit.
+Elite units are doubled in factor.
+
+== FACTOR ABBREVIATIONS ==
+C | 100. Thus, 2C is 200, and 15C is 1500.
+K | 1000. Thus, 1K is 1000, and 20K is 20,000.

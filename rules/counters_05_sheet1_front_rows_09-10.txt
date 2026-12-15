@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 28 (countersheet 1, front)
+Rows 9-10. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S1F r09c01 | bg=white fg=red | Imperial marine | TROOP size=III(regiment) type=marine mob=grav id=1931 CF-TL=5-15 elite=yes(dot) | back S1B r09c15: blank
+S1F r09c02 | bg=white fg=red | Imperial marine | TROOP size=III(regiment) type=marine mob=grav id=2091 CF-TL=5-15 elite=no | back S1B r09c14: blank
+S1F r09c03 | bg=white fg=red | Imperial marine | TROOP size=III(regiment) type=marine mob=grav id=5722 CF-TL=5-15 elite=no | back S1B r09c13: blank
+S1F r09c04 | bg=white fg=red | Imperial marine | TROOP size=III(regiment) type=marine mob=grav id=8327 CF-TL=5-15 elite=no | back S1B r09c12: blank
+S1F r09c05 | bg=white fg=red | Imperial huscarle (red on white; the 4518 battalions - inferred, see summary) | TROOP size=II(battalion) type=armored infantry mob=grav id=1/4518 CF-TL=1-15 elite=yes(dot) | back S1B r09c11: blank
+S1F r09c06 | bg=white fg=red | Imperial huscarle (red on white; the 4518 battalions - inferred, see summary) | TROOP size=II(battalion) type=armored infantry mob=grav id=2/4518 CF-TL=1-15 elite=yes(dot) | back S1B r09c10: blank
+S1F r09c07 | bg=white fg=red | Imperial huscarle (red on white; the 4518 battalions - inferred, see summary) | TROOP size=II(battalion) type=armored infantry mob=grav id=3/4518 CF-TL=1-15 elite=yes(dot) | back S1B r09c09: blank
+S1F r09c08 | bg=red fg=black | Imperial regular squadron | SQUADRON A4(assault carrier,jump 4) ref=S sil=finned rocket A-B-D=0-0-6 | back S1B r09c08: A4 ref=S "TR 29" A-B-D=0-0-3
+S1F r09c09 | bg=red fg=black | Imperial regular squadron | SQUADRON A4(assault carrier,jump 4) ref=S sil=finned rocket A-B-D=0-0-6 | back S1B r09c07: A4 ref=S "TR 28" A-B-D=0-0-3
+S1F r09c10 | bg=red fg=black | Imperial regular squadron | SQUADRON A4(assault carrier,jump 4) ref=S sil=finned rocket A-B-D=0-0-6 | back S1B r09c06: A4 ref=S "TR 27" A-B-D=0-0-3
+S1F r09c11 | bg=red fg=black | Imperial regular squadron | SQUADRON A4(assault carrier,jump 4) ref=S sil=finned rocket A-B-D=0-0-6 | back S1B r09c05: A4 ref=S "TR 26" A-B-D=0-0-3
+S1F r09c12 | bg=red fg=black | Imperial regular squadron | SQUADRON S4(scout,jump 4) ref=S sil=small cone A-B-D=0-5-6 | back S1B r09c04: S3 ref=S "SR 321" A-B-D=0-2-3 [front/back differ: jump 4->3]
+S1F r09c13 | bg=red fg=black | Imperial regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-3-4 | back S1B r09c03: ID only "SR 123" (no code/ref/factors)
+S1F r09c14 | bg=red fg=black | Imperial regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-3-4 | back S1B r09c02: ID only "SR 76" (no code/ref/factors)
+S1F r09c15 | bg=red fg=black | Imperial regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-3-4 | back S1B r09c01: ID only "SR 63" (no code/ref/factors)
+
+S1F r10c01 | bg=white fg=red | Imperial marine | TROOP size=III(regiment) type=marine mob=grav id=1071 CF-TL=5-15 elite=yes(dot) | back S1B r10c15: blank
+S1F r10c02 | bg=white fg=red | Imperial marine | TROOP size=III(regiment) type=marine mob=grav id=8041 CF-TL=5-15 elite=no | back S1B r10c14: blank
+S1F r10c03 | bg=white fg=red | Imperial marine | TROOP size=III(regiment) type=marine mob=grav id=3277 CF-TL=5-15 elite=no | back S1B r10c13: blank
+S1F r10c04 | bg=white fg=red | Imperial marine | TROOP size=III(regiment) type=marine mob=grav id=6127 CF-TL=5-15 elite=no | back S1B r10c12: blank
+S1F r10c05 | bg=white fg=red | Imperial huscarle (red on white; the 4518 battalions - inferred, see summary) | TROOP size=II(battalion) type=armored cavalry mob=grav id=4/4518 CF-TL=1-15 elite=yes(dot) | back S1B r10c11: blank
+S1F r10c06 | bg=white fg=red | Imperial huscarle (red on white; the 4518 battalions - inferred, see summary) | TROOP size=II(battalion) type=armored cavalry mob=grav id=5/4518 CF-TL=1-15 elite=yes(dot) | back S1B r10c10: blank
+S1F r10c07 | bg=white fg=red | Imperial huscarle (red on white; the 4518 battalions - inferred, see summary) | TROOP size=II(battalion) type=jump troop mob=grav id=6/4518 CF-TL=1-15 elite=yes(dot) | back S1B r10c09: blank
+S1F r10c08 | bg=red fg=black | Imperial regular squadron | SQUADRON A4(assault carrier,jump 4) ref=S sil=finned rocket A-B-D=0-0-6 | back S1B r10c08: A4 ref=S "TR 33" A-B-D=0-0-3
+S1F r10c09 | bg=red fg=black | Imperial regular squadron | SQUADRON A4(assault carrier,jump 4) ref=S sil=finned rocket A-B-D=0-0-6 | back S1B r10c07: A4 ref=S "TR 32" A-B-D=0-0-3
+S1F r10c10 | bg=red fg=black | Imperial regular squadron | SQUADRON A4(assault carrier,jump 4) ref=S sil=finned rocket A-B-D=0-0-6 | back S1B r10c06: A4 ref=S "TR 31" A-B-D=0-0-3
+S1F r10c11 | bg=red fg=black | Imperial regular squadron | SQUADRON A4(assault carrier,jump 4) ref=S sil=finned rocket A-B-D=0-0-6 | back S1B r10c05: A4 ref=S "TR 30" A-B-D=0-0-3
+S1F r10c12 | bg=red fg=black | Imperial regular squadron | SQUADRON S3(scout,jump 3) ref=S sil=small cone A-B-D=0-8-4 | back S1B r10c04: S2 ref=S "SR 497" A-B-D=0-4-2 [front/back differ: jump 3->2]
+S1F r10c13 | bg=red fg=black | Imperial regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-3-4 | back S1B r10c03: ID only "SR 54" (no code/ref/factors)
+S1F r10c14 | bg=red fg=black | Imperial regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-8-8 | back S1B r10c02: ID only "SR 53" (no code/ref/factors)
+S1F r10c15 | bg=red fg=black | Imperial regular squadron | SQUADRON S2(scout,jump 2) ref=S sil=small cone A-B-D=0-3-4 | back S1B r10c01: ID only "SR 96" (no code/ref/factors)
+

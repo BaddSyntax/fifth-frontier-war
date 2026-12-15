@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 28 (countersheet 1, front)
+Rows 5-6. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S1F r05c01 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON B4(battle,jump 4) ref=U sil=ovoid A-B-D=3-3-6 | back S1B r05c15: B4 ref=U "BR 1456" A-B-D=1-1-3
+S1F r05c02 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=1-2-6 | back S1B r05c14: C3 ref=P "CR 2187" A-B-D=0-1-3 [front/back differ: jump 4->3]
+S1F r05c03 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON B4(battle,jump 4) ref=U sil=ovoid A-B-D=3-3-6 | back S1B r05c13: B4 ref=U "BR 1594" A-B-D=1-1-3
+S1F r05c04 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=1-2-6 | back S1B r05c12: C3 ref=P "CR 2188" A-B-D=0-1-3 [front/back differ: jump 4->3]
+S1F r05c05 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON B4(battle,jump 4) ref=P sil=large bust A-B-D=5-4-8 | back S1B r05c11: B4 ref=P "BR 1601" A-B-D=2-2-4
+S1F r05c06 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=2-2-8 | back S1B r05c10: C3 ref=P "CR 1239" A-B-D=1-1-4 [front/back differ: jump 4->3]
+S1F r05c07 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON C4(cruiser,jump 4) ref=S sil=dart A-B-D=1-2-6 | back S1B r05c09: C3 ref=S "CR 3120" A-B-D=0-1-2 [front/back differ: jump 4->3]
+S1F r05c08 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C1(cruiser,jump 1) ref=P sil=bust A-B-D=0-2-4 | back S1B r05c08: C0 ref=P "Wochiers" A-B-D=0-1-2 [front/back differ: jump 1->0]
+S1F r05c09 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C1(cruiser,jump 1) ref=S sil=dart A-B-D=1-2-5 | back S1B r05c07: C0 ref=S "Alell" A-B-D=0-1-2 [front/back differ: jump 1->0]
+S1F r05c10 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON B1(battle,jump 1) ref=U sil=ovoid A-B-D=3-3-6 | back S1B r05c06: B1 ref=U "Zivije" A-B-D=1-1-3
+S1F r05c11 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C4(cruiser,jump 4) ref=S sil=dart A-B-D=1-2-6 | back S1B r05c05: C3 ref=S "Efate" A-B-D=0-1-3 [front/back differ: jump 4->3]
+S1F r05c12 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON B4(battle,jump 4) ref=U sil=ovoid A-B-D=3-3-6 | back S1B r05c04: B4 ref=U "Efate" A-B-D=1-1-3
+S1F r05c13 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C1(cruiser,jump 1) ref=S sil=dart A-B-D=0-2-4 | back S1B r05c03: C0 ref=S "Extolay" A-B-D=0-1-2 [front/back differ: jump 1->0]
+S1F r05c14 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON B1(battle,jump 1) ref=U sil=ovoid A-B-D=3-4-6 | back S1B r05c02: B1 ref=U "Porozlo" A-B-D=1-2-3
+S1F r05c15 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C1(cruiser,jump 1) ref=P sil=bust A-B-D=0-2-6 | back S1B r05c01: C0 ref=P "Porozlo" A-B-D=0-1-3 [front/back differ: jump 1->0]
+
+S1F r06c01 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=2-2-8 | back S1B r06c15: C3 ref=P "CR 1903" A-B-D=1-1-4 [front/back differ: jump 4->3]
+S1F r06c02 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON B4(battle,jump 4) ref=P sil=large bust A-B-D=5-4-8 | back S1B r06c14: B4 ref=P "BR 1604" A-B-D=2-2-4
+S1F r06c03 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=2-2-8 | back S1B r06c13: C3 ref=P "CR 2735" A-B-D=1-1-4 [front/back differ: jump 4->3]
+S1F r06c04 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=2-2-8 | back S1B r06c12: C3 ref=P "CR 2679" A-B-D=1-1-4 [front/back differ: jump 4->3]
+S1F r06c05 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON B4(battle,jump 4) ref=P sil=large bust A-B-D=5-4-8 | back S1B r06c11: B4 ref=P "BR 1602" A-B-D=2-2-4
+S1F r06c06 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON B4(battle,jump 4) ref=P sil=large bust A-B-D=5-4-8 | back S1B r06c10: B4 ref=P "BR 1603" A-B-D=2-2-4
+S1F r06c07 | bg=red fg=white | Imperial colonial squadron (numbered) | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=3-2-8 | back S1B r06c09: C3 ref=P "CR 2510" A-B-D=1-1-4 [front/back differ: jump 4->3]
+S1F r06c08 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C2(cruiser,jump 2) ref=S sil=dart A-B-D=2-2-6 | back S1B r06c08: C1 ref=S "Feri" A-B-D=1-1-3 [front/back differ: jump 2->1]
+S1F r06c09 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C1(cruiser,jump 1) ref=P sil=bust A-B-D=1-2-6 | back S1B r06c07: C0 ref=P "Zivije" A-B-D=0-1-3 [front/back differ: jump 1->0]
+S1F r06c10 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C2(cruiser,jump 2) ref=P sil=bust A-B-D=1-2-6 | back S1B r06c06: C1 ref=P "Equus" A-B-D=0-1-3 [front/back differ: jump 2->1]
+S1F r06c11 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON B3(battle,jump 3) ref=U sil=ovoid A-B-D=2-3-5 | back S1B r06c05: B3 ref=U "Jewell" A-B-D=1-2-3
+S1F r06c12 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C3(cruiser,jump 3) ref=P sil=bust A-B-D=0-2-6 | back S1B r06c04: C2 ref=P "Jewell" A-B-D=0-1-3 [front/back differ: jump 3->2]
+S1F r06c13 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C1(cruiser,jump 1) ref=P sil=bust A-B-D=1-2-5 | back S1B r06c03: C0 ref=P "Regina" A-B-D=0-1-2 [front/back differ: jump 1->0]
+S1F r06c14 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON C1(cruiser,jump 1) ref=P sil=bust A-B-D=1-2-5 | back S1B r06c02: C0 ref=P "Regina" A-B-D=0-1-2 [front/back differ: jump 1->0]
+S1F r06c15 | bg=red fg=white | Imperial colonial squadron (named) | SQUADRON A2(assault carrier,jump 2) ref=S sil=rocket A-B-D=0-0-4 | back S1B r06c01: A2 ref=S "Porozlo" A-B-D=0-0-2
+

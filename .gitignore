@@ -1,0 +1,8 @@
+.aider*
+# Copyrighted rulebook scans - never publish
+*.pdf
+# Build output and per-user IDE files
+bin/
+obj/
+.vs/
+*.csproj.user

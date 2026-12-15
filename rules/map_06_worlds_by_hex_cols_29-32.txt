@@ -1,0 +1,23 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), stellar display
+World hexes, columns 29-32 (14 worlds). One line per world hex.
+# Field key: name_style normal = mixed-case white; CAPS-high-pop = ALL-CAPS name (High Population World);
+#   red-subsector-capital = name printed in red (Subsector Capital). disc: white = no zone, amber-zone = yellow disc,
+#   red-zone = red disc. water: the stellar display has NO water coding (rules: water is shown only by the dot in the
+#   world box); value in brackets is copied from the world-box files map_11..14 for convenience. gas_giant = small dot
+#   upper right of the starport letter. bases: naval-imperial = star, scout = triangle, non-imperial-naval = diamond.
+#   Every hex number checked against the printed number AND a fitted pixel->hex transform. [?] = uncertain.
+hex | name (as printed) | name_style | starport | disc | water | gas_giant | bases | notes
+2913 | Paya | normal | A | white | not shown on display (box: yes) | yes | naval-imperial
+2914 | Dhian | normal | C | white | not shown on display (box: no) | yes | none
+2916 | Kinorb | normal | C | white | not shown on display (box: yes) | yes | none | one of two worlds named Kinorb (other is 2606); this one starport C
+2918 | Gileden | normal | C | white | not shown on display (box: yes) | yes | none
+3011 | Focaline | normal | E | white | not shown on display (box: yes) | yes | none
+3016 | Macene | normal | B | white | not shown on display (box: no) | yes | naval-imperial | world symbol is a cluster of small WHITE dots (asteroid-belt style symbol), not a disc
+3017 | Fulacin | normal | A | white | not shown on display (box: yes) | no | none
+3112 | Violante | normal | C | white | not shown on display (box: yes) | no | none
+3116 | Risek | normal | A | white | not shown on display (box: yes) | yes | naval-imperial
+3119 | POROZLO | CAPS-high-pop | A | white | not shown on display (box: yes) | yes | none
+3120 | RHYLANOR | red-subsector-capital + CAPS-high-pop | A | white | not shown on display (box: yes) | no | naval-imperial, scout | gas_giant: X-boat line runs across the upper-right GG position, no dot visible [?]
+3215 | Valhalla | normal | E | white | not shown on display (box: yes) | yes | none
+3216 | ZIVIJE | CAPS-high-pop | C | white | not shown on display (box: no) | yes | none
+3218 | Jae Tellona | normal | A | white | not shown on display (box: no) | yes | naval-imperial

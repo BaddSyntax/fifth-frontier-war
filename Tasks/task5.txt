@@ -1,0 +1,3 @@
+/read-only Fifth-Frontier-War-GDW-redux.pdf
+
+Read the movement and combat resolution rules from the PDF. Implement the turn state machine (Movement Plotting, Movement Execution, Combat Resolution, Refueling Phase). Add distance calculations, zone-of-control checks, and Combat Results Table (CRT) calculations. Verify with dotnet build.

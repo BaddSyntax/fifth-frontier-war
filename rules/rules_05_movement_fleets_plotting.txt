@@ -1,0 +1,32 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 9-9 (printed page(s) 8-8)
+SECTION: 3. MOVEMENT (introduction, Fleets, Plotting: 1. Initial Plotting, 2. Each Turn, 3. Plotting)
+
+3. MOVEMENT
+
+Squadrons move from hex to hex on the stellar display using jump drives. Each squadron has a jump number (printed on the counter) and may move that number of hexes in the movement phase, subject to the various restrictions of refuelling, plotting, and fleet control. A squadron may move (jump) a number of hexes equal to or less than its jump number. It is moved from the hex it occupies directly to the hex to which it is jumping. It does not pass through the intervening hexes and thus ignores enemy forces in the intervening hexes.
+
+Any squadron with a jump number of 0 can not jump and must remain in the hex it occupies.
+
+Fleets: With few exceptions, squadrons may move only if contained in a fleet. Squadrons are assigned to fleets by placing some or all squadrons occupying the same hex with a fleet marker in the fleet's box on the fleet composition chart.
+
+Fleets are restricted in their performance by the squadron with the lowest jump number in the fleet. For example, a fleet containing two jump-3 squadrons and one jump-1 squadron could only jump one hex per turn.
+
+Fleets are restricted in their performance by the refuelling status of the squadrons in the fleet. If one or more of the squadrons in the fleet is incapable of refuelling or does not refuel, then the fleet may not jump. Thus, if a fleet contains three streamlined squadrons and one unstreamlined squadron and the fleet jumps to a system with a gas giant, then the fleet would be required to spend one full turn refuelling (streamlined squadrons are not normally required to spend any time refuelling at a gas giant).
+
+Plotting: Fleets are subject to control and planning problems, and their moves must be plotted several turns in advance. Plotting occurs in the plotting phase of each turn. Each fleet has a standard plotting value: the number of turns in advance that movement must be plotted for the fleet. For Zhodani fleets, movement must be plotted four turns in advance; for all other fleets, movement must be plotted five turns in advance. For example, in the plotting phase of turn 3 the Zhodani player will plot where his fleet will move on turn 7; in previous turns, plotting has already determined where the fleet will be moved in turns 4, 5, and 6. Admirals may be used to change a fleet's plotting value, as detailed later in this rule.
+
+1. Initial Plotting: At the beginning of the game (before the game begins), the Zhodani player plans the initial assault against the Imperium; he must plot where all Zhodani, Vargr, and Sword World fleets will move in the first four turns (for the Zhodani) or first five turns (for the Vargr and the Sword Worlds). The Imperial player, being subjected to a surprise attack, plots no movement for Imperial ships, and they will not be able to move on the first turn (exception: scout ships and fleets commanded by admirals with plotting factor zero).
+
+2. Each Turn: Once the game begins, each player must plot movement for each fleet each turn. A fleet will already generally be plotted several turns in advance; plotting must indicate the movement desired for the appropriate turn in the future.
+
+3. Plotting: Three types of moves may be plotted.
+
+  A. Jump: A fleet may be plotted to jump to a new location. This is designated by indicating that the fleet is jumping and stating its destination. For example, turn 7 18F: J2011 means that on turn 7 the 18th Fleet will jump to hex 2011.
+
+  A fleet can not be plotted to jump distances greater than the jump ability of the squadron with the lowest jump number in the fleet. A fleet can not be plotted to jump if any of its squadrons are certain to need refuelling. For example, a fleet containing at least one squadron which requires a full turn to refuel can not be plotted to jump two turns in a row.
+
+  B. Refuel/Hold: A fleet may be plotted to refuel, in order to allow those squadrons which require a full turn to refuel the time to do so. A fleet plotted to refuel in a turn may not jump, even if refuelling actually is impossible due to enemy presence. Refuelling is designated by indicating the action and specifying the fleet's location. For example, turn 8 18F: R2011 means that on turn 8 the 18th Fleet is refuelling in hex 2011.
+
+  The refuel order may use to have a fleet hold its position, remaining in the hex it occupies. Thus, use of the refuel order requires the fleet to remain in its hex, allowing the fleet to refuel if necessary and possible.
+
+  C. Detachments: Normally, squadrons may be detached from a fleet without requiring this action to be plotted. However, if a fleet is to be plotted to perform an action beyond the abilities of some of its squadrons present in its current composition, then these squadrons must be plotted to be detached from the fleet before the action may be plotted. Example: The Zhodani 14th Colonial Fleet contains four jump-3 squadrons and two jump-2 squadrons. If the Zhodani player wishes the fleet to make a three hex jump on turn 24, then the jump-2 squadrons must be detached on turn 23 (or earlier), and this action must be plotted.

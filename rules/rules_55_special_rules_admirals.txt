@@ -1,0 +1,24 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 15-16 (printed page(s) 14-15)
+SECTION: 5. SPECIAL RULES - Admirals; Navies; Loaned Admirals; The Warrant
+
+Admirals: Admirals are high ranking officers capable of commanding the operations of fleets, as described in Rule 3. Their tactical factors are used in the resolution of space combat, as described in Rule 4.
+
+Each admiral is given a precedence number, indicating the admiral's seniority in the rank structure of his navy. A precedence number of 1 designates the most senior admiral in the navy while a precedence number of 14 designates the least senior admiral in the navy. Precedence is considered when two or more admirals from the same navy occupy the same hex, as follows:
+
+1) If there is a fleet in the hex, the most senior admiral present must be its commander.
+
+2) If there are two or more fleets in the hex, the most senior admiral present must command the fleet containing the greatest number of squadrons. The second most senior admiral present must command the fleet containing the second greatest number of squadrons, and so on.
+
+3) The most senior admiral present is considered to be in overall command of all friendly squadrons in the hex for the purposes of space combat. Thus, his tactical factor is used when determining tactical ability. If the most senior admiral present is on a world when space combat is resolved in the system, subtract 1 from his tactical factor due to the time lag in communicating with his forces in space.
+
+Fleets are checked for required changes in composition or command due to precedence during the fleet adjustment step of the plotting and reorganization phase, and all adjustments due to precedence occur during this step. Example: A precedence-3 admiral commanding a fleet of seven squadrons and a precedence-1 admiral commanding a fleet of six squadrons occupy the same hex. During the fleet adjustment step, either the precedence-1 admiral must be placed in command of the other admiral's fleet or squadrons must be transferred to the precedence-1 admiral's fleet to give his fleet the greater number of squadrons.
+
+Navies: There are four distinct navies in the game, each with its own ranking of admirals: the Imperial navy, the Zhodani navy, the Sword Worlds navy, and the Vargr navy. While the latter three are allied together against the Imperium, an admiral from one of these navies has only limited abilities to command squadrons from the other allied navies, regardless of precedence. An admiral may not be placed in command of any fleet that contains more squadrons from other navies than it does from his own navy. For example, a Zhodani admiral could not be placed in command of a fleet containing three Zhodani and four Vargr squadrons; only a Vargr admiral may command this fleet. An admiral may not be placed in overall command of the squadrons on his side in a hex for the purposes of space combat if there are more squadrons from other allied navies present than there are from his own navy.
+
+Loaned Admirals: For reasons of interstellar diplomacy, the Zhodani requested a Sword Worlds admiral to serve with the Zhodani forces. This admiral is treated as Zhodani admiral with a precedence number of 15 for all purposes.
+
+Similarly, the Imperium hired a Vargr mercenary admiral. This admiral is treated as an Imperial admiral with a precedence number of 15 for all purposes.
+
+The Warrant: A warrant, signed by the Emperor, is available to the Imperial navy. Any Imperial admiral possessing this warrant is assigned a precedence number of 0 and thus is automatically the most senior Imperial admiral. Additionally, the admiral possessing this warrant may operate (land) forces on any interdicted world at any time.
+
+The warrant may be freely transferred between admirals in the same hex during the fleet adjustment step.

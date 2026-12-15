@@ -3,8 +3,9 @@
 using System;
 using System.Drawing;
 using System.Windows.Forms;
+using System.Collections.Generic; // Make sure this is also here for List<T>
 
-namespace MapRendererApp
+namespace FifthFrontierWar
 {
     public class HexHoverEventArgs : EventArgs
     {
@@ -29,8 +30,8 @@ namespace MapRendererApp
         public MapRenderer()
         {
             this.DoubleBuffered = true;
-            this.Paint += (object? sender, PaintEventArgs e) => MapRenderer_Paint(sender, e);
-            this.MouseMove += (object? sender, MouseEventArgs e) => MapRenderer_MouseMove(sender, e);
+            this.Paint += (object sender, PaintEventArgs e) => MapRenderer_Paint(sender, e);
+            this.MouseMove += (object sender, MouseEventArgs e) => MapRenderer_MouseMove(sender, e);
         }
 
         private void MapRenderer_Paint(object sender, PaintEventArgs e)
@@ -60,7 +61,7 @@ namespace MapRendererApp
 
             string hex = $"{row},{col}";
 
-            HexHover?.Invoke(this, new HexHoverEventArgs(hex, worldPos));
+            HexHover.Invoke(this, new HexHoverEventArgs(hex, worldPos));
         }
 
         public void AddHexagon(Hexagon hexagon)

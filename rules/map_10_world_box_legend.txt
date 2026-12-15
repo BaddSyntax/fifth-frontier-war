@@ -1,0 +1,70 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), world boxes
+World box legend (printed on the map at bottom-centre, below the stellar display)
+
+1. LEGEND TEXT AS PRINTED
+The legend shows three example world boxes side by side, with labelled leader lines:
+  Labels above the boxes: "Starport type", "Tech level", "Naval base", "Scout base",
+                          "System ships", "Battalions"
+  Labels below the boxes: "HOSPITABLE WORLD", "INHOSPITABLE WORLD", "VACUUM WORLD",
+                          "World name", "Water fuel available", "Red Zone code", "Amber Zone code"
+
+  Example 1 (dark plain frame, light-blue inner box):  A  10 / 1C ● 8K / Primus
+     -> Starport A, Tech level 10, no bases, System ships 1C, water dot, Battalions 8K,
+        world name Primus. Captioned HOSPITABLE WORLD; leader lines mark "World name"
+        and "Water fuel available" (the dot).
+  Example 2 (red frame, grey inner box):  C ★▲ 7 / 1K  34 / Secundus
+     -> Starport C, Naval base (★), Scout base (▲), Tech level 7, System ships 1K,
+        no water dot, Battalions 34. Captioned INHOSPITABLE WORLD; the red frame is
+        labelled "Red Zone code".
+  Example 3 (yellow frame, white inner box):  X  8 / 2C  3 / Tertius
+     -> Starport X, Tech level 8, System ships 2C, Battalions 3, no water dot.
+        Captioned VACUUM WORLD; the yellow frame is labelled "Amber Zone code".
+
+2. BOX LAYOUT (how to read every world box)
+  Top line:     [Starport type]   [base symbols, if any]   [Tech level]
+  Middle line:  [System ships]    [● if water fuel]        [Battalions]
+  Bottom line:  World name (italic)
+  - Starport type: A, B, C, D, E or X.
+  - Tech level: a number (0 to 15 on this map).
+  - Base symbols (between starport and tech level):
+      ★ = Naval base (Imperial)        ▲ = Scout base
+      ◆ = Non-Imperial naval base (this symbol is not in the box legend; it is
+          explained in the stellar-display legend at the top-right of the map,
+          "Non-Imperial Naval Base"; used on Zhodani, Sword Worlds and other
+          non-Imperial worlds). Nothing printed = no base.
+  - System ships / Battalions: printed values such as 1, 10, 12, 50, 120, 150,
+    5C, 1C, 2C, 1K, 12C, 15C, 20K, 150K (C and K suffixes are printed as part of
+    the value; transcribe exactly). A dash "-" printed = none.
+  - Water dot ●: present = water fuel available; absent = no water fuel.
+  - The boxes do NOT print a hex/location number; the hex is found from the world's
+    hex on the stellar display (hex numbers appear only on the hex map).
+
+3. COLOUR CODES
+  Inner box colour = world type (atmosphere):
+      light blue  = HOSPITABLE WORLD
+      grey        = INHOSPITABLE WORLD
+      white/cream = VACUUM WORLD
+  Outer frame colour = travel zone:
+      red frame          = Red Zone ("Red Zone code")
+      yellow/amber frame = Amber Zone ("Amber Zone code")
+      plain (dark block background, no coloured frame) = no zone
+
+4. OTHER TEXT IN / BESIDE THE WORLD-BOX BLOCKS
+  - "ZHODANI REINFORCEMENTS" (vertical, blue panel right of the top-left block)
+  - "ADDITIONAL ZHODANI REINFORCEMENTS" (blue panel, left edge, mid-map)
+  - "SWORD WORLD FORCES" (vertical, green panel right of the bottom-left block)
+  - "IMPERIAL RIMWARD FORCES" (vertical, red panel left of the bottom-right block)
+  - "IMPERIAL REINFORCEMENTS" (red panel above the bottom-right block)
+  - "Copyright © 1981, Game Designers' Workshop / All rights reserved. Printed in U.S.A."
+    (above the Imperial Reinforcements panel)
+  - Title "FIFTH FRONTIER WAR" (bottom-centre, left of this legend)
+  - Stellar-display legend (top-right, inside the hex map, not a world box):
+    "Imperial Naval Base" (★), "Gas Giant (if present)" (small dot), "Location Number",
+    "World Name", "Scout Base" (▲), "Border" (blue line), "Red Zone World" (red disc),
+    "X-Boat Jump Route" (green line), "Amber Zone World" (yellow disc),
+    "Non-Imperial Naval Base" (◆), "High Population World Name" (CAPITALS, e.g.
+    QUATERNUS), "Subsector Capital World Name (in red)" (e.g. Quintus). Example
+    worlds Primus 3005, Secundus 3206, Tertius 3107, Quaternus 3008, Quintus 3208.
+
+5. FILES
+  map_11..map_14 = one line per world box (146 boxes), map_19 = totals.

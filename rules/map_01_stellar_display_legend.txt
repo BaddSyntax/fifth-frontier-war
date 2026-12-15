@@ -1,0 +1,47 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), stellar display
+Stellar display legend (printed in a small inset of mock hexes 3005-3210 at the right of the map, full-res
+approx x=5940-6640, y=870-2440). The inset is an EXAMPLE only: Primus, Secundus, Tertius, Quaternus and
+Quintus are not real worlds and are NOT counted in the world lists.
+
+LEGEND LABELS AS PRINTED (label -> example in the inset):
+- "Location Number"            -> 4-digit hex number CCRR printed at the top of every hex (e.g. 3206).
+                                  CC = column, RR = row.
+- "Imperial Naval Base"        -> small white STAR, left of the world (Primus, 3005).
+- "Gas Giant (if present)"     -> small white DOT, upper right of the world, beside the starport letter (Primus).
+- "World Name"                 -> name printed below the world disc in white mixed case (Primus).
+- "Scout Base"                 -> small white TRIANGLE, left of / beside the world (Secundus, 3206).
+- "Border"                     -> coloured line along hex sides (blue in the example).
+- "Red Zone World"             -> RED world disc (Tertius, 3107).
+- "X-Boat Jump Route"          -> thick GREEN line between worlds.
+- "Amber Zone World"           -> YELLOW world disc (Quaternus, 3008).
+- "Non-Imperial Naval Base"    -> small white DIAMOND, left of the world (Quintus, 3208).
+- "High Population World Name" -> name in ALL CAPITALS (QUATERNUS).
+- "Subsector Capital World Name (in red)" -> name printed in RED (Quintus).
+
+NOT LABELLED IN THE INSET BUT PRINTED ON THE MAP:
+- Starport letter (A, B, C, D, E or X) printed directly above the world disc in every world hex.
+  (Rules: "The presence of a starport ... is indicated by the starport letter symbol above the world symbol".)
+- A world disc that is white = normal world (no travel zone).
+- Two worlds use a cluster of small dots instead of a disc (asteroid-belt style symbol):
+  Shionthy 2710 (red dots = Red Zone) and Macene 3016 (white dots). The legend does not explain this symbol.
+- A name can be BOTH red and ALL CAPS (red subsector capital that is also high population):
+  CRONOR 0708, JEWELL 1510, GRAM 1627, RHYLANOR 3120.
+
+WATER:
+- The stellar display has NO water coding. Every world symbol is a plain solid disc (checked at zoom on
+  all 146 worlds; the legend inset shows no water symbol). Rules text: "Water on a world is indicated by
+  the water dot symbol in the center of the world surface box located to the side of the stellar display".
+  So water is read from the world boxes (see map_10..map_14), not from the hex.
+
+KNOWN TEXT/MAP DIFFERENCE:
+- Rules text says the gas giant symbol is "to the left of the world symbol"; the map legend and every
+  hex print the gas giant dot to the UPPER RIGHT. Base symbols (star/triangle/diamond) are on the left.
+
+ORIENTATION / GRID (measured from the full-res scan, 8302x6498 px):
+- Hexes are flat-topped, in vertical columns. Printed hex numbers run from column 07 to column 32 and
+  rows 01 to 28 (the map is irregular: columns 26-28 extend up to rows 01-04; most columns span only part
+  of 05-28). Worlds occur from 0707 to 3218.
+- Pixel -> hex fit (centre of hex CCRR): x = -67.0 + 205.41*CC ; y = -190.6 + 236.30*RR (+117.6 if CC is
+  even). Even-numbered columns sit half a hex LOWER than odd ones. Max residual 15 px.
+
+FILES: map_02..map_06 = one line per world hex by column range; map_09 = alphabetical index (146 worlds).

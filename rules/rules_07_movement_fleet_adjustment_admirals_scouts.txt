@@ -1,0 +1,37 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 10-11 (printed page(s) 9-10)
+SECTION: 3. MOVEMENT (continued: Fleet Adjustment, Admirals, Scouts, Non-Scout Squadrons, The Stellar Display)
+
+Fleet Adjustment: During the fleet adjustment step of the plotting and reorganization phase, squadrons may be attached to and detached from fleets. Squadrons plotted to be detached from a fleet must be detached. Squadrons may be detached from one fleet and immediately attached to another fleet in the same hex; simply move the squadrons to the correct box on the fleet composition chart. Otherwise, place the squadrons attached (to a fleet) from the hex the fleet marker and squadron counters occupy to the correct box on the fleet composition chart, and place the squadrons detached (from a fleet) from the fleet composition chart to the hex occupied by the fleet marker on the stellar display.
+
+No squadron may be attached to a fleet if that squadron can not conform to the fleet's plotted movement. For example, a squadron needing to spend a full turn refuelling can not be attached to a fleet plotted to jump in the next turn.
+
+A player may have only a limited number of fleets in play, as determined by his order of battle. When a player has a fleet marker available, it may be brought into play during the fleet adjustment step by removing some or all squadrons from a hex or reinforcement box on the stellar display to the fleet's box on the fleet composition chart and placing the fleet marker in the hex or reinforcement box occupied by these squadrons.
+
+A fleet in play may be disbanded by detaching all of its squadrons. A fleet must be disbanded if all of its squadrons are destroyed in combat. Remove the marker of the disbanded fleet from the stellar display during the fleet adjustment step. The fleet marker may be brought back into play on any following turn, in the same manner as a newly-available fleet.
+
+Admirals: Each side has a number of admirals, who increase fleet maneuverability through use of their plotting factors. The admiral's plotting factor is the number of turns that a fleet commanded by this admiral must plot in advance, and this is always less than the plotting factor for a fleet by itself. For example, Zhodani Admiral Demiatl has a plotting factor of 3; thus, any fleet commanded by Demiatl is required to have its movement plotted only three turns in advance.
+
+Any fleet commanded by an admiral having a plotting factor of 0 is not required to have any movement plotted in advance. Instead, the owning player simply moves the fleet as he wishes during the well-led fleet movement step of the movement phase.
+
+Admirals have additional abilities and requirements, which are fully explained in the admiral rule.
+
+Scouts: A scout squadron is the only type of squadron that may make a jump without having to be organized as part of a fleet. A scout squadron may be organized as part of a fleet, but if it is then it must conform to all rules pertaining to the fleet.
+
+If a scout squadron is not part of a fleet, then it may move independently. An independent scout squadron has a plotting value of 0, which means that the scout squadron may be moved as the owning player wishes without having to plot its movement in advance. Independent scout squadrons move during the scout squadron movement step of the movement phase.
+
+An independent scout squadron may transport an admiral (see transport), but the independent scout squadron would retain its plotting value of 0 regardless of the plotting factor of the admiral.
+
+Non-Scout Squadrons: All squadrons other than scout squadrons may make a jump only if they are organized as part of a fleet. If independent of a fleet, such squadrons may only hold position or refuel, and thus no plotting is required for them.
+
+The Stellar Display: Reinforcement and replacement squadrons are brought into play at the various reinforcement boxes surrounding the stellar display. All squadrons except scout squadrons may enter the stellar display from these boxes only if they are organized as part of a fleet. The fleet must have its movement plotted as normal. Its first jump may be to the correct entry hex on the stellar display, treating this jump as a one hex jump in all cases. It may jump to a hex other than its entry hex. A jump to a hex adjacent to the entry hex is treated as a two hex jump, a jump to a hex two hexes from the entry is treated as a three hex jump, and so on.
+
+The entry hexes are:
+    Imperial reinforcements box: Jae Tellona (hex 2218)
+
+    [EDITOR'S NOTE - not printed text: Jae Tellona is in hex 3218 on the map. Fifth Frontier War Consolidated Errata (11-Mar-2011), see errata_consolidated_2011.txt, item A.Reinforcements.2: "The entry hex for Imperial Reinforcements is 3218, not 2218."]
+    Imperial rimward forces box: Icetina (hex 2822)
+    Sword Worlds forces box: Gram (hex 1627)
+    Zhodani reinforcements box: Cronor (hex 0708)
+    additional Zhodani reinforcements box: Cronor
+
+Fleets may exit the stellar display, entering friendly reinforcements boxes (only). The procedure for entering the map is reversed. Each reinforcements box is considered to contain a base, for refuelling purposes.

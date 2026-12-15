@@ -1,0 +1,44 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), stellar display
+World hexes, columns 13-17 (35 worlds). One line per world hex.
+# Field key: name_style normal = mixed-case white; CAPS-high-pop = ALL-CAPS name (High Population World);
+#   red-subsector-capital = name printed in red (Subsector Capital). disc: white = no zone, amber-zone = yellow disc,
+#   red-zone = red disc. water: the stellar display has NO water coding (rules: water is shown only by the dot in the
+#   world box); value in brackets is copied from the world-box files map_11..14 for convenience. gas_giant = small dot
+#   upper right of the starport letter. bases: naval-imperial = star, scout = triangle, non-imperial-naval = diamond.
+#   Every hex number checked against the printed number AND a fitted pixel->hex transform. [?] = uncertain.
+hex | name (as printed) | name_style | starport | disc | water | gas_giant | bases | notes
+1308 | Chwistyoch | normal | B | white | not shown on display (box: yes) | yes | non-imperial-naval
+1313 | Gougeste | normal | C | amber-zone | not shown on display (box: yes) | no | none
+1315 | Caloran | normal | D | white | not shown on display (box: yes) | no | none
+1316 | 899-076 | normal | E | white | not shown on display (box: yes) | no | none
+1319 | Quare | normal | B | white | not shown on display (box: no) | yes | none
+1408 | Esalin | normal | C | white | not shown on display (box: yes) | yes | none | map disc is WHITE (zoom-checked); world box Esalin has an AMBER frame - map/box disagree
+1409 | Ruby | normal | B | white | not shown on display (box: no) | yes | scout
+1410 | Emerald | normal | B | white | not shown on display (box: yes) | yes | scout
+1414 | Zenopit | normal | D | white | not shown on display (box: no) | yes | none
+1415 | ARDEN | CAPS-high-pop | C | white | not shown on display (box: yes) | no | none
+1506 | RIVERLAND | CAPS-high-pop | C | amber-zone | not shown on display (box: yes) | yes | none
+1507 | Clan | normal | B | amber-zone | not shown on display (box: yes) | yes | non-imperial-naval
+1510 | JEWELL | red-subsector-capital + CAPS-high-pop | A | white | not shown on display (box: yes) | yes | naval-imperial, scout
+1514 | Zircon | normal | C | white | not shown on display (box: yes) | yes | scout
+1520 | Frenzie | red-subsector-capital | A | white | not shown on display (box: no) | no | naval-imperial | gas_giant: X-boat line runs across the upper-right GG position, no dot visible [?]
+1522 | Garda-Vilis | normal | B | white | not shown on display (box: yes) | yes | scout
+1523 | VILIS | CAPS-high-pop | A | white | not shown on display (box: yes) | no | none
+1525 | Mjolnir | normal | B | white | not shown on display (box: no) | yes | non-imperial-naval
+1527 | Joyeuse | normal | B | amber-zone | not shown on display (box: yes) | yes | non-imperial-naval
+1605 | Ao-dai | normal | E | white | not shown on display (box: no) | yes | none
+1608 | Mongo | normal | A | white | not shown on display (box: yes) | no | naval-imperial, scout
+1613 | Utoland | normal | C | white | not shown on display (box: yes) | no | none
+1614 | Pequan | normal | E | white | not shown on display (box: yes) | no | none
+1616 | Digitis | normal | E | white | not shown on display (box: yes) | no | none
+1617 | Edinina | normal | E | amber-zone | not shown on display (box: no) | yes | none
+1618 | 728-907 | normal | D | white | not shown on display (box: yes) | no | none
+1620 | Stellatio | normal | D | white | not shown on display (box: no) | no | none
+1621 | Arkadia | normal | E | white | not shown on display (box: yes) | yes | none
+1625 | Gungnir | normal | B | white | not shown on display (box: yes) | yes | non-imperial-naval
+1627 | GRAM | red-subsector-capital + CAPS-high-pop | A | white | not shown on display (box: yes) | yes | non-imperial-naval
+1709 | Nakege | normal | D | amber-zone | not shown on display (box: yes) | yes | none
+1711 | Lysen | normal | B | white | not shown on display (box: yes) | yes | scout
+1715 | Tremous Dex | normal | B | white | not shown on display (box: yes) | yes | none | name printed on two lines: "Tremous" / "Dex"
+1719 | Mirriam | normal | E | white | not shown on display (box: yes) | no | naval-imperial
+1724 | Saurus | normal | D | white | not shown on display (box: yes) | no | none

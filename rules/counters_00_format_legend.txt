@@ -1,0 +1,60 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF pages 28-33 (the three die-cut countersheets), interpreted with
+the Unit Identification Chart (PDF page 21), the Counter Color Codes on the Imperial Fleet Composition Chart
+(PDF page 23) and rules "The Counters" (PDF page 8). See charts_01/02/09 for those charts verbatim.
+FILE: counters_00_format_legend.txt - how the counter catalogue files are laid out.
+
+== SHEETS AND PAGES ==
+Sheet 1 = "FIFTH FRONTIER WAR: Imperials": front PDF p28, back PDF p29 (Imperial, Vargr, Imperial mercenaries)
+Sheet 2 = "FIFTH FRONTIER WAR: Zhodani":   front PDF p30, back PDF p31 (Zhodani, Ine Givar, Sword Worlds)
+Sheet 3 = "MARKERS: Sheet A":             front PDF p32, back PDF p33 (casualty markers only)
+Every side is a grid of 16 rows x 15 columns = 240 positions per sheet (720 total), printed as 8 blocks of
+2 rows; each block has a left half and a right half. Front: left half 7 columns, right half 8.
+Back: left half 8, right half 7 (mirror image). Positions are numbered as seen on each page:
+rows 1-16 top to bottom, columns 1-15 left to right.
+PAIRING: front row r col c is backed by back row r col (16-c). Verified on every admiral (precedence
+number printed on both sides matches), every squadron (type letter, silhouette/refuel and value pattern
+agree), the 10 guerrillas (letters A-J match) and the warrant/blank cells. No ambiguous pairs found.
+
+== ID FORMAT ==  S<sheet><F|B> r<row>c<col>   e.g. S1F r03c08 = sheet 1 front, row 3, column 8.
+
+== TROOP COUNTER (front only; back is blank) ==
+ top-left: dot = elite unit (absent = standard). top-centre: unit size symbol.
+ centre: NATO-style unit-type box. right edge, printed sideways: unit identification (number or name).
+ under the box: mobility mark (short bar = lift/grav; two dots/wheels = motorized).
+ bottom: CF-TL = combat factor - tech level. C = x100 (1C = 100, 5C = 500).
+ Size: II battalion (CF 1 or 2), III regiment (5), X brigade (10), XX division (20), XXX corps (50-1C),
+       XXXX field army (5C).
+ Type box: X = infantry; X with small oval = armored infantry; single diagonal = cavalry; diagonal with
+       oval = armored cavalry; oval only = tank; star = marine; X plus vertical bar = jump troop;
+       letter G = guerrilla. Records give type in words (e.g. "armored cavalry").
+== SQUADRON COUNTER ==
+ Front (full strength): code top-left = type letter + jump number (A assault carrier, B battle, C cruiser,
+       S scout, T tanker); refuelling circle top-right (open = streamlined "S", half-filled = partially
+       streamlined "P", solid = unstreamlined "U"); ship silhouette centre (records use descriptive words:
+       ovoid, bust, large bust, dart, rocket, finned rocket, small cone, tall cone, dome, tanker block);
+       bottom A-B-D = attack-bombardment-defense.
+ Back (reduced): same code/refuel layout, squadron number or colonial name in the centre (BR battle,
+       CR cruiser, SR scout, AR/TR carrier/tanker), reduced A-B-D at bottom. Some scout backs show the ID
+       only (no code, no factors) - the rules say "except for some scout squadrons" are back-printed.
+ PRINTED PATTERN: cruisers (C) usually show a jump number one lower on the back than on the front
+       (e.g. C4 front, C3 back) on Imperial and Zhodani counters; Vargr cruisers do not. Recorded as printed
+       and flagged per record as "[front/back differ: ...]". The alt edition is identical.
+== FLEET ==  fleet symbol (Imperial sunburst, Zhodani trefoil, Vargr cog, Sword Worlds cross-hatch) +
+       name. Back blank.
+== ADMIRAL == front: precedence number top-right, 1 or 2 stars, planning factor bottom-left, tactical factor
+       bottom-right (e.g. "4 +1"). Back: same precedence number + name/title. Sheet 1 also has the Vargr
+       admirals; sheet 2 the Sword Worlds admirals.
+== WARRANT == Imperial; document symbol; back blank. == BLANK == one unprinted red counter (S1F r02c15).
+== GUERRILLA (Ine Givar) == boxed G, ID letter A-J printed sideways; front word "Covert", back "Overt".
+== CASUALTY MARKER == sheet 3; one number 10-90; front white on black, back black on white.
+
+== COUNTER COLOR CODES (PDF p23, "<text> on <background>") with the category names used in records ==
+Imperial: colonial units white on red | regular units black on red | marines red on white |
+          huscarles red on white | mercenaries white on orange
+Zhodani:  colonial units white on blue | regular units black on blue | psionic troops black on light blue |
+          Ine Givar guerrillas black on light blue
+Vargr: all units black on orange.   Sword Worlds: all units black on green.
+Colonial units are "named" (ID = a world name) or "numbered" (ID = a number); records say which.
+Measured background RGB (redux scan): red ~(240,3,54); orange ~(252,118,3); blue ~(1,148,190);
+light blue ~(124,193,203); green ~(80,187,84); white/cream ~(254,246,215); sheet 3 black ~(36,42,39).
+Fleets, admirals and the warrant are black on the side's color.

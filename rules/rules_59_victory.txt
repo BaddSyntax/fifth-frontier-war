@@ -1,0 +1,28 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 17 (printed page(s) 16)
+SECTION: 8. VICTORY
+
+8. VICTORY
+
+The game is played until a player achieves an automatic victory or until an armistice occurs.
+
+Victory is based on victory points (VPs), which are awarded for the capture and control of worlds. VPs are awarded based on the current situation on the stellar display at the point victory is calculated. A player gains VPs for controlling worlds outside his states' borders. For each enemy subsector capital controlled, VPs equal to twice its tech level number are awarded. For example, the Zhodani player would receive (10 x2 =) 20 VPs for controlling Regina. Subsector capitals are: Cronor (hex 0708), Querion (hex 1018), Gram (hex 1627), Jewell (hex 1510), Frenzie (hex 1520), Lanth (hex 2123), Regina (hex 2314), and Rhylanor (hex 3120), as marked on the stellar display. For each other enemy world controlled, VPs equal to its tech level number are awarded. For each independent world controlled, VPs equal to half its tech level number are awarded. For example, the Imperial player receives (7 x½ =) 3½ VPs for controlling Utoland (hex 1613). For purposes of this rule, an enemy world is a world controlled by the enemy player at the start of the game, and an independent world is a world controlled by neither player at the start of the game. Due to Esalin's co-dominium status, Esalin is treated as an enemy world by both players for VP purposes.
+
+If the Imperial player controls all three Vargr worlds on the stellar display, he receives a bonus of 15 VPs. If the Imperial player controls all four Sword Worlds worlds on the stellar display, he receives a bonus of 15 VPs.
+
+Levels of Victory: To calculate victory, subtract the VP total of the Imperial player from the VP total of the Zhodani player. This difference is used when consulting the victory table to determine the game's winner and his level of victory.
+
+Victory Table
+
+-301 or less     Imperial automatic victory
+-300 to -201     Imperial decisive victory
+-200 to -101     Imperial major victory
+-100 to  -51     Imperial marginal victory
+ -50 to   50     stalemate
+  51 to  100     Zhodani marginal victory
+ 101 to  200     Zhodani major victory
+ 201 to  300     Zhodani decisive victory
+ 301 or more     Zhodani automatic victory
+
+Automatic Victory: If, at the end of a turn, a player has achieved an automatic victory, the game ends immediately. The player has won a decisive victory. It is not necessary to calculate VPs each turn to determine automatic victory but only when a player controls a large number of enemy worlds.
+
+[continues on PDF page 18 — not extracted]

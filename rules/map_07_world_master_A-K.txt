@@ -1,0 +1,78 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map) - MERGED master world table, worlds A-K (71)
+# Built by joining the stellar display (map_02..06: hex, display name, bases, gas giant, zone disc, name style)
+# with the world boxes (map_11..14: box name, starport, tech, system ships, battalions, water, atmosphere, zone frame).
+# Starport agrees between display and box for all 146 worlds. Bases agree for all except Efate (see map_29_map_errata).
+# zone shows both sources only where they disagree. Values: C = x100, K = x1000 (e.g. 1K = 1000, 15C = 1500).
+# bases: naval-imperial = star, scout = triangle, non-imperial-naval = diamond. name_style from display.
+name (display) | hex | box name | starport | tech | bases | gas_giant | zone | atmosphere | water | system_ships | battalions | name_style
+728-907 | 1618 | 728-907 | D | 0 | none | no | none | hospitable | yes | - | - | normal
+871-438 | 1914 | 871-438 | E | 0 | none | yes | none | vacuum | no | - | - | normal
+899-076 | 1316 | 899-076 | E | 8 | none | no | none | vacuum | yes | - | - | normal
+Alell | 2110 | Alell | B | 10 | none | no | none | hospitable | yes | 10 | 15C | normal
+Algebaster | 1009 | Algebaster | C | 9 | none | no | none | hospitable | yes | - | 15 | normal
+ALGINE | 2712 | Algine | X | 4 | none | yes | red | hospitable | yes | - | - | CAPS-high-pop
+Ao-dai | 1605 | Ao-Dai | E | 6 | none | yes | none | vacuum | no | - | 3 | normal
+ARDEN | 1415 | Arden | C | 8 | none | no | none | hospitable | yes | 50 | 20K | CAPS-high-pop
+Arkadia | 1621 | Arkadia | E | 6 | none | yes | none | inhospitable | yes | - | 3C | normal
+Asgard | 1923 | Asgard | X | 2 | none | no | red | inhospitable | yes | - | - | normal
+Asmodeus | 0916 | Asmodeus | E | 4 | none | yes | none | inhospitable | yes | - | - | normal
+Atsa | 0711 | Atsa | B | 10 | non-imperial-naval | no | none | inhospitable | yes | 1 | 15 | normal
+Balent | 2704 | Balent | C | 5 | non-imperial-naval | yes | none | inhospitable | yes | - | - | normal
+Beck's World | 2608 | Beck's W. | D | 4 | none | yes | none | hospitable | yes | - | - | normal
+Boughene | 2308 | Boughene | A | 13 | scout | yes | none | inhospitable | no | - | - | normal
+Calit | 1919 | Calit | C | 7 | none | yes | none | inhospitable | yes | 5 | 2C | normal
+Caloran | 1315 | Caloran | D | 5 | none | no | none | inhospitable | yes | - | - | normal
+Chwistyoch | 1308 | Chwisty. | B | 10 | non-imperial-naval | yes | none | hospitable | yes | 1 | 150 | normal
+Cipango | 1109 | Cipango | A | 12 | non-imperial-naval | yes | none | hospitable | yes | 12 | 12C | normal
+Clan | 1507 | Clan | B | 10 | non-imperial-naval | yes | amber | inhospitable | yes | 10 | 150 | normal
+CRONOR | 0708 | Cronor | A | 13 | non-imperial-naval | no | none | inhospitable | yes | 150 | 1K | red-subsector-capital + CAPS-high-pop
+Denotam | 1817 | Denotam | B | 10 | naval-imperial | yes | none | inhospitable | yes | - | - | normal
+Dentus | 2605 | Dentus | C | 10 | scout | no | none | inhospitable | yes | - | - | normal
+D'Ganzio | 2324 | D'Ganzio | B | 13 | naval-imperial | yes | none | inhospitable | yes | - | - | normal
+Dhian | 2914 | Dhian | C | 4 | none | yes | none | inhospitable | no | - | - | normal
+Digitis | 1616 | Digitis | E | 5 | none | no | none | inhospitable | yes | - | - | normal
+Dinom | 2215 | Dinom | D | 10 | none | yes | none | vacuum | no | - | - | normal
+Dinomn | 2316 | Dinomn | B | 3 | scout | yes | none | inhospitable | yes | - | - | normal
+Djinni | 2515 | Djinni | E | 0 | none | yes | red | hospitable | yes | - | - | normal
+Echiste | 2717 | Echiste | C | 10 | none | no | none | inhospitable | yes | - | - | normal
+Edinina | 1617 | Edinina | E | 5 | none | yes | amber | vacuum | no | - | - | normal
+EFATE | 2109 | Efate | A | 13 | naval-imperial, scout | no | none | inhospitable | yes | 150 | 1K | CAPS-high-pop
+Emerald | 1410 | Emerald | B | 11 | scout | yes | none | hospitable | yes | - | 1 | normal
+ENOPE | 2609 | Enope | C | 6 | none | no | none | vacuum | yes | - | 3K | CAPS-high-pop
+Equus | 2821 | Equus | B | 11 | scout | yes | none | hospitable | yes | 12 | 12C | normal
+Esalin | 1408 | Esalin | C | 8 | none | yes | amber (box) / none (display) | hospitable | yes | - | - | normal
+Extolay | 2115 | Extolay | B | 10 | none | no | none | hospitable | yes | 10 | 15C | normal
+Farreach | 1806 | Farreach | A | 11 | non-imperial-naval | yes | amber | vacuum | no | - | - | normal
+Feri | 2409 | Feri | B | 11 | scout | no | none | hospitable | yes | 12 | 12C | normal
+Ficant | 1821 | Ficant | E | 5 | none | no | none | hospitable | yes | - | - | normal
+Focaline | 3011 | Focaline | E | 10 | none | yes | none | hospitable | yes | - | 1 | normal
+Foelen | 1805 | Feolen | B | 8 | none | no | amber | inhospitable | yes | - | 2 | normal
+Forboldn | 2212 | Forboldn | E | 4 | none | yes | none | inhospitable | yes | - | - | normal
+Frenzie | 1520 | Frenzie | A | 10 | naval-imperial | no | none | vacuum | no | - | - | red-subsector-capital
+Frond | 1214 | Frond | E | 9 | none | yes | none | inhospitable | no | - | - | normal
+Fulacin | 3017 | Fulacin | A | 13 | none | no | none | inhospitable | yes | - | - | normal
+Garda-Vilis | 1522 | Garda-Vilis | B | 10 | scout | yes | none | inhospitable | yes | 10 | 150 | normal
+Gesentown | 0707 | Gesentwn. | B | 12 | non-imperial-naval | yes | none | vacuum | yes | - | 1 | normal
+Ghandi | 2219 | Ghandi | B | 10 | naval-imperial | yes | none | vacuum | yes | - | - | normal
+Gileden | 2918 | Gileden | C | 5 | none | yes | none | hospitable | yes | - | - | normal
+Gireel | 2702 | Gireel | B | 9 | non-imperial-naval | yes | none | inhospitable | yes | - | - | normal
+Gougeste | 1313 | Gougeste | C | 10 | none | no | amber | inhospitable | yes | - | - | normal
+GRAM | 1627 | Gram | A | 10 | non-imperial-naval | yes | none | inhospitable | yes | 120 | 12C | red-subsector-capital + CAPS-high-pop
+Grant | 2011 | Grant | X | 0 | none | yes | red | hospitable | yes | - | - | normal
+Gungnir | 1625 | Gungnir | B | 8 | non-imperial-naval | yes | none | inhospitable | yes | - | 20 | normal
+Hefry | 2313 | Hefry | C | 7 | scout | no | none | vacuum | no | - | - | normal
+Heya | 2806 | Heya | B | 5 | none | yes | none | hospitable | yes | - | - | normal
+Icetina | 2822 | Icetina | B | 7 | naval-imperial | yes | none | inhospitable | yes | - | 1 | normal
+Indo | 1107 | Indo | E | 5 | none | no | none | inhospitable | yes | - | - | normal
+Inthe | 2814 | Inthe | B | 9 | naval-imperial, scout | yes | none | inhospitable | yes | 1 | 15 | normal
+Ivendo | 2723 | Ivendo | B | 10 | naval-imperial, scout | yes | none | inhospitable | yes | - | 1 | normal
+Jae Tellona | 3218 | Jae Tellona | A | 8 | naval-imperial | yes | none | hospitable | no | - | 2 | normal
+Jenghe | 2214 | Jenghe | C | 9 | scout | yes | none | inhospitable | yes | - | 1 | normal
+JEWELL | 1510 | Jewell | A | 12 | naval-imperial, scout | yes | none | inhospitable | yes | 120 | 12C | red-subsector-capital + CAPS-high-pop
+Joyeuse | 1527 | Joyeuse | B | 10 | non-imperial-naval | yes | amber | hospitable | yes | 1 | 150 | normal
+Keanou | 2815 | Keanou | C | 7 | scout | yes | none | inhospitable | no | - | - | normal
+Keng | 2809 | Keng | E | 3 | none | yes | none | inhospitable | yes | - | - | normal
+Kinorb | 2606 | Kinorb | A | 5 | none | yes | none | hospitable | yes | - | - | normal
+Kinorb | 2916 | Kinorb | C | 9 | none | yes | none | inhospitable | yes | - | - | normal
+KKirka | 2616 | KKirka | C | 8 | none | yes | none | inhospitable | no | - | - | normal
+Knorbes | 2211 | Knorbes | E | 2 | none | yes | none | hospitable | yes | - | - | normal

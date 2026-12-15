@@ -1,0 +1,24 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 13 (printed page(s) 12)
+SECTION: (continuation of 4. COMBAT - Space Combat)
+
+[continued from previous file]
+
+each multiple of 48 attack factors the player has, and one attack is made using the remainder. The combat results of a multiple attack are added together to determine the total battle damage to the enemy squadrons; the results are not assessed separately. Example: A player having a total attack factor of 58 would make a multiple attack. One attack is made using 48 factors, and a 3 is rolled for a combat result of 9. The other attack is made using the remaining 10 factors; the 6 column is used, and a 4 is rolled for a combat result of 2. The two results are added together for a total combat result of 11 for that round.
+
+Combat results are implemented at the end of each round. The combat result number achieved against the enemy squadrons is the (minimum) number of defense factors that must be eliminated by eliminating or reducing those squadrons. The owning player chooses which squadrons to eliminate or reduce; he must eliminate at least as many defense factors as required by the combat result. When reducing a squadron, the defense factors lost equal the difference between the full strength defense factor and the reduced strength defense factor. For example, if a 3-4-6 battle squadron is reduced to its 1-2-3 strength, then 3 defense factors have been eliminated.
+
+Tactical Ability: Admirals affect space combat by use of their tactical factors. If an admiral is present in the hex, then his tactical factor must be used during space combat. Only one admiral per side may be used in space combat; the rest are ignored. (Which admiral is used is specified in Rule 5.) If no admiral is present for a side, then the squadrons on that side are assigned a tactical factor of 0.
+
+The side with the higher tactical factor adds one to the die roll for all attacks made by that side in space combat. The side with the lower tactical factor subtracts one from the die roll for all attacks made by that side in space combat. Treat die rolls above 6 and below 1 as 6 and 1, respectively. If the tactical factors of both sides are equal, then there are no die roll modifications due to tactical ability.
+
+Disengaging: At the end of each combat round, after the round's combat results have been implemented, a player may disengage his squadrons from space combat. The player having the side with the lower tactical ability must decide if he is disengaging first; following his decision, the other player may elect to disengage. If both sides have the same tactical ability, then the order the players decide to disengage is determined randomly by die roll.
+
+When a player decides to disengage from a space combat, all of his squadrons capable of jumping to any system must jump out of the hex to a system. A squadron may disengage even if it had jumped during the movement phase, as long as it has refuelled by the time of the combat phase. A squadron may not disengage if it is not refuelled or if it can not jump to any system. Note that it is not allowed to disengage by jumping to a hex having no system present.
+
+Within a fleet, all squadrons incapable of disengaging must be immediately detached upon the decision to disengage. All remaining squadrons of the fleet must then jump to the same system, remaining organized as a fleet.
+
+The jump made by a disengaging squadron is considered to occur during the movement phase of the following turn (although, for convenience, the squadrons should be moved to their destinations upon disengaging). In other words, a squadron which disengages in a turn has performed its movement for the following turn. A fleet which disengages must have its plot aborted unless it was plotted to jump to a hex in the turn following its disengaging and it does indeed jump to that hex upon disengaging.
+
+Once all disengaging squadrons have jumped, additional rounds of space combat continue to be fought until the squadrons left behind are destroyed or are victorious.
+
+A player is not prohibited from disengaging simply because his opponent has done so. For example, the squadrons left behind by a disengaging fleet may begin to the win the space combat, prompting the other player also to disengage in order to cut his losses.

@@ -1,0 +1,10 @@
+:: --------------------------------------------------------
+:: TASK 1: Canonical Map Data & Database Class
+:: --------------------------------------------------------
+echo [Task 1 of 6] Building Canonical Map Database from PDF...
+aider --model ollama/qwen2.5-coder:7b-8k ^
+  --openai-api-base http://192.168.0.158:11434/v1 ^
+  --openai-api-key not-needed ^
+  --yes-always ^
+  --read ..\Fifth-Frontier-War-GDW-redux.pdf ^
+  --message "Write a C# console or helper utility, or use the attached PDF rules directly to locate the map appendices. Extract the canonical star system names, hex numbers, and ownership data for the Fifth Frontier War map, and write them into CanonicalMapDatabase.cs. If python libraries like PyPDF2 or pdfplumber are needed to read the PDF text, write a temporary python script to parse it. Verify with dotnet build."

@@ -1,0 +1,45 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), stellar display
+World hexes, columns 18-23 (36 worlds). One line per world hex.
+# Field key: name_style normal = mixed-case white; CAPS-high-pop = ALL-CAPS name (High Population World);
+#   red-subsector-capital = name printed in red (Subsector Capital). disc: white = no zone, amber-zone = yellow disc,
+#   red-zone = red disc. water: the stellar display has NO water coding (rules: water is shown only by the dot in the
+#   world box); value in brackets is copied from the world-box files map_11..14 for convenience. gas_giant = small dot
+#   upper right of the starport letter. bases: naval-imperial = star, scout = triangle, non-imperial-naval = diamond.
+#   Every hex number checked against the printed number AND a fitted pixel->hex transform. [?] = uncertain.
+hex | name (as printed) | name_style | starport | disc | water | gas_giant | bases | notes
+1805 | Foelen | normal | B | amber-zone | not shown on display (box: yes) | no | none | spelled "Foelen" on the stellar display; world box prints "Feolen"
+1806 | Farreach | normal | A | amber-zone | not shown on display (box: no) | yes | non-imperial-naval
+1815 | Rangent | normal | E | white | not shown on display (box: yes) | yes | none
+1817 | Denotam | normal | B | white | not shown on display (box: yes) | yes | naval-imperial
+1821 | Ficant | normal | E | white | not shown on display (box: yes) | no | none
+1914 | 871-438 | normal | E | white | not shown on display (box: no) | yes | none
+1915 | Tionale | normal | C | amber-zone | not shown on display (box: yes) | no | none
+1919 | Calit | normal | C | white | not shown on display (box: yes) | yes | none
+1923 | Asgard | normal | X | red-zone | not shown on display (box: yes) | no | none
+1924 | Tavonni | normal | E | white | not shown on display (box: yes) | yes | none
+2008 | LOUZY | CAPS-high-pop | D | white | not shown on display (box: yes) | no | none
+2011 | Grant | normal | X | red-zone | not shown on display (box: yes) | yes | none
+2015 | Phlume | normal | C | white | not shown on display (box: yes) | no | none
+2109 | EFATE | CAPS-high-pop | A | white | not shown on display (box: yes) | no | naval-imperial, scout | scout triangle printed to the RIGHT of/below the disc (unusual position); world box Efate shows naval star only; gas_giant: X-boat line runs across the upper-right GG position [?]
+2110 | Alell | normal | B | white | not shown on display (box: yes) | no | none
+2115 | Extolay | normal | B | white | not shown on display (box: yes) | no | none | gas_giant: X-boat line runs across the upper-right GG position, no dot visible [?]
+2123 | Lanth | red-subsector-capital | A | white | not shown on display (box: yes) | no | naval-imperial, scout
+2206 | Yres | normal | B | white | not shown on display (box: no) | yes | none
+2207 | MENORB | CAPS-high-pop | C | white | not shown on display (box: yes) | no | none
+2209 | Uakye | normal | B | white | not shown on display (box: yes) | no | none
+2210 | Whanga | normal | E | white | not shown on display (box: yes) | yes | none
+2211 | Knorbes | normal | E | white | not shown on display (box: yes) | yes | none
+2212 | Forboldn | normal | E | white | not shown on display (box: yes) | yes | none
+2213 | RUIE | CAPS-high-pop | C | amber-zone | not shown on display (box: yes) | yes | none
+2214 | Jenghe | normal | C | white | not shown on display (box: yes) | yes | scout
+2215 | Dinom | normal | D | white | not shown on display (box: no) | yes | none
+2219 | Ghandi | normal | B | white | not shown on display (box: yes) | yes | naval-imperial
+2221 | Victoria | normal | X | red-zone | not shown on display (box: yes) | yes | none
+2307 | Pixie | normal | A | white | not shown on display (box: no) | yes | naval-imperial
+2308 | Boughene | normal | A | white | not shown on display (box: no) | yes | scout
+2313 | Hefry | normal | C | white | not shown on display (box: no) | no | scout
+2314 | Regina | red-subsector-capital | A | white | not shown on display (box: yes) | yes | naval-imperial, scout
+2316 | Dinomn | normal | B | white | not shown on display (box: yes) | yes | scout | name read "Dinomn" (small print blemish on the m); world box also "Dinomn"
+2320 | Ylaven | normal | X | red-zone | not shown on display (box: yes) | yes | none
+2322 | Sonthert | normal | X | red-zone | not shown on display (box: yes) | yes | none
+2324 | D'Ganzio | normal | B | white | not shown on display (box: yes) | yes | naval-imperial

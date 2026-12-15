@@ -1,0 +1,20 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 8-8 (printed page(s) 7-7)
+SECTION: 1. GAME COMPONENTS (continued: The Counters, The Charts, The Dice)
+
+The Counters: Three sheets of die-cut counters are provided. These counters represent the belligerent forces which are fighting for the Marches and markers which indicate casualties or status for other counters. Counters are color coded to indicate the sides which may use them; these color codes are indicated on the chart set. Counter formats are indicated in the format diagrams in the chart set. Counters may be of six different types: squadrons, troops, fleets, admirals, casualty markers, and the warrant. Each has its own use and capabilities in the game.
+
+Squadrons represent groups of individual starships. Each counter (except for some scout squadrons) is back-printed to indicate reduced values as a result of combat. Squadron counters show a ship silhouette on the face (full strength side) and a squadron identification number on the back (reduced strength side). Each side shows squadron type and jump number, refuelling code, attack factor, bombardment factor, and defense factor.
+
+Troops represent fighting military units. Each counter shows unit type, unit size, unit identification, combat factor, tech level, and (if called for) an elite code. Zhodani guerrilla units are backprinted to distinguish their two distinct modes of operation.
+
+Fleets are control elements for squadrons. Each counter shows a fleet symbol and a fleet name or designation.
+
+Admirals are high ranking naval officers who control fleets. Each counter shows a precedence factor, a planning factor, and a tactical factor on the face, and the admiral's name or office on the back.
+
+Casualty markers are used to indicate battle losses to troops, to system defense boats, and to defense battalions in world boxes. They are available in multiples of ten from 10 to 90 and are back-printed in two distinct color schemes.
+
+The warrant is a special counter available to the Imperial player and is printed with a document symbol.
+
+The Charts: Separate charts are provided for ease of reference during play. These charts include recognition charts, format charts, combat results tables, and two fleet composition charts.
+
+The Dice: Two six-sided dice are included for generating random numbers during the course of the game.

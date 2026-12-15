@@ -1,0 +1,17 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 22 (page header "COMBAT RESULTS TABLES" / "FIFTH FRONTIER WAR"; no printed page number)
+CHART: SURFACE BOMBING TABLE
+Column group header: "Total Bombardment Factor". Rows = Die Roll (-2 to 8), printed at both
+the left and right edge. "-" = no result (printed dash).
+
+Die Roll |  1 |  3 |  6 | 12 | 18 | 24 | 30 | 36 | 42 | 48 | Die Roll
+-2       | 20 | 30 | 30 | 40 | 40 | 50 | 50 | 50 | 50 | 50 | -2
+-1       | 20 | 20 | 30 | 30 | 40 | 40 | 50 | 50 | 50 | 50 | -1
+0        | 10 | 20 | 20 | 30 | 30 | 40 | 40 | 50 | 50 | 50 | 0
+1        | 10 | 10 | 20 | 20 | 30 | 30 | 40 | 40 | 50 | 50 | 1
+2        |  - | 10 | 10 | 20 | 20 | 30 | 30 | 40 | 40 | 50 | 2
+3        |  - |  - | 10 | 10 | 20 | 20 | 30 | 30 | 40 | 40 | 3
+4        |  - |  - |  - | 10 | 10 | 20 | 20 | 30 | 30 | 40 | 4
+5        |  - |  - |  - |  - | 10 | 10 | 20 | 20 | 30 | 30 | 5
+6        |  - |  - |  - |  - |  - | 10 | 10 | 20 | 20 | 30 | 6
+7        |  - |  - |  - |  - |  - |  - | 10 | 10 | 20 | 20 | 7
+8        |  - |  - |  - |  - |  - |  - |  - | 10 | 10 | 20 | 8

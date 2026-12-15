@@ -1,0 +1,17 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 22 (page header "COMBAT RESULTS TABLES" / "FIFTH FRONTIER WAR"; no printed page number)
+CHART: SDB AGAINST SQUADRON COMBAT TABLE
+Column group header: "SDBs Current Strength". Rows = Die Roll (-2 to 8), printed at both
+the left and right edge. "-" = no result (printed dash).
+
+Die Roll | 10 | 30 | 60 | 120 | 180 | 240 | 300 | 360 | 420 | 480 | Die Roll
+-2       |  - |  - |  - |   - |   - |   - |   1 |   2 |   3 |   4 | -2
+-1       |  - |  - |  - |   - |   - |   1 |   2 |   3 |   4 |   5 | -1
+0        |  - |  - |  - |   - |   1 |   2 |   3 |   4 |   5 |   6 | 0
+1        |  - |  - |  - |   1 |   2 |   3 |   4 |   5 |   6 |   7 | 1
+2        |  - |  - |  1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 | 2
+3        |  - |  1 |  2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 | 3
+4        |  1 |  2 |  3 |   4 |   5 |   6 |   7 |   8 |   9 |  10 | 4
+5        |  2 |  3 |  4 |   5 |   6 |   7 |   8 |   9 |  10 |  11 | 5
+6        |  3 |  4 |  5 |   6 |   7 |   8 |   9 |  10 |  11 |  12 | 6
+7        |  4 |  5 |  6 |   7 |   8 |   9 |  10 |  11 |  12 |  13 | 7
+8        |  5 |  6 |  7 |   8 |   9 |  10 |  11 |  12 |  13 |  14 | 8

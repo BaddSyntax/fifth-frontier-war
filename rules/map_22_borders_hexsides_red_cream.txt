@@ -1,0 +1,55 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map)
+FILE: map_22_borders_hexsides_red_cream.txt - RED Imperial border, CREAM Demilitarized
+Independent Region border, and the Esalin co-dominium junction.
+FORMAT: as map_21: chains of hexsides in drawing order, each written "IN|OUT" (hex inside the
+named area first, hex controlled by neither player second).
+
+IMPERIAL BORDER (red), chain R1 (48 hexsides). Starts INSIDE hex 1408 at the Esalin world
+symbol, leaves 1408 at its SW vertex (shared with 1309/1409), encloses Ruby/Emerald/Jewell,
+runs south-east to Grant (inside: line passes S of 2011, per chain 2011|1912 2011|2012) and Regina's west, then south past Frenzie and ends at the [re-verified vs high-res scan 2026-11-02: was "Grant (outside)"]
+left map outline at 1421|1422 (1422 partial hex is inside).
+  1409|1309 1409|1310 1410|1310 1410|1311 1410|1411 1410|1511 1510|1511 1610|1511
+  1610|1611 1711|1611 1711|1712 1811|1712 1811|1812 1811|1912 1911|1912 2011|1912
+  2011|2012 2112|2012 2112|2113 2212|2113 2212|2213 2313|2213 2314|2213 2214|2213
+  2214|2114 2115|2114 2115|2014 2015|2014 2015|1915 1916|1915 1916|1815 1816|1815
+  1816|1716 1717|1716 1717|1616 1717|1617 1718|1617 1618|1617 1618|1518 1618|1519
+  1619|1519 1520|1519 1520|1419 1520|1420 1521|1420 1521|1421 1522|1421 1422|1421
+
+IMPERIAL BORDER, chain R2 (29 hexsides). Starts INSIDE hex 1408 at the Esalin world
+symbol, leaves 1408 at its E vertex (shared with 1508/1509), runs east across the north
+(Mongo, Louzy, Yres, Dentus inside) and ends at the right edge of the spur at 2805|2806.
+  1509|1508 1608|1508 1608|1607 1608|1708 1709|1708 1709|1808 1809|1808 1909|1808
+  1909|1908 2008|1908 2008|2007 2108|2007 2108|2107 2207|2107 2206|2107 2206|2106
+  2206|2205 2206|2306 2307|2306 2406|2306 2406|2405 2506|2405 2506|2505 2605|2505
+  2605|2604 2605|2705 2706|2705 2706|2805 2806|2805
+
+IMPERIAL BORDER, chain R3 (15 hexsides). From the left edge of the southern tail at
+1523|1524 (Vilis inside) east to the bottom outline at 2124|2125.
+  1523|1524 1523|1623 1622|1623 1723|1623 1724|1623 1724|1624 1724|1725 1824|1725
+  1824|1825 1824|1925 1924|1925 1924|2024 2023|2024 2124|2024 2124|2125
+RED TOTAL: 92 hexsides. Labels printed in red beside the line: "Imperial Border" (at 1912/2012,
+at 2705/2805, and at 1725 in the tail). The Imperium has no printed border on the right and
+bottom-right; there the map outline bounds it.
+
+DEMILITARIZED INDEPENDENT REGION BORDER (thick cream/white line), ONE CLOSED LOOP of 54
+hexsides (no ends). Label printed twice, vertically: "Demilitarized Independent Region Border"
+(beside cols 12/13 rows 15-19, and beside cols 14/15 rows 16-19). Inside = D (28 hexes incl.
+Plaven 1211, Quar 1212, Gougeste 1313, Zircon 1514, Utoland 1613, 871-438 1914, Arden 1415,
+Caloran 1315, 899-076 1316, Quare 1319, Zenopit 1414, Pequan 1614, Tremous Dex 1715).
+Rules p.15: Quar 1212 and Zircon 1514 "are outside the Imperium but contain Imperial bases.
+For game purposes, consider these worlds to be controlled by the Imperium."
+  1211|1111 1211|1112 1212|1112 1212|1113 1212|1213 1313|1213 1314|1213 1314|1214
+  1315|1214 1315|1215 1316|1215 1316|1216 1317|1216 1317|1217 1318|1217 1318|1218
+  1319|1218 1319|1219 1319|1320 1319|1419 1418|1419 1418|1519 1418|1518 1417|1518
+  1417|1517 1416|1517 1416|1516 1415|1516 1515|1516 1515|1615 1614|1615 1715|1615
+  1715|1716 1715|1815 1814|1815 1814|1915 1914|1915 1914|2014 1914|2013 1914|1913
+  1813|1913 1813|1812 1713|1812 1713|1712 1713|1612 1613|1612 1513|1612 1513|1512
+  1412|1512 1412|1411 1312|1411 1312|1311 1211|1311 1211|1210
+
+CREAM TOTAL: 54 hexsides. NOT borders: the thin straight cream subsector lines (map_28) and
+the cream map outline.
+ESALIN 1408 (co-dominium): none of its 6 hexsides carries a border. Four border lines end
+at its corners and run inside the hex to the world symbol: blue Z2 (W vertex), blue Z3
+(vertex 1407/1408/1508), red R1 (SW vertex), red R2 (E vertex). Rules p.15: "Esalin (hex 1408)
+is a co-dominium between the Zhodani Consulate and the Imperium"; controlled by neither
+player until control conditions are met; p.17: treated as an enemy world by both for VPs.

@@ -1,0 +1,36 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), world boxes
+Worlds A-D (26 boxes)
+# One line per world box. Fields transcribed exactly as printed; "-" = a dash printed in that position (none);
+# bases "-" = nothing printed between starport and tech level. hex is blank: the boxes print NO hex number
+# (hexes come from the stellar display; to be merged separately). water yes = dot printed (water fuel available).
+# atmosphere from inner-box colour (light blue=hospitable, grey=inhospitable, white/cream=vacuum), zone from outer frame
+# (red=Red Zone, yellow=Amber Zone, plain dark=none); both classified by pixel sampling. map_block: TL/TC/TR/BL/BR =
+# top-left/top-centre/top-right/bottom-left/bottom-right box block; c/r = column/row within block counted from its top-left.
+# Full field meanings: see map_10_world_box_legend.txt.
+name | hex | starport | tech | bases | system_ships | battalions | water | atmosphere | zone | map_block(col,row) | note
+Alell |  | B | 10 | - | 10 | 15C | yes | hospitable | none | TR c1 r1 |
+Algebaster |  | C | 9 | - | - | 15 | yes | hospitable | none | TL c1 r1 |
+Algine |  | X | 4 | - | - | - | yes | hospitable | red | TR c1 r2 |
+Ao-Dai |  | E | 6 | - | - | 3 | no | vacuum | none | TL c1 r2 |
+Arden |  | C | 8 | - | 50 | 20K | yes | hospitable | none | BL c1 r1 |
+Arkadia |  | E | 6 | - | - | 3C | yes | inhospitable | none | BL c1 r2 |
+Asgard |  | X | 2 | - | - | - | yes | inhospitable | red | BL c1 r3 |
+Asmodeus |  | E | 4 | - | - | - | yes | inhospitable | none | BL c1 r4 |
+Atsa |  | B | 10 | non-Imperial naval(◆) | 1 | 15 | yes | inhospitable | none | TL c1 r3 |
+Balent |  | C | 5 | non-Imperial naval(◆) | - | - | yes | inhospitable | none | TC c1 r1 |
+Beck's W. |  | D | 4 | - | - | - | yes | hospitable | none | TR c2 r1 | abbrev. of Beck's World (name printed in stellar display)
+Boughene |  | A | 13 | scout(▲) | - | - | no | inhospitable | none | TR c2 r2 |
+Calit |  | C | 7 | - | 5 | 2C | yes | inhospitable | none | BL c1 r5 |
+Caloran |  | D | 5 | - | - | - | yes | inhospitable | none | BL c1 r6 |
+Chwisty. |  | B | 10 | non-Imperial naval(◆) | 1 | 150 | yes | hospitable | none | TL c1 r4 | abbrev. of Chwistyoch (name printed in stellar display)
+Cipango |  | A | 12 | non-Imperial naval(◆) | 12 | 12C | yes | hospitable | none | TL c1 r5 |
+Clan |  | B | 10 | non-Imperial naval(◆) | 10 | 150 | yes | inhospitable | amber | TL c1 r6 |
+Cronor |  | A | 13 | non-Imperial naval(◆) | 150 | 1K | yes | inhospitable | none | TL c1 r7 |
+Denotam |  | B | 10 | naval(★) | - | - | yes | inhospitable | none | BL c2 r1 |
+Dentus |  | C | 10 | scout(▲) | - | - | yes | inhospitable | none | TR c3 r1 |
+D'Ganzio |  | B | 13 | naval(★) | - | - | yes | inhospitable | none | BR c1 r8 |
+Dhian |  | C | 4 | - | - | - | no | inhospitable | none | TR c3 r2 |
+Digitis |  | E | 5 | - | - | - | yes | inhospitable | none | BL c2 r2 |
+Dinom |  | D | 10 | - | - | - | no | vacuum | none | BR c1 r6 |
+Dinomn |  | B | 3 | scout(▲) | - | - | yes | inhospitable | none | BR c1 r7 |
+Djinni |  | E | 0 | - | - | - | yes | hospitable | red | BR c2 r5 |

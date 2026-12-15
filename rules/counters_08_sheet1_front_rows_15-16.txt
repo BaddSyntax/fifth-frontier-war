@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 28 (countersheet 1, front)
+Rows 15-16. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S1F r15c01 | bg=orange fg=black | Vargr | FLEET name="Gireel Fleet" symbol=Vargr cog | back S1B r15c15: blank
+S1F r15c02 | bg=orange fg=black | Vargr | ADMIRAL prec=1 stars=2 plan=2 tac=+1 | back S1B r15c14: prec 1, name "Thuekhs"
+S1F r15c03 | bg=orange fg=black | Vargr | ADMIRAL prec=3 stars=1 plan=3 tac=+3 | back S1B r15c13: prec 3, name "Gvungughz"
+S1F r15c04 | bg=orange fg=black | Vargr | TROOP size=XXXX(field army) type=infantry mob=grav id=101 CF-TL=5C-13 elite=no | back S1B r15c12: blank
+S1F r15c05 | bg=orange fg=black | Vargr | TROOP size=XXX(corps) type=infantry mob=grav id=37 CF-TL=1C-12 elite=no | back S1B r15c11: blank
+S1F r15c06 | bg=orange fg=black | Vargr | TROOP size=XX(division) type=tank mob=grav id=12 CF-TL=20-13 elite=no | back S1B r15c10: blank
+S1F r15c07 | bg=orange fg=black | Vargr | TROOP size=XXX(corps) type=tank mob=grav id=105 CF-TL=1C-12 elite=no | back S1B r15c09: blank
+S1F r15c08 | bg=orange fg=black | Vargr | SQUADRON B3(battle,jump 3) ref=P sil=bust A-B-D=5-1-8 | back S1B r15c08: B3 ref=P "BR 8" A-B-D=2-0-4
+S1F r15c09 | bg=orange fg=black | Vargr | SQUADRON B3(battle,jump 3) ref=P sil=bust A-B-D=5-1-8 | back S1B r15c07: B3 ref=P "BR 5" A-B-D=2-0-4
+S1F r15c10 | bg=orange fg=black | Vargr | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-4 | back S1B r15c06: C3 ref=S "CR 3" A-B-D=1-1-2
+S1F r15c11 | bg=orange fg=white | Imperial mercenary | TROOP size=II(battalion) type=armored cavalry mob=grav id=Alpha CF-TL=1-15 elite=yes(dot) | back S1B r15c05: blank
+S1F r15c12 | bg=orange fg=white | Imperial mercenary | TROOP size=II(battalion) type=infantry mob=grav id=Beta CF-TL=1-16 elite=yes(dot) | back S1B r15c04: blank
+S1F r15c13 | bg=orange fg=white | Imperial mercenary | TROOP size=II(battalion) type=infantry mob=grav id=Gamma CF-TL=1-14 elite=yes(dot) | back S1B r15c03: blank
+S1F r15c14 | bg=orange fg=white | Imperial mercenary | TROOP size=II(battalion) type=infantry mob=grav id=Delta CF-TL=1-13 elite=yes(dot) | back S1B r15c02: blank
+S1F r15c15 | bg=orange fg=white | Imperial mercenary | TROOP size=XX(division) type=armored infantry mob=grav id=PSG CF-TL=20-14 elite=no | back S1B r15c01: blank
+
+S1F r16c01 | bg=orange fg=black | Vargr | FLEET name="Uthith Fleet" symbol=Vargr cog | back S1B r16c15: blank
+S1F r16c02 | bg=orange fg=black | Vargr | ADMIRAL prec=2 stars=1 plan=4 tac=+1 | back S1B r16c14: prec 2, name "Orzaekh"
+S1F r16c03 | bg=orange fg=black | Vargr | SQUADRON A3(assault carrier,jump 3) ref=S sil=finned rocket A-B-D=0-0-6 | back S1B r16c13: A3 ref=S "AR 12" A-B-D=0-0-3
+S1F r16c04 | bg=orange fg=black | Vargr | TROOP size=XX(division) type=cavalry mob=grav id=1 CF-TL=20-10 elite=no NOTE: ID printed rotated, looks like a dash; alt edition same; read as '1' | back S1B r16c12: blank
+S1F r16c05 | bg=orange fg=black | Vargr | TROOP size=XX(division) type=infantry mob=grav id=15 CF-TL=20-13 elite=no | back S1B r16c11: blank
+S1F r16c06 | bg=orange fg=black | Vargr | TROOP size=XX(division) type=armored cavalry mob=grav id=2 CF-TL=20-10 elite=no | back S1B r16c10: blank
+S1F r16c07 | bg=orange fg=black | Vargr | TROOP size=XXX(corps) type=infantry mob=grav id=5 CF-TL=1C-13 elite=no | back S1B r16c09: blank
+S1F r16c08 | bg=orange fg=black | Vargr | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-4 | back S1B r16c08: C3 ref=S "CR 7" A-B-D=1-1-2
+S1F r16c09 | bg=orange fg=black | Vargr | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-4 | back S1B r16c07: C3 ref=S "CR 4" A-B-D=1-1-2
+S1F r16c10 | bg=orange fg=black | Vargr | SQUADRON T3(tanker,jump 3) ref=P sil=tanker block A-B-D=0-0-3 | back S1B r16c06: T3 ref=P "TR 1" A-B-D=0-0-1
+S1F r16c11 | bg=orange fg=white | Imperial mercenary | TROOP size=II(battalion) type=cavalry mob=grav id=Epsilon CF-TL=1-15 elite=yes(dot) | back S1B r16c05: blank
+S1F r16c12 | bg=orange fg=white | Imperial mercenary | TROOP size=II(battalion) type=infantry mob=grav id=Phi CF-TL=1-15 elite=no | back S1B r16c04: blank
+S1F r16c13 | bg=orange fg=white | Imperial mercenary | TROOP size=II(battalion) type=infantry mob=grav id=Psi CF-TL=1-12 elite=no | back S1B r16c03: blank
+S1F r16c14 | bg=orange fg=white | Imperial mercenary | TROOP size=III(regiment) type=armored cavalry mob=grav id=Omega CF-TL=1-14 elite=no | back S1B r16c02: blank [printed with THREE bars (regiment) although only 1 factor; corrected 2026-11-02 after cross-check with the Counter Inventory spreadsheet and re-zoom of the scan]
+S1F r16c15 | bg=orange fg=white | Imperial mercenary | TROOP size=X(brigade) type=infantry mob=grav id=SPL CF-TL=10-12 elite=no | back S1B r16c01: blank
+

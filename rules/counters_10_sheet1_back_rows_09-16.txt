@@ -1,0 +1,96 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 29 (countersheet 1, back)
+Rows 9-16. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <back id> | bg/fg | <back contents> | = front <front id>
+  Squadron backs: code ref "squadron ID or name" A-B-D (reduced side). Admiral backs: precedence + name
+  ('/' marks a printed line break). Troop, fleet and warrant counters have blank backs.
+
+S1B r09c01 | bg=red fg=black | ID only "SR 63" (no code/ref/factors) | = front S1F r09c15
+S1B r09c02 | bg=red fg=black | ID only "SR 76" (no code/ref/factors) | = front S1F r09c14
+S1B r09c03 | bg=red fg=black | ID only "SR 123" (no code/ref/factors) | = front S1F r09c13
+S1B r09c04 | bg=red fg=black | S3 ref=S "SR 321" A-B-D=0-2-3 | = front S1F r09c12
+S1B r09c05 | bg=red fg=black | A4 ref=S "TR 26" A-B-D=0-0-3 | = front S1F r09c11
+S1B r09c06 | bg=red fg=black | A4 ref=S "TR 27" A-B-D=0-0-3 | = front S1F r09c10
+S1B r09c07 | bg=red fg=black | A4 ref=S "TR 28" A-B-D=0-0-3 | = front S1F r09c09
+S1B r09c08 | bg=red fg=black | A4 ref=S "TR 29" A-B-D=0-0-3 | = front S1F r09c08
+S1B r10c01 | bg=red fg=black | ID only "SR 96" (no code/ref/factors) | = front S1F r10c15
+S1B r10c02 | bg=red fg=black | ID only "SR 53" (no code/ref/factors) | = front S1F r10c14
+S1B r10c03 | bg=red fg=black | ID only "SR 54" (no code/ref/factors) | = front S1F r10c13
+S1B r10c04 | bg=red fg=black | S2 ref=S "SR 497" A-B-D=0-4-2 | = front S1F r10c12
+S1B r10c05 | bg=red fg=black | A4 ref=S "TR 30" A-B-D=0-0-3 | = front S1F r10c11
+S1B r10c06 | bg=red fg=black | A4 ref=S "TR 31" A-B-D=0-0-3 | = front S1F r10c10
+S1B r10c07 | bg=red fg=black | A4 ref=S "TR 32" A-B-D=0-0-3 | = front S1F r10c09
+S1B r10c08 | bg=red fg=black | A4 ref=S "TR 33" A-B-D=0-0-3 | = front S1F r10c08
+S1B r11c01 | bg=red fg=black | B4 ref=P "BR 493" A-B-D=1-1-4 | = front S1F r11c15
+S1B r11c02 | bg=red fg=black | B4 ref=U "BR 191" A-B-D=2-0-3 | = front S1F r11c14
+S1B r11c03 | bg=red fg=black | B4 ref=U "BR 203" A-B-D=2-0-3 | = front S1F r11c13
+S1B r11c04 | bg=red fg=black | B4 ref=U "BR 190" A-B-D=2-0-3 | = front S1F r11c12
+S1B r11c05 | bg=red fg=black | B4 ref=U "BR 123" A-B-D=3-1-4 | = front S1F r11c11
+S1B r11c06 | bg=red fg=black | B4 ref=U "BR 154" A-B-D=3-1-4 | = front S1F r11c10
+S1B r11c07 | bg=red fg=black | B4 ref=U "BR 187" A-B-D=3-1-4 | = front S1F r11c09
+S1B r11c08 | bg=red fg=black | B4 ref=U "BR 186" A-B-D=3-1-4 | = front S1F r11c08
+S1B r11c09 | bg=red fg=black | C3 ref=S "CR 99" A-B-D=1-2-3 | = front S1F r11c07
+S1B r11c10 | bg=red fg=black | C3 ref=S "CR 98" A-B-D=1-2-3 | = front S1F r11c06
+S1B r11c11 | bg=red fg=black | C3 ref=S "CR 94" A-B-D=1-2-3 | = front S1F r11c05
+S1B r11c12 | bg=red fg=black | C4 ref=P "CR 501" A-B-D=2-2-3 | = front S1F r11c04
+S1B r11c13 | bg=red fg=black | C4 ref=P "CR 503" A-B-D=2-2-3 | = front S1F r11c03
+S1B r11c14 | bg=red fg=black | C5 ref=S "CR 460" A-B-D=2-1-4 | = front S1F r11c02
+S1B r11c15 | bg=red fg=black | C5 ref=S "CR 470" A-B-D=2-1-4 | = front S1F r11c01
+S1B r12c01 | bg=red fg=black | B4 ref=P "BR 492" A-B-D=0-0-2 | = front S1F r12c15
+S1B r12c02 | bg=red fg=black | B4 ref=U "BR 192" A-B-D=1-0-1 | = front S1F r12c14
+S1B r12c03 | bg=red fg=black | B4 ref=U "BR 210" A-B-D=1-0-1 | = front S1F r12c13
+S1B r12c04 | bg=red fg=black | B4 ref=U "BR 212" A-B-D=1-0-1 | = front S1F r12c12
+S1B r12c05 | bg=red fg=black | B4 ref=U "BR 155" A-B-D=1-0-2 | = front S1F r12c11
+S1B r12c06 | bg=red fg=black | B4 ref=U "BR 124" A-B-D=1-0-2 | = front S1F r12c10
+S1B r12c07 | bg=red fg=black | B4 ref=U "BR 185" A-B-D=1-0-2 | = front S1F r12c09
+S1B r12c08 | bg=red fg=black | B4 ref=U "BR 122" A-B-D=1-0-2 | = front S1F r12c08
+S1B r12c09 | bg=red fg=black | C3 ref=S "CR 751" A-B-D=1-2-3 | = front S1F r12c07
+S1B r12c10 | bg=red fg=black | C3 ref=S "CR 91" A-B-D=1-2-3 | = front S1F r12c06
+S1B r12c11 | bg=red fg=black | C3 ref=S "CR 83" A-B-D=1-2-3 | = front S1F r12c05
+S1B r12c12 | bg=red fg=black | C4 ref=P "CR 504" A-B-D=0-0-1 | = front S1F r12c04
+S1B r12c13 | bg=red fg=black | C4 ref=P "CR 502" A-B-D=1-1-2 | = front S1F r12c03
+S1B r12c14 | bg=red fg=black | C5 ref=S "CR 480" A-B-D=2-1-4 | = front S1F r12c02
+S1B r12c15 | bg=red fg=black | C5 ref=S "CR 490" A-B-D=2-1-4 | = front S1F r12c01
+S1B r13c01 | bg=red fg=black | B2 ref=P "BR 780" A-B-D=2-0-2 | = front S1F r13c15
+S1B r13c02 | bg=red fg=black | B4 ref=U "BR 643" A-B-D=2-2-2 | = front S1F r13c14
+S1B r13c03 | bg=red fg=black | B4 ref=U "BR 644" A-B-D=2-2-2 | = front S1F r13c13
+S1B r13c04 | bg=red fg=black | B4 ref=U "BR 645" A-B-D=2-2-2 | = front S1F r13c12
+S1B r13c05 | bg=red fg=black | B4 ref=U "BR 646" A-B-D=2-2-2 | = front S1F r13c11
+S1B r13c06 | bg=red fg=black | B4 ref=U "BR 501" A-B-D=4-0-2 | = front S1F r13c10
+S1B r13c07 | bg=red fg=black | B4 ref=U "BR 503" A-B-D=4-0-2 | = front S1F r13c09
+S1B r13c08 | bg=red fg=black | B4 ref=U "BR 502" A-B-D=4-0-2 | = front S1F r13c08
+S1B r13c09 | bg=red fg=black | T3 ref=P "TR 10" A-B-D=0-0-2 | = front S1F r13c07
+S1B r13c10 | bg=red fg=black | C3 ref=P "CR 211" A-B-D=2-2-2 | = front S1F r13c06
+S1B r13c11 | bg=red fg=black | C3 ref=P "CR 212" A-B-D=2-2-3 | = front S1F r13c05
+S1B r13c12 | bg=red fg=black | C3 ref=P "CR 213" A-B-D=2-2-3 | = front S1F r13c04
+S1B r13c13 | bg=red fg=black | C3 ref=P "CR 214" A-B-D=2-2-3 | = front S1F r13c03
+S1B r13c14 | bg=red fg=black | C3 ref=P "CR 215" A-B-D=2-2-3 | = front S1F r13c02
+S1B r13c15 | bg=red fg=black | C3 ref=P "CR 216" A-B-D=2-2-3 | = front S1F r13c01
+S1B r14c01 | bg=red fg=black | B2 ref=P "BR 890" A-B-D=2-0-2 | = front S1F r14c15
+S1B r14c02 | bg=red fg=black | B4 ref=U "BR 648" A-B-D=1-1-1 | = front S1F r14c14
+S1B r14c03 | bg=red fg=black | B4 ref=U "BR 667" A-B-D=1-1-1 | = front S1F r14c13
+S1B r14c04 | bg=red fg=black | B4 ref=U "BR 642" A-B-D=2-2-2 | = front S1F r14c12
+S1B r14c05 | bg=red fg=black | B4 ref=U "BR 649" A-B-D=2-2-2 | = front S1F r14c11
+S1B r14c06 | bg=red fg=black | B4 ref=U "BR 504" A-B-D=4-0-2 | = front S1F r14c10
+S1B r14c07 | bg=red fg=black | B4 ref=U "BR 505" A-B-D=4-0-2 | = front S1F r14c09
+S1B r14c08 | bg=red fg=black | B4 ref=U "BR 507" A-B-D=4-0-2 | = front S1F r14c08
+S1B r14c09 | bg=red fg=black | T3 ref=P "TR 11" A-B-D=0-0-2 | = front S1F r14c07
+S1B r14c10 | bg=red fg=black | C2 ref=S "CR 356" A-B-D=1-2-3 | = front S1F r14c06
+S1B r14c11 | bg=red fg=black | C2 ref=S "CR 358" A-B-D=1-2-3 | = front S1F r14c05
+S1B r14c12 | bg=red fg=black | C2 ref=S "CR 359" A-B-D=1-2-3 | = front S1F r14c04
+S1B r14c13 | bg=red fg=black | C2 ref=S "CR 363" A-B-D=1-2-3 | = front S1F r14c03
+S1B r14c14 | bg=red fg=black | C2 ref=S "CR 381" A-B-D=1-2-3 | = front S1F r14c02
+S1B r14c15 | bg=red fg=black | C2 ref=S "CR 893" A-B-D=1-2-3 | = front S1F r14c01
+S1B r15c06 | bg=orange fg=black | C3 ref=S "CR 3" A-B-D=1-1-2 | = front S1F r15c10
+S1B r15c07 | bg=orange fg=black | B3 ref=P "BR 5" A-B-D=2-0-4 | = front S1F r15c09
+S1B r15c08 | bg=orange fg=black | B3 ref=P "BR 8" A-B-D=2-0-4 | = front S1F r15c08
+S1B r15c13 | bg=orange fg=black | prec 3, name "Gvungughz" | = front S1F r15c03
+S1B r15c14 | bg=orange fg=black | prec 1, name "Thuekhs" | = front S1F r15c02
+S1B r16c06 | bg=orange fg=black | T3 ref=P "TR 1" A-B-D=0-0-1 | = front S1F r16c10
+S1B r16c07 | bg=orange fg=black | C3 ref=S "CR 4" A-B-D=1-1-2 | = front S1F r16c09
+S1B r16c08 | bg=orange fg=black | C3 ref=S "CR 7" A-B-D=1-1-2 | = front S1F r16c08
+S1B r16c13 | bg=orange fg=black | A3 ref=S "AR 12" A-B-D=0-0-3 | = front S1F r16c03
+S1B r16c14 | bg=orange fg=black | prec 2, name "Orzaekh" | = front S1F r16c02
+All other back positions are blank (unprinted), i.e. backs of troops, fleets, warrant, blank counter, marines, 4518 bns,
+mercenaries, guerrilla-free cells and the three Guard cells noted in the front files.

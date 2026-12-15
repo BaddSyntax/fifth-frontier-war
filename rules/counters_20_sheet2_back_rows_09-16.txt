@@ -1,0 +1,105 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 31 (countersheet 2, back)
+Rows 9-16. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <back id> | bg/fg | <back contents> | = front <front id>
+  Squadron backs: code ref "squadron ID or name" A-B-D (reduced side). Admiral backs: precedence + name
+  ('/' marks a printed line break). Troop, fleet and warrant counters have blank backs.
+
+S2B r09c01 | bg=blue fg=black | B3 ref=U "BR 20" A-B-D=1-2-4 | = front S2F r09c15
+S2B r09c02 | bg=blue fg=black | B3 ref=U "BR 21" A-B-D=1-2-4 | = front S2F r09c14
+S2B r09c03 | bg=blue fg=black | B3 ref=U "BR 1" A-B-D=3-2-4 | = front S2F r09c13
+S2B r09c04 | bg=blue fg=black | B3 ref=U "BR 2" A-B-D=3-2-4 | = front S2F r09c12
+S2B r09c05 | bg=blue fg=black | B3 ref=U "BR 3" A-B-D=3-2-4 | = front S2F r09c11
+S2B r09c06 | bg=blue fg=black | B3 ref=U "BR 4" A-B-D=3-2-4 | = front S2F r09c10
+S2B r09c07 | bg=blue fg=black | B3 ref=U "BR 5" A-B-D=3-2-4 | = front S2F r09c09
+S2B r09c08 | bg=blue fg=black | B3 ref=U "BR 6" A-B-D=3-2-4 | = front S2F r09c08
+S2B r10c01 | bg=blue fg=black | B3 ref=U "BR 22" A-B-D=1-1-3 | = front S2F r10c15
+S2B r10c02 | bg=blue fg=black | B3 ref=U "BR 23" A-B-D=1-1-3 | = front S2F r10c14
+S2B r10c03 | bg=blue fg=black | B3 ref=U "BR 10" A-B-D=3-2-4 | = front S2F r10c13
+S2B r10c04 | bg=blue fg=black | B3 ref=U "BR 11" A-B-D=3-2-4 | = front S2F r10c12
+S2B r10c05 | bg=blue fg=black | B3 ref=U "BR 12" A-B-D=3-2-4 | = front S2F r10c11
+S2B r10c06 | bg=blue fg=black | B3 ref=U "BR 13" A-B-D=3-2-4 | = front S2F r10c10
+S2B r10c07 | bg=blue fg=black | B3 ref=U "BR 14" A-B-D=3-2-4 | = front S2F r10c09
+S2B r10c08 | bg=blue fg=black | B3 ref=U "BR 15" A-B-D=3-2-4 | = front S2F r10c08
+S2B r11c01 | bg=blue fg=black | B4 ref=U "BR 16" A-B-D=2-2-4 | = front S2F r11c15
+S2B r11c02 | bg=blue fg=black | B4 ref=U "BR 9" A-B-D=2-2-4 | = front S2F r11c14
+S2B r11c03 | bg=blue fg=black | B4 ref=U "BR 8" A-B-D=2-2-4 | = front S2F r11c13
+S2B r11c04 | bg=blue fg=black | B4 ref=U "BR 17" A-B-D=2-2-4 | = front S2F r11c12
+S2B r11c05 | bg=blue fg=black | B4 ref=U "BR 18" A-B-D=2-2-4 | = front S2F r11c11
+S2B r11c06 | bg=blue fg=black | B4 ref=U "BR 19" A-B-D=2-2-4 | = front S2F r11c10
+S2B r11c07 | bg=blue fg=black | B4 ref=U "BR 33" A-B-D=2-2-4 | = front S2F r11c09
+S2B r11c08 | bg=blue fg=black | B4 ref=U "BR 34" A-B-D=2-2-4 | = front S2F r11c08
+S2B r11c09 | bg=blue fg=black | B3 ref=U "BR 39" A-B-D=2-2-4 | = front S2F r11c07
+S2B r11c10 | bg=blue fg=black | B3 ref=U "BR 32" A-B-D=2-2-4 | = front S2F r11c06
+S2B r11c11 | bg=blue fg=black | B3 ref=U "BR 7" A-B-D=2-2-4 | = front S2F r11c05
+S2B r11c12 | bg=blue fg=black | B3 ref=U "BR 24" A-B-D=1-2-4 | = front S2F r11c04
+S2B r11c13 | bg=blue fg=black | B3 ref=U "BR 25" A-B-D=1-2-4 | = front S2F r11c03
+S2B r11c14 | bg=blue fg=black | B3 ref=U "BR 26" A-B-D=1-2-4 | = front S2F r11c02
+S2B r11c15 | bg=blue fg=black | B3 ref=U "BR 27" A-B-D=1-2-4 | = front S2F r11c01
+S2B r12c01 | bg=blue fg=black | B2 ref=U "BR 45" A-B-D=0-1-2 | = front S2F r12c15
+S2B r12c02 | bg=blue fg=black | B2 ref=U "BR 46" A-B-D=0-1-2 | = front S2F r12c14
+S2B r12c03 | bg=blue fg=black | B2 ref=U "BR 47" A-B-D=2-2-4 | = front S2F r12c13
+S2B r12c04 | bg=blue fg=black | B2 ref=U "BR 35" A-B-D=2-2-4 | = front S2F r12c12
+S2B r12c05 | bg=blue fg=black | B2 ref=U "BR 36" A-B-D=2-2-4 | = front S2F r12c11
+S2B r12c06 | bg=blue fg=black | B2 ref=U "BR 37" A-B-D=2-2-4 | = front S2F r12c10
+S2B r12c07 | bg=blue fg=black | B2 ref=U "BR 38" A-B-D=2-2-4 | = front S2F r12c09
+S2B r12c08 | bg=blue fg=black | B2 ref=U "BR 44" A-B-D=2-2-4 | = front S2F r12c08
+S2B r12c09 | bg=blue fg=black | B3 ref=U "BR 40" A-B-D=2-2-4 | = front S2F r12c07
+S2B r12c10 | bg=blue fg=black | B3 ref=U "BR 41" A-B-D=2-2-4 | = front S2F r12c06
+S2B r12c11 | bg=blue fg=black | B3 ref=U "BR 42" A-B-D=2-2-4 | = front S2F r12c05
+S2B r12c12 | bg=blue fg=black | B3 ref=U "BR 28" A-B-D=1-2-4 | = front S2F r12c04
+S2B r12c13 | bg=blue fg=black | B3 ref=U "BR 29" A-B-D=1-2-4 | = front S2F r12c03
+S2B r12c14 | bg=blue fg=black | B3 ref=U "BR 30" A-B-D=1-2-4 | = front S2F r12c02
+S2B r12c15 | bg=blue fg=black | B3 ref=U "BR 31" A-B-D=1-2-4 | = front S2F r12c01
+S2B r13c01 | bg=blue fg=black | C4 ref=S "CR 26" A-B-D=2-0-3 | = front S2F r13c15
+S2B r13c02 | bg=blue fg=black | C4 ref=S "CR 27" A-B-D=2-0-3 | = front S2F r13c14
+S2B r13c03 | bg=blue fg=black | C4 ref=S "CR 28" A-B-D=2-0-3 | = front S2F r13c13
+S2B r13c04 | bg=blue fg=black | C2 ref=P "CR 10" A-B-D=1-1-3 | = front S2F r13c12
+S2B r13c05 | bg=blue fg=black | C2 ref=P "CR 13" A-B-D=1-1-3 | = front S2F r13c11
+S2B r13c06 | bg=blue fg=black | C2 ref=P "CR 14" A-B-D=1-1-3 | = front S2F r13c10
+S2B r13c07 | bg=blue fg=black | C2 ref=P "CR 15" A-B-D=1-1-3 | = front S2F r13c09
+S2B r13c08 | bg=blue fg=black | C2 ref=P "TR 4" A-B-D=0-0-2 NOTE: back code printed 'C2' although front is T3 (alt edition identical) | = front S2F r13c08
+S2B r13c09 | bg=blue fg=black | C2 ref=S "CR 8" A-B-D=1-0-3 | = front S2F r13c07
+S2B r13c10 | bg=blue fg=black | C2 ref=S "CR 9" A-B-D=1-0-3 | = front S2F r13c06
+S2B r13c11 | bg=blue fg=black | C2 ref=S "CR 3" A-B-D=3-1-3 | = front S2F r13c05
+S2B r13c12 | bg=blue fg=black | C2 ref=S "CR 4" A-B-D=3-1-3 | = front S2F r13c04
+S2B r13c13 | bg=blue fg=black | C2 ref=S "CR 5" A-B-D=3-1-3 | = front S2F r13c03
+S2B r13c14 | bg=blue fg=black | C2 ref=S "CR 6" A-B-D=3-1-3 | = front S2F r13c02
+S2B r13c15 | bg=blue fg=black | C2 ref=S "CR 7" A-B-D=3-1-3 | = front S2F r13c01
+S2B r14c01 | bg=blue fg=black | C4 ref=S "CR 29" A-B-D=1-0-3 | = front S2F r14c15
+S2B r14c02 | bg=blue fg=black | C4 ref=S "CR 30" A-B-D=1-0-3 | = front S2F r14c14
+S2B r14c03 | bg=blue fg=black | C4 ref=S "CR 31" A-B-D=1-0-3 | = front S2F r14c13
+S2B r14c04 | bg=blue fg=black | C2 ref=P "CR 16" A-B-D=1-1-3 | = front S2F r14c12
+S2B r14c05 | bg=blue fg=black | C2 ref=P "CR 17" A-B-D=1-1-3 | = front S2F r14c11
+S2B r14c06 | bg=blue fg=black | C2 ref=P "CR 18" A-B-D=1-1-3 | = front S2F r14c10
+S2B r14c07 | bg=blue fg=black | C2 ref=P "CR 19" A-B-D=1-1-3 | = front S2F r14c09
+S2B r14c08 | bg=blue fg=black | C2 ref=P "TR 8" A-B-D=0-0-2 NOTE: back code printed 'C2' although front is T3 (alt edition identical) | = front S2F r14c08
+S2B r14c09 | bg=blue fg=black | C3 ref=P "CR 24" A-B-D=0-0-2 | = front S2F r14c07
+S2B r14c10 | bg=blue fg=black | C3 ref=P "CR 25" A-B-D=0-0-2 | = front S2F r14c06
+S2B r14c11 | bg=blue fg=black | C3 ref=P "CR 20" A-B-D=1-3-4 | = front S2F r14c05
+S2B r14c12 | bg=blue fg=black | C3 ref=P "CR 21" A-B-D=1-3-4 | = front S2F r14c04
+S2B r14c13 | bg=blue fg=black | C3 ref=P "CR 23" A-B-D=1-3-4 | = front S2F r14c03
+S2B r14c14 | bg=blue fg=black | C3 ref=P "CR 30" A-B-D=1-3-4 | = front S2F r14c02
+S2B r14c15 | bg=blue fg=black | C3 ref=P "CR 31" A-B-D=1-3-4 | = front S2F r14c01
+S2B r15c01 | bg=green fg=black | B3 ref=U "BR 15" A-B-D=1-0-3 | = front S2F r15c15
+S2B r15c02 | bg=green fg=black | B3 ref=U "BR 16" A-B-D=1-0-3 | = front S2F r15c14
+S2B r15c03 | bg=green fg=black | B2 ref=S "BR 1" A-B-D=2-1-4 | = front S2F r15c13
+S2B r15c04 | bg=green fg=black | B2 ref=S "BR 2" A-B-D=2-1-4 | = front S2F r15c12
+S2B r15c05 | bg=green fg=black | B2 ref=S "BR 3" A-B-D=2-1-4 | = front S2F r15c11
+S2B r15c06 | bg=green fg=black | B2 ref=S "BR 4" A-B-D=2-1-4 | = front S2F r15c10
+S2B r15c07 | bg=green fg=black | A2 ref=P "AR 5" A-B-D=0-0-3 | = front S2F r15c09
+S2B r15c08 | bg=green fg=black | A2 ref=P "AR 9" A-B-D=0-0-3 | = front S2F r15c08
+S2B r15c13 | bg=green fg=black | prec 3, name "Tryggves- / son" | = front S2F r15c03
+S2B r15c14 | bg=green fg=black | prec 1, name "Riksdattar" | = front S2F r15c02
+S2B r16c01 | bg=green fg=black | C2 ref=P "CR 12" A-B-D=0-1-3 | = front S2F r16c15
+S2B r16c02 | bg=green fg=black | C2 ref=P "CR 13" A-B-D=0-1-3 | = front S2F r16c14
+S2B r16c03 | bg=green fg=black | C2 ref=P "CR 14" A-B-D=0-1-3 | = front S2F r16c13
+S2B r16c04 | bg=green fg=black | C2 ref=P "CR 7" A-B-D=0-1-3 | = front S2F r16c12
+S2B r16c05 | bg=green fg=black | C1 ref=S "CR 8" A-B-D=0-1-3 | = front S2F r16c11
+S2B r16c06 | bg=green fg=black | C1 ref=S "CR 10" A-B-D=0-1-3 | = front S2F r16c10
+S2B r16c07 | bg=green fg=black | C1 ref=S "CR 11" A-B-D=0-1-3 | = front S2F r16c09
+S2B r16c08 | bg=green fg=black | T3 ref=P "TR 6" A-B-D=0-0-2 | = front S2F r16c08
+S2B r16c14 | bg=green fg=black | prec 2, name "Eyolfs- / son" | = front S2F r16c02
+All other back positions are blank (unprinted), i.e. backs of troops, fleets, warrant, blank counter, marines, 4518 bns,
+mercenaries, guerrilla-free cells and the three Guard cells noted in the front files.

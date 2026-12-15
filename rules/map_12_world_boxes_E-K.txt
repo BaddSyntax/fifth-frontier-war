@@ -1,0 +1,52 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), world boxes
+Worlds E-K (42 boxes)
+# One line per world box. Fields transcribed exactly as printed; "-" = a dash printed in that position (none);
+# bases "-" = nothing printed between starport and tech level. hex is blank: the boxes print NO hex number
+# (hexes come from the stellar display; to be merged separately). water yes = dot printed (water fuel available).
+# atmosphere from inner-box colour (light blue=hospitable, grey=inhospitable, white/cream=vacuum), zone from outer frame
+# (red=Red Zone, yellow=Amber Zone, plain dark=none); both classified by pixel sampling. map_block: TL/TC/TR/BL/BR =
+# top-left/top-centre/top-right/bottom-left/bottom-right box block; c/r = column/row within block counted from its top-left.
+# Full field meanings: see map_10_world_box_legend.txt.
+name | hex | starport | tech | bases | system_ships | battalions | water | atmosphere | zone | map_block(col,row) | note
+Echiste |  | C | 10 | - | - | - | yes | inhospitable | none | BR c2 r6 |
+Edinina |  | E | 5 | - | - | - | no | vacuum | amber | BL c2 r3 |
+Efate |  | A | 13 | naval(★) | 150 | 1K | yes | inhospitable | none | TR c3 r3 |
+Emerald |  | B | 11 | scout(▲) | - | 1 | yes | hospitable | none | TL c1 r8 |
+Enope |  | C | 6 | - | - | 3K | yes | vacuum | none | TR c3 r4 |
+Equus |  | B | 11 | scout(▲) | 12 | 12C | yes | hospitable | none | BR c2 r7 |
+Esalin |  | C | 8 | - | - | - | yes | hospitable | amber | TL c2 r1 |
+Extolay |  | B | 10 | - | 10 | 15C | yes | hospitable | none | BR c2 r8 |
+Farreach |  | A | 11 | non-Imperial naval(◆) | - | - | no | vacuum | amber | TL c2 r2 |
+Feolen |  | B | 8 | - | - | 2 | yes | inhospitable | amber | TL c2 r3 |
+Feri |  | B | 11 | scout(▲) | 12 | 12C | yes | hospitable | none | TR c3 r5 |
+Ficant |  | E | 5 | - | - | - | yes | hospitable | none | BL c2 r4 |
+Focaline |  | E | 10 | - | - | 1 | yes | hospitable | none | TR c3 r6 |
+Forboldn |  | E | 4 | - | - | - | yes | inhospitable | none | TR c3 r7 |
+Frenzie |  | A | 10 | naval(★) | - | - | no | vacuum | none | BL c2 r5 |
+Frond |  | E | 9 | - | - | - | no | inhospitable | none | TL c2 r4 |
+Fulacin |  | A | 13 | - | - | - | yes | inhospitable | none | BR c3 r3 |
+Garda-Vilis |  | B | 10 | scout(▲) | 10 | 150 | yes | inhospitable | none | BL c2 r6 |
+Gesentwn. |  | B | 12 | non-Imperial naval(◆) | - | 1 | yes | vacuum | none | TL c2 r5 | abbrev. of Gesentown (name printed in stellar display)
+Ghandi |  | B | 10 | naval(★) | - | - | yes | vacuum | none | BR c3 r4 |
+Gileden |  | C | 5 | - | - | - | yes | hospitable | none | BR c3 r5 |
+Gireel |  | B | 9 | non-Imperial naval(◆) | - | - | yes | inhospitable | none | TC c1 r2 |
+Gougeste |  | C | 10 | - | - | - | yes | inhospitable | amber | TL c2 r6 |
+Gram |  | A | 10 | non-Imperial naval(◆) | 120 | 12C | yes | inhospitable | none | BL c3 r1 |
+Grant |  | X | 0 | - | - | - | yes | hospitable | red | TL c2 r7 |
+Gungnir |  | B | 8 | non-Imperial naval(◆) | - | 20 | yes | inhospitable | none | BL c3 r2 |
+Hefry |  | C | 7 | scout(▲) | - | - | no | vacuum | none | TR c3 r8 |
+Heya |  | B | 5 | - | - | - | yes | hospitable | none | TR c4 r1 |
+Icetina |  | B | 7 | naval(★) | - | 1 | yes | inhospitable | none | BR c3 r6 |
+Indo |  | E | 5 | - | - | - | yes | inhospitable | none | TL c2 r8 |
+Inthe |  | B | 9 | scout+naval(▲★) | 1 | 15 | yes | inhospitable | none | TR c4 r2 |
+Ivendo |  | B | 10 | scout+naval(▲★) | - | 1 | yes | inhospitable | none | BR c3 r7 |
+Jae Tellona |  | A | 8 | naval(★) | - | 2 | no | hospitable | none | BR c3 r8 |
+Jenghe |  | C | 9 | scout(▲) | - | 1 | yes | inhospitable | none | TR c4 r3 |
+Jewell |  | A | 12 | scout+naval(▲★) | 120 | 12C | yes | inhospitable | none | TL c3 r1 |
+Joyeuse |  | B | 10 | non-Imperial naval(◆) | 1 | 150 | yes | hospitable | amber | BL c3 r3 |
+Keanou |  | C | 7 | scout(▲) | - | - | no | inhospitable | none | BR c4 r3 |
+Keng |  | E | 3 | - | - | - | yes | inhospitable | none | TR c4 r4 |
+Kinorb |  | A | 5 | - | - | - | yes | hospitable | none | TR c4 r5 | TR Kinorb (2 boxes named Kinorb). Redux scan has a grey patch/artifact over top-middle of box; no base symbol visible; alt-edition scan confirms blank (no base)
+Kinorb |  | C | 9 | - | - | - | yes | inhospitable | none | BR c4 r5 | BR Kinorb (2 boxes named Kinorb; other is TR c4 r5)
+KKirka |  | C | 8 | - | - | - | no | inhospitable | none | BR c4 r4 |
+Knorbes |  | E | 2 | - | - | - | yes | hospitable | none | TR c4 r6 |

@@ -1,0 +1,83 @@
+FIFTH FRONTIER WAR (GDW, 1981) - EXTRACTED DATA INDEX
+Source of truth: Fifth-Frontier-War-GDW-redux.pdf (scan). PDF page numbers below are that file's.
+Every file starts with a SOURCE line naming its PDF page(s). Text was triangulated from three witnesses
+(the scan's OCR layer, a fresh Tesseract OCR, and the separately retyped edition "Game 04 - Fifth Frontier
+War.pdf"), with every disagreement and every number resolved by looking at the scan image.
+Map and counters were then re-verified against the user's high-resolution scans of the map
+(4 pieces) and all three countersheets (front and back).
+All files are UTF-8 and under 9 KB. Lines starting "[EDITOR'S NOTE" are NOT printed text.
+
+READ FIRST: errata_printed_inconsistencies.txt - places where the printed game is wrong or contradicts
+itself (e.g. Efate is hex 2109 on the map but "2108" in the charts; Jae Tellona is 3218 on the map but "2218"
+in the rules; the SDB combat example result should be 40, not 30), with which ones the official errata
+confirms. The extracted files keep the printed text and add an [EDITOR'S NOTE] at each affected spot.
+  errata_consolidated_2011.txt   - Consolidated Errata (11-Mar-2011), verbatim. Applied as editor's notes.
+  errata_unofficial_house_rules.txt - "Unofficial Errata, Addenda and Clarifications", verbatim. These are
+                                   optional HOUSE RULES that change the game; NOT applied to any file.
+
+RULES (PDF pp 7-17 = printed pp 6-16), in reading order:
+  rules_01  Another War / Traveller (intro)
+  rules_02  1. Game Components - the map, stellar display, world boxes
+  rules_03  1. Game Components - counters, charts, dice
+  rules_04  2. Sequence of Play
+  rules_05  3. Movement - fleets, plotting
+  rules_06  3. Movement - special situations
+  rules_07  3. Movement - fleet adjustment, admirals, scouts, stellar display entry/exit hexes
+  rules_08  3. Movement - refuelling
+  rules_09  3. Movement - transport, xboat movement
+  rules_10  4. Combat - combat results tables, static defenses
+  rules_11  4. Combat - losses / percentage loss table, space combat (continues in rules_50)
+  rules_50  4. Combat - space combat (continued)
+  rules_51  4. Combat - interface combat: system defense (SDBs)
+  rules_52  4. Combat - surface bombing; space-surface transfers
+  rules_53  4. Combat - surface combat
+  rules_54  5. Special Rules - travel zones, control, surrender, special situations
+  rules_55  5. Special Rules - admirals, navies, loaned admirals, the warrant
+  rules_56  5. Special Rules - special troops, the secret base
+  rules_57  6. Reinforcements and Replacements
+  rules_58  7. Preparing for Play
+  rules_59  8. Victory (Armistice continues on PDF p18 - not in requested range)
+  (Numbering gap 12-49 is intentional.)
+
+CHARTS / CARDS (PDF pp 21, 22, 23, 24, 26, 27):
+  charts_01-02  Unit Identification Chart (p21): troop & squadron counter formats, codes, starports
+  charts_03     Space Combat Results Table (p22)
+  charts_04     Percentage Loss Table (p22)
+  charts_05     Squadron Against SDB Combat Table (p22)
+  charts_06     SDB Against Squadron Combat Table (p22)
+  charts_07     Surface Bombing Table (p22)
+  charts_08     Troop Combat Results Table + Tech Level and Atmosphere modifiers (p22)
+  charts_09     Imperial Fleet Composition Chart + counter color codes (p23)
+  charts_10     Imperial Order of Battle Chart (p24)
+  charts_11     Zhodani / Sword World / Vargr Fleet Composition Chart (p26)
+  charts_12     Zhodani Order of Battle Chart, incl. Ine Givar, Sword Worlds, Vargr (p27)
+
+COUNTERS (PDF pp 28-33; sheet 1 = pp 28/29, sheet 2 = pp 30/31, sheet 3 = pp 32/33):
+  counters_00      record format, field layout, color key, front/back pairing rule
+  counters_01-08   sheet 1 front, 2 rows per file (each line includes that counter's back)
+  counters_09-10   sheet 1 back (listed in back-side order)
+  counters_11-18   sheet 2 front, 2 rows per file (with backs)
+  counters_19-20   sheet 2 back
+  counters_21-24   sheet 3 (casualty markers), front and back, 4 rows per file
+  counters_90      summary counts by side/type + cross-check against the order of battle charts
+  Each side is 16 rows x 15 columns = 240 counters; 720 total (S1F r02c15 is blank).
+
+MAP (PDF p34):
+  map_01         stellar display legend (all symbols)
+  map_02-06      worlds by hex, split by column range (hex, name, style, starport, zone disc, gas giant, bases)
+  map_07-08      MASTER WORLD TABLE (merged display + world box): hex, starport, tech, bases, gas giant,
+                 zone, atmosphere, water, system ships, battalions, name style. Start here for world data.
+  map_09         alphabetical world name -> hex index (146 worlds)
+  map_10         world box legend
+  map_11-14      world boxes as printed, alphabetical (boxes print no hex numbers)
+  map_19         world box counts / totals and block order
+  map_20         hex grid extent (cols 07-32, rows 01-28; 467 hexes)
+  map_21-22      political borders as hexsides (blue Zhodani/Sword Worlds/Vargr, red Imperial,
+                 cream Demilitarized Independent Region)
+  map_23-24      political ownership of every hex
+  map_25         Xboat routes (42 world-to-world segments)
+  map_26         other markings/text on the map sheet
+  map_27         off-map reinforcement / force boxes
+  map_28         subsector grid lines
+
+UNITS/ABBREVIATIONS used in the data: C = x100, K = x1000 (15C = 1500, 1K = 1000); "-" = none printed.

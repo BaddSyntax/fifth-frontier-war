@@ -1,0 +1,37 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map)
+FILE: map_28_subsectors.txt - subsector grid lines on the stellar display.
+FORMAT: each line's position (between which hex columns/rows) and visible extent; then the
+resulting subsector areas and the subsector capital found in each.
+The lines are thin, straight cream lines (they do not follow hexsides). Positions measured on
+the scan and checked visually on zoomed crops.
+
+VERTICAL LINES (straight, between two hex columns):
+  between cols 12|13: from the top edge (row 06) down to about row 14; hidden where the thick
+     Demilitarized Independent Region border runs (rows 14-19); a short visible piece again
+     beside 1319/1320 down to the outline near 1220/1320.
+  between cols 20|21: full height, top edge (row 05) to bottom edge (row 25); on a sheet fold.
+  between cols 28|29: from row 11 (where the right edge steps east) down to the bottom-right
+     diagonal edge near 2823/2923; above row 11 the map's right edge lies on this line.
+HORIZONTAL LINES (straight; each runs along the top hexsides of the odd-column hexes of the
+lower row and through the CENTRES of the even-column hexes of the upper row):
+  between rows 04|05: is the top edge of the main display for cols 15-25, and crosses the
+     spur (through Pandrin 2604 and hex 2804).
+  between rows 14|15: full width, left edge to right edge (on a sheet fold); passes through
+     the even-column row-14 hexes (e.g. Sheyou 1014, Jenghe 2214).
+  between rows 24|25: from the left side of the southern tail (col 15) east to where the
+     bottom outline meets it near col 21.
+SUBSECTOR AREAS (8 columns x 10 rows; no subsector NAMES are printed on this map):
+  cols 05-12 rows 05-14 (on display: cols 07-12 rows 06-14): capital CRONOR 0708
+  cols 13-20 rows 05-14: capital JEWELL 1510
+  cols 21-28 rows 05-14: capital Regina 2314
+  cols 29-36 rows 05-14 (on display: cols 29-32 rows 11-14 only): no capital
+  cols 05-12 rows 15-24 (on display: cols 07-12 rows 15-20): capital Querion 1018
+  cols 13-20 rows 15-24: capital Frenzie 1520
+  cols 21-28 rows 15-24: capital Lanth 2123
+  cols 29-36 rows 15-24 (on display: cols 29-32): capital RHYLANOR 3120
+  cols 13-20 rows 25-34 (on display: tail cols 15-17, plus 1825 1826 1925 1926 2025): capital GRAM 1627
+  cols 21-28 rows 25-34: only partial hex 2125 on display; no capital
+  cols 21-28 rows 01-04 (the spur, 2601-2804: Vargr hexes + Pandrin 2604): no capital
+These 8 capitals are exactly the rules p.17 list (Cronor 0708, Querion 1018, Gram 1627,
+Jewell 1510, Frenzie 1520, Lanth 2123, Regina 2314, Rhylanor 3120), one per area.
+[?] Subsector names are not printed on this map, so none are given.

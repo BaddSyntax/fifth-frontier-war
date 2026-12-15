@@ -1,0 +1,1 @@
+Create CounterPlacement.cs. Read the initial historical order of battle and counter setup from the PDF rules for both the Imperial and Zhodani forces on turn one. Instantiate these specific counter units and place them programmatically onto their exact starting hexes on our vector map. Verify with dotnet build.

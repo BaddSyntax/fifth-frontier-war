@@ -1,0 +1,46 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 7-7 (printed page(s) 6-6)
+SECTION: 1. GAME COMPONENTS (The Map, The Stellar Display, The World Boxes, The Rules)
+
+1. GAME COMPONENTS
+
+Fifth Frontier War consists of a game map, a set of rules, a set of game charts, three sheets of die-cut counters, and two dice.
+
+The Map: The game map is a 56 by 71 cm sheet. The central area is the stellar display, showing 146 star systems located in a portion of the Spinward Marches. This region is the main theater of the war. Around the edges of the map are world boxes, one corresponding to each of the worlds shown in the stellar display. Also situated on the map are a stellar display legend and a world box legend explaining the symbology used on the map.
+
+The Stellar Display: The hexagonal grid area of the map is the stellar display and is the area where starship squadrons move and fight during the course of the war. Each hexagon is approximately one parsec (3.26 light years) across, giving the entire display scale dimensions of about 20 parsecs by 20 parsecs. For simplicity in display and conceptualization, the third dimension is disregarded in this game.
+
+Within most hexagons (hexes), there is nothing of value; all that is represented is empty space. Other hexes contain world symbols showing the presence of a world. These world symbols are coded and are surrounded by additional symbols which provide needed information to the players. The system symbols diagram defines these symbols.
+
+Starport letters are given for each system. Starport type is a classification which shows the relative quality of the starport in the range of A, B, C, D, E, and X. A is the best, with quality declining through D. E represents a bare, cleared piece of bedrock, and X represents no starport at all.
+
+Gas giant symbols appear to the upper right of the world symbol, when present, and show that the system contains a large planet similar to Jupiter or Saturn. Gas giants provide hydrogen gas for starship fuel.
+
+Base symbols appear to the left of the world symbol, when present, and show the presence of military bases. Imperial bases are differentiated into naval bases and scout bases, while Vargr, Zhodani, and Sword Worlds bases are shown only as military bases.
+
+World names are given for each world on the map. Names normally appear in white. Those in red indicate worlds which have been classified as travel zone red and are interdicted to Imperial forces. Those in amber are classified as travel zone amber and have been classified as dangerous by the Imperium. The effects of travel zones are explained in the special rules section. World names in large type are subsector capitals of some importance in the political governance of the local areas.
+
+[EDITOR'S NOTE - not printed text: The paragraph above is transcribed exactly as printed in the redux scan, but it does not match the printed map. The map's own Stellar Display legend (see map_01) shows travel zones on the world DISC (red disc = Red Zone World, yellow disc = Amber Zone World), world names in RED = Subsector Capital, and names in ALL CAPITALS / large type = High Population World. The separately retyped edition of the rules has corrected text that agrees with the map, and the Consolidated Errata (11-Mar-2011) item D.2 says the same: "The names of subsector capitals are in red. Capital letters show high population worlds. Travel Zone amber and red worlds are shown by the color of the world symbol, not the color of the world name." Follow the map legend.]
+
+Borders between areas are labeled to show political entities. In addition to the belligerents (Imperial, Zhodani, Vargr, and Sword Worlds), a large autonomous region is shown on the map; worlds in this area are nominally independent, although two (Quar and Zircon) do have Imperial bases located on them.
+
+Xboat routes are shown as green lines connecting some worlds with others. These routes are major communications routes within the Spinward Marches.
+
+The World Boxes: Around the borders of the map are 146 world boxes; one for each of the 146 worlds shown on the stellar display. These boxes represent the surfaces of the worlds. Each box contains a variety of information.
+
+The name and hex location of each world are printed in the box. World boxes are arranged in alphabetical order vertically by quadrant. That is to say, each quarter of the map (as defined by the map folds) contains worlds on the stellar display and world boxes for the corresponding worlds. Those world boxes are arranged alphabetically by world name. The box arrangement reads down in columns.
+
+The starport type and the bases present are repeated on the world surface box for ease of reference.
+
+Each box shows the technological level of the world on a scale from 0 to 15. Tech level 0 roughly corresponds to the stone age; tech level 8 is roughly equivalent to the United States and Europe in 1981; tech level 15 is the highest level present. Technological levels are important in determining the relative effectiveness of troops.
+
+A world may have system defense boats available to defend against enemy squadrons, and it may have defense battalions available to defend against invading enemy troops. These boats and forces are shown as numerical factors printed on the world surface box.
+
+A world surface may have water available. Since water includes hydrogen as a component, it can be an important fuel source. This coding echoes the water coding of the world symbol on the stellar display.
+
+[EDITOR'S NOTE - not printed text: Consolidated Errata (11-Mar-2011) item D.1: "There is no water coding of worlds on the stellar display; the coding is on the world boxes only." This matches the map (see map_01 and map_07/08: water comes from the dot in the world box).]
+
+A world box is (if appropriate) surrounded by a red or an amber travel zone color. This coding echoes the travel zone coding on the stellar display.
+
+World boxes are presented in colors to indicate the type of atmosphere present on the world. Blue indicates a pleasant, breathable atmosphere. Gray indicates a tainted or hostile atmosphere. White indicates a vacuum on the world surface. Atmosphere affects troops engaged in combat on the world surface.
+
+The Rules: This rules booklet provides the basic rules governing the game and its play. It also includes suggestions for using the game as a campaign setting for Traveller role-playing activities.

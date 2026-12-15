@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 28 (countersheet 1, front)
+Rows 3-4. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S1F r03c01 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=XXX(corps) type=infantry mob=grav id=3912 CF-TL=1C-10 elite=no | back S1B r03c15: blank
+S1F r03c02 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=X(brigade) type=infantry mob=grav id=3817 CF-TL=10-12 elite=no | back S1B r03c14: blank
+S1F r03c03 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=XXX(corps) type=infantry mob=grav id=1385 CF-TL=1C-14 elite=no | back S1B r03c13: blank
+S1F r03c04 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=XXX(corps) type=armored infantry mob=grav id=1920 CF-TL=50-14 elite=no | back S1B r03c12: blank
+S1F r03c05 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=X(brigade) type=infantry mob=grav id=155 CF-TL=10-10 elite=no | back S1B r03c11: blank
+S1F r03c06 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=XXXX(field army) type=infantry mob=grav id=840 CF-TL=5C-15 elite=no | back S1B r03c10: blank
+S1F r03c07 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=XXX(corps) type=infantry mob=grav id=9174 CF-TL=1C-13 elite=no | back S1B r03c09: blank
+S1F r03c08 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXX(corps) type=infantry mob=grav id=Alell CF-TL=1C-10 elite=no | back S1B r03c08: blank
+S1F r03c09 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXX(corps) type=infantry mob=grav id=Zivije CF-TL=1C-11 elite=no | back S1B r03c07: blank
+S1F r03c10 | bg=red fg=white | Imperial colonial (named) | TROOP size=X(brigade) type=infantry mob=grav id=GV CF-TL=10-10 elite=no | back S1B r03c06: blank
+S1F r03c11 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXX(corps) type=infantry mob=grav id=Equus CF-TL=1C-11 elite=no | back S1B r03c05: blank
+S1F r03c12 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXX(corps) type=armored cavalry mob=grav id=Feri CF-TL=1C-11 elite=no | back S1B r03c04: blank
+S1F r03c13 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXX(corps) type=infantry mob=grav id=Efate CF-TL=1C-13 elite=no | back S1B r03c03: blank
+S1F r03c14 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXX(corps) type=infantry mob=grav id=Vilis CF-TL=1C-10 elite=no | back S1B r03c02: blank
+S1F r03c15 | bg=red fg=white | Imperial colonial (named) | TROOP size=XX(division) type=infantry mob=motorized id=Esalin CF-TL=20-8 elite=no | back S1B r03c01: blank
+
+S1F r04c01 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=X(brigade) type=infantry mob=grav id=854 CF-TL=10-12 elite=no | back S1B r04c15: blank
+S1F r04c02 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=XXXX(field army) type=infantry mob=grav id=1931 CF-TL=5C-12 elite=no | back S1B r04c14: blank
+S1F r04c03 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=XXXX(field army) type=infantry mob=grav id=2151 CF-TL=5C-15 elite=no | back S1B r04c13: blank
+S1F r04c04 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=XXX(corps) type=infantry mob=grav id=1571 CF-TL=1C-11 elite=no | back S1B r04c12: blank
+S1F r04c05 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=XXX(corps) type=armored cavalry mob=grav id=1871 CF-TL=1C-13 elite=no | back S1B r04c11: blank
+S1F r04c06 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=III(regiment) type=armored cavalry mob=grav id=823 CF-TL=5-15 elite=no | back S1B r04c10: blank
+S1F r04c07 | bg=red fg=white | Imperial colonial (numbered) | TROOP size=X(brigade) type=infantry mob=grav id=197 CF-TL=10-10 elite=no | back S1B r04c09: blank
+S1F r04c08 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXXX(field army) type=infantry mob=grav id=Porozlo CF-TL=5C-10 elite=no | back S1B r04c08: blank
+S1F r04c09 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXXX(field army) type=tank mob=grav id=Porozlo CF-TL=5C-10 elite=no NOTE: last letter worn in redux (could be read 'Porozla'); alt edition clearly 'Porozlo' | back S1B r04c07: blank
+S1F r04c10 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXX(corps) type=armored infantry mob=grav id=Regina CF-TL=1C-10 elite=no | back S1B r04c06: blank
+S1F r04c11 | bg=red fg=white | Imperial colonial (named) | TROOP size=II(battalion) type=tank mob=grav id=Mongo CF-TL=2-10 elite=no | back S1B r04c05: blank
+S1F r04c12 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXX(corps) type=infantry mob=grav id=Extol. CF-TL=1C-10 elite=no | back S1B r04c04: blank [re-verified vs high-res scan 2026-11-02: was id=Extol (printed with trailing period, abbreviation)]
+S1F r04c13 | bg=red fg=white | Imperial colonial (named) | TROOP size=X(brigade) type=infantry mob=grav id=Yori CF-TL=10-13 elite=no | back S1B r04c03: blank
+S1F r04c14 | bg=red fg=white | Imperial colonial (named) | TROOP size=XXX(corps) type=infantry mob=grav id=Jewell CF-TL=1C-12 elite=no | back S1B r04c02: blank
+S1F r04c15 | bg=red fg=white | Imperial colonial (named) | TROOP size=XX(division) type=armored cavalry mob=grav id=Porozlo CF-TL=20-10 elite=no | back S1B r04c01: blank
+

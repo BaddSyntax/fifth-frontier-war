@@ -1,0 +1,78 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 21 (printed page number -20-)
+CHART: UNIT IDENTIFICATION CHART (centre and right columns: squadrons, fleets, admirals, refuelling, starports)
+
+== SQUADRON COUNTER FORMAT ==
+Squadron Front [diagram: square counter; top-left "B4", top-right a solid dot, a ship
+ silhouette in the centre, "6-2-8" along the bottom]
+  Squadron Type and Jump Number .. "B4" at top-left (B = squadron type code, 4 = jump number)
+  Refuelling Code ................ the dot at top-right (see REFUELLING CODES)
+  Silhouette ..................... ship silhouette in the centre
+  Attack Factor .................. first bottom number ("6")
+  Bombardment Factor ............. middle bottom number ("2")
+  Defense Factor ................. last bottom number ("8")
+Squadron Reverse [diagram: top-left "B4", top-right solid dot, centre "BR 123", bottom "3-1-4"]
+  Squadron Type and Jump Number .. "B4" at top-left
+  Refuelling Code ................ the dot at top-right
+  Squadron Number ................ "BR 123" in the centre
+  Attack Factor .................. first bottom number ("3")
+  Bombardment Factor ............. middle bottom number ("1")
+  Defense Factor ................. last bottom number ("4")
+
+== SQUADRON TYPE CODES ==
+Code | Squadron Type   | Troop Capacity
+A    | Assault Carrier | 6C - 3C
+B    | Battle          | 20 - 10
+C    | Cruiser         | defense factor
+S    | Scout           | none
+T    | Tanker          | none
+Troop capacities indicate the total number of troops that may be carried on the squadron.
+The first value may be carried by a full strength squadron; the second may be carried if
+the squadron is reduced by combat.
+
+== REFUELLING CODES ==
+Code                          | Ship Streamlining Class
+[open circle]                 | Streamlined
+[half-filled circle]          | Partially Streamlined
+[solid black circle]          | Unstreamlined
+
+== REQUIRED REFUELLING TIMES ==
+(column group header: "---Refuelling Code---")
+Fuel Source | Streamlined | Partially Streamlined | Unstreamlined
+Gas Giant   | 0           | 0                     | 1
+Ocean       | 0           | 1                     | 1
+Starport    | special     | special               | special
+Base        | 0           | 0                     | 0
+
+== ADDITIONAL COUNTER FORMATS ==
+Fleet counter [diagram: square counter with a round sun-burst/cog symbol in the centre and
+ "125th Fleet" beneath it]
+  Fleet Symbol ........ the round sun-burst symbol
+  Fleet Designation ... "125th Fleet"
+Admiral Front [diagram: square counter; "10" top-right, a five-pointed star in the centre,
+ "4 +1" beneath it]
+  Symbol .............. the star
+  Precedence .......... "10" (top-right)
+  Planning Factor ..... "4"
+  Tactical Factor ..... "+1"
+Admiral Back [diagram: square counter; "10" top-right, the name "Vasilyev" in the centre]
+  Admiral Name or Title ... "Vasilyev"
+Warrant Symbol [picture: square counter showing a document/scroll with writing and a seal]
+Casualty Marker [square counter showing the large number "20"]
+
+== FLEET DEFAULT VALUES ==
+Fleet Type   | Planning Factor | Tactical Factor
+Imperial     | 5               | 0
+Zhodani      | 4               | 0
+Sword Worlds | 5               | 0
+Vargr        | 5               | 0
+
+== STARPORTS ==
+Type | Description
+A    | Excellent quality installation. Fuel available for four squadrons in zero time.
+B    | Good quality installation. Fuel available for three squadrons in zero time.
+C    | Routine quality installation with fuel available for two squadrons in zero time.
+D    | Poor quality installation with fuel available for one squadron in zero time.
+E    | Frontier installation with no fuel facilities available.
+X    | No starport present.
+
+[Bottom centre of page: "FIFTH FRONTIER WAR" logo in large bold type. Page number: -20-]

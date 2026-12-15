@@ -1,0 +1,32 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map)
+FILE: map_27_offmap_boxes.txt - reinforcement / force boxes printed off the stellar display.
+FORMAT: printed title (exact) - colour - position (pixel box on the 8302x6498 scan, and the
+nearest display hexes) - entry hex per rules - cross-check result.
+Rules (PDF p.11 text): "The entry hexes are: Imperial reinforcements box: Jae Tellona (hex
+2218) / Imperial rimward forces box: Icetina (hex 2822) / Sword Worlds forces box: Gram
+(hex 1627) / Zhodani reinforcements box: Cronor (hex 0708) / additional Zhodani
+reinforcements box: Cronor". Rules p.16 says which forces are placed in each box.
+
+1. "ZHODANI REINFORCEMENTS" - blue box, title printed vertically (reads bottom to top).
+   West side, px x845-1160 y1165-3055; just west of the map's left edge beside hexes
+   0707-0714. Entry hex Cronor 0708: MATCH (Cronor printed at 0708; its Xboat stub S1
+   runs west toward this box).
+2. "ADDITIONAL ZHODANI REINFORCEMENTS" - blue box, title horizontal along its top.
+   West side, px x50-1170 y3450-4195; west of hexes 0715-0718. Entry: Cronor (rules give no
+   number here) = 0708: MATCH.
+3. "IMPERIAL REINFORCEMENTS" - red box, title horizontal along its top. East side,
+   px x6776-7524 y3432-4180; east of the map's right edge beside hexes 3215-3218.
+   Entry hex: rules print "Jae Tellona (hex 2218)" - MISMATCH. On the map Jae Tellona is
+   printed at 3218 (its Xboat stub S4 runs to the right edge toward this box); hex 2218 is
+   an empty Imperial hex in the middle of the map. "2218" appears identically in both
+   rulebook editions' text (redux p.11 and the alt edition), so it is a rulebook misprint,
+   not an OCR error. The map supports 3218 [?].
+4. "IMPERIAL RIMWARD FORCES" - red box, title vertical. South-east, px x5632-6004
+   y5400-6436; below the bottom-right diagonal edge near 2823/2923. Entry hex Icetina 2822:
+   MATCH (Icetina printed at 2822; Xboat stub S3 runs toward this box).
+5. "SWORD WORLD FORCES" (printed exactly so, without the S of Worlds) - green box, title
+   vertical. South-west, px x2296-2668 y5316-6436; west of the southern tail, about level
+   with rows 23-28. Entry hex Gram 1627: MATCH (GRAM printed in red at 1627). Note: Gram's Xboat
+   stub S2 runs south-east to the bottom edge, not toward this box.
+No other force or reinforcement boxes exist on the sheet. The other boxes are the world-box
+panels, the key box and the legend inset (map_26).

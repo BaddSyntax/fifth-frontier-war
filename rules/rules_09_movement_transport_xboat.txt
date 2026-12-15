@@ -1,0 +1,20 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 11-12 (printed page(s) 10-11)
+SECTION: 3. MOVEMENT (continued: Transport, Xboat Movement)
+
+Transport: Troops and admirals have no intrinsic movement ability and must be transported by squadrons in order to change locations. When not being transported, troops and admirals must be placed on the world box of the system they occupy; do not place them directly on the stellar display. When being transported, stack the troops and admirals under the transporting squadrons. For convenience, stack an admiral under the fleet marker of the fleet commanded by the admiral, as long as at least one squadron is present in the fleet.
+
+There is no movement penalty to load or unload for transport. Loading and unloading normally takes place any time during the movement phase. Troops and admirals may be loaded and unloaded at worlds having enemy troops and/or defense battalions present. However, loading and unloading during the movement phase may not occur if there are any enemy squadrons or system defense boats in the system; instead, loading and unloading occur during the space-surface transfers substep of the combat phase.
+
+Any squadron may transport any number of admirals. However, squadrons have limited troop transport capacities. The squadron type codes table gives the troop transport capacity, based on the troops' combat factors, of each type of squadron. The notation defense factor means that the indicated squadron can carry up to the value of its defense factor in combat factors of troops. For example, a cruiser squadron with a defense factor of 4 could carry four 1-factor battalions.
+
+A troop unit must be loaded into a single squadron; several squadrons may not combine to carry a single troop unit. A squadron may carry more than one troop unit, as long as its capacity is not exceeded.
+
+Squadrons may be eliminated or reduced in strength in combat. Whenever a squadron is eliminated, all of the troops it is transporting are also eliminated. Whenever a squadron is reduced in strength, the combat factors of the troops being transported by the squadron must be reduced until they are within the limits of the squadron's capacity. Such losses are marked in the same manner as losses from combat are, as described in Rule 4. Admirals being transported may be considered to be onboard any friendly squadron in the hex and thus are not eliminated unless all friendly squadrons in the hex are eliminated.
+
+Guerrilla units may never be transported.
+
+Xboat Movement: Admirals are able to travel from system to system using the xboat routes printed on the stellar display. An admiral may use only a friendly xboat network: the xboat networks in Zhodani and Sworld Worlds space are friendly to the forces controlled by the Zhodani player, and the xboat network in Imperial space is friendly to the forces of the Imperial player.
+
+During the xboat movement step of the movement phase, an admiral may be moved from one system to another along the xboat route. This move may be up to jump-4 in length, and thus intermediary systems along the jump can be bypassed. Example: An Imperial admiral at Pixie (hex 2307) may use the xboat network to be moved to Feri (hex 2409), without having to stop at Boughene (hex 2308).
+
+An admiral may not use xboat movement if, during the xboat movement step, either the system he is leaving or the system he is entering contains enemy squadrons. An admiral moved by xboat movement may not subsequently be transported by a squadron making a jump during the same movement phase.

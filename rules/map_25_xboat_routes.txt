@@ -1,0 +1,73 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map)
+FILE: map_25_xboat_routes.txt - Xboat routes (green lines; legend: "X-Boat Jump Route").
+FORMAT: one route segment per line: HEXA - HEXB (world hex to world hex), straight green line
+between the two world symbols; ownership code of each end (see map_23) and the world names as
+printed beside the symbols (names for reference only; world data is in the world-box files).
+Rules p.7: "Xboat routes are shown as green lines connecting some worlds with others."
+METHOD: green pixels segmented into line pieces; each piece's two ends matched to world-symbol
+hexes (all within ~100 px of the symbol centre); every segment then re-checked by overlaying
+the list on the scan (no green line left uncovered, no listed line without green). Second
+witness (alt edition scans a34/a36) agrees for the areas checked.
+ 1. 0707 - 0708   (Z-Z)  Gesentown - Cronor
+ 2. 0708 - 0711   (Z-Z)  Cronor - Atsa
+ 3. 0708 - 1109   (Z-Z)  Cronor - Cipango
+ 4. 0711 - 1012   (Z-Z)  Atsa - Ninjar
+ 5. 1012 - 1014   (Z-Z)  Ninjar - Sheyou
+ 6. 1014 - 1116   (Z-Z)  Sheyou - Rapp's World
+ 7. 1116 - 1018   (Z-Z)  Rapp's World - Querion
+ 8. 0816 - 1018   (Z-Z)  Sansibar - Querion
+ 9. 1109 - 1308   (Z-Z)  Cipango - Chwistyoch
+10. 1308 - 1507   (Z-Z)  Chwistyoch - Clan
+11. 1507 - 1806   (Z-Z)  Clan - Farreach
+12. 1409 - 1510   (I-I)  Ruby - Jewell
+13. 1410 - 1510   (I-I)  Emerald - Jewell
+14. 1510 - 1608   (I-I)  Jewell - Mongo
+15. 1510 - 1711   (I-I)  Jewell - Lysen
+16. 1711 - 2109   (I-I)  Lysen - Efate
+17. 2109 - 2308   (I-I)  Efate - Boughene
+18. 2307 - 2308   (I-I)  Pixie - Boughene
+19. 2307 - 2606   (I-I)  Pixie - Kinorb
+20. 2308 - 2409   (I-I)  Boughene - Feri
+21. 2409 - 2411   (I-I)  Feri - Roup
+22. 2411 - 2314   (I-I)  Roup - Regina
+23. 2314 - 2214   (I-I)  Regina - Jenghe
+24. 2214 - 2115   (I-I)  Jenghe - Extolay
+25. 2115 - 1817   (I-I)  Extolay - Denotam
+26. 1817 - 1520   (I-I)  Denotam - Frenzie
+27. 1520 - 1522   (I-I)  Frenzie - Garda-Vilis
+28. 2314 - 2316   (I-I)  Regina - Dinomn
+29. 2316 - 2219   (I-I)  Dinomn - Ghandi
+30. 2219 - 2123   (I-I)  Ghandi - Lanth
+31. 2123 - 2324   (I-I)  Lanth - D'Ganzio
+32. 2324 - 2723   (I-I)  D'Ganzio - Ivendo
+33. 2723 - 2821   (I-I)  Ivendo - Equus
+34. 2723 - 2822   (I-I)  Ivendo - Icetina
+35. 2821 - 3120   (I-I)  Equus - Rhylanor
+36. 3120 - 3218   (I-I)  Rhylanor - Jae Tellona
+37. 3218 - 3116   (I-I)  Jae Tellona - Risek
+38. 3116 - 2914   (I-I)  Risek - Dhian
+39. 2914 - 2814   (I-I)  Dhian - Inthe
+40. 1525 - 1625   (S-S)  Mjolnir - Gungnir
+41. 1625 - 1527   (S-S)  Gungnir - Joyeuse
+42. 1527 - 1627   (S-S)  Joyeuse - Gram
+
+TOTAL: 42 world-to-world route segments forming 3 separate (unconnected) networks:
+  Zhodani network: 11 segments (nos. 1-11), 12 worlds 0707 0708 0711 0816 1012 1014 1018 1109
+    1116 1308 1507 1806 (all Z).
+  Imperial network: 28 segments (nos. 12-39), 29 worlds from Ruby/Emerald/Jewell east to
+    Kinorb 2606, Dhian 2914, Jae Tellona 3218 and south to Frenzie/Garda-Vilis, Lanth, Icetina.
+  Sword Worlds network: 3 segments (nos. 40-42), worlds 1525 1625 1527 1627 (all S).
+Route ends are always world hexes; no route ends at Esalin, in D, N or V hexes.
+ROUTE STUBS leaving the display (green line from a world to the map outline, no world at the
+other end; NOT counted above):
+  S1. 0708 Cronor -> west, through fragment 0607, to the left map edge (toward the ZHODANI
+      REINFORCEMENTS box, which lies just west of that edge).
+  S2. 1627 Gram -> south-east across partial hex 1728 to the bottom edge of the southern tail.
+  S3. 2822 Icetina -> east-south-east across partial hex 2923 to the bottom-right diagonal edge
+      (the IMPERIAL RIMWARD FORCES box lies below that edge).
+  S4. 3218 Jae Tellona -> north-north-east to the right map edge (toward the IMPERIAL
+      REINFORCEMENTS box, just east of that edge).
+  [?] The stubs' meaning is not stated on the map; that S1/S3/S4 point toward the reinforcement
+  boxes whose rules entry hexes are 0708/2822/3218 is an observation, not a printed rule.
+The legend inset also shows sample green lines (Primus-Secundus, Secundus-Quintus and a stub
+east from Secundus); these are NOT routes.

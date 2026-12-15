@@ -1,0 +1,64 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 31 (countersheet 2, back)
+Rows 1-8. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <back id> | bg/fg | <back contents> | = front <front id>
+  Squadron backs: code ref "squadron ID or name" A-B-D (reduced side). Admiral backs: precedence + name
+  ('/' marks a printed line break). Troop, fleet and warrant counters have blank backs.
+
+S2B r03c01 | bg=blue fg=white | B3 ref=U "BR 144" A-B-D=2-1-3 | = front S2F r03c15
+S2B r03c02 | bg=blue fg=white | C1 ref=P "Clan" A-B-D=0-1-2 | = front S2F r03c14
+S2B r03c03 | bg=blue fg=white | C1 ref=P "Riverlnd" A-B-D=0-1-3 | = front S2F r03c13
+S2B r03c04 | bg=blue fg=white | B2 ref=U "Riverlnd" A-B-D=1-2-3 | = front S2F r03c12
+S2B r03c05 | bg=blue fg=white | C1 ref=S "Riverlnd" A-B-D=0-1-3 | = front S2F r03c11
+S2B r03c06 | bg=blue fg=white | C2 ref=P "Cipango" A-B-D=1-1-3 | = front S2F r03c10
+S2B r03c07 | bg=blue fg=white | C2 ref=S "Cronor" A-B-D=1-1-3 | = front S2F r03c09
+S2B r03c08 | bg=blue fg=white | B3 ref=U "Cronor" A-B-D=2-1-3 | = front S2F r03c08
+S2B r03c09 | bg=blue fg=black | prec 7, name "Qianzhatl" | = front S2F r03c07
+S2B r03c10 | bg=blue fg=black | prec 6, name "Tlapl- / sofatl" | = front S2F r03c06
+S2B r03c11 | bg=blue fg=black | prec 5, name "Poliets- / tlasche" | = front S2F r03c05
+S2B r03c12 | bg=blue fg=black | prec 4, name "Chtepr- / nentlasche" | = front S2F r03c04
+S2B r03c13 | bg=blue fg=black | prec 3, name "Kilian- / tse'tlas" | = front S2F r03c03
+S2B r03c14 | bg=blue fg=black | prec 2, name "Zdalenstebr" | = front S2F r03c02
+S2B r03c15 | bg=blue fg=black | prec 1, name "Demiatl" | = front S2F r03c01
+S2B r04c01 | bg=blue fg=white | B3 ref=U "BR 145" A-B-D=2-1-3 | = front S2F r04c15
+S2B r04c02 | bg=blue fg=white | C1 ref=P "CR 151" A-B-D=0-1-2 | = front S2F r04c14
+S2B r04c03 | bg=blue fg=white | C1 ref=P "CR 129" A-B-D=0-1-3 | = front S2F r04c13
+S2B r04c04 | bg=blue fg=white | B2 ref=U "BR 143" A-B-D=1-2-3 | = front S2F r04c12
+S2B r04c05 | bg=blue fg=white | C1 ref=S "CR 128" A-B-D=0-1-3 | = front S2F r04c11
+S2B r04c06 | bg=blue fg=white | C2 ref=P "CR 127" A-B-D=1-1-3 | = front S2F r04c10
+S2B r04c07 | bg=blue fg=white | C2 ref=S "CR 183" A-B-D=1-1-3 | = front S2F r04c09
+S2B r04c08 | bg=blue fg=white | B3 ref=U "BR 104" A-B-D=2-1-3 | = front S2F r04c08
+S2B r04c09 | bg=blue fg=black | prec 14, name "Nivrnditlas" | = front S2F r04c07
+S2B r04c10 | bg=blue fg=black | prec 13, name "Shanstebr" | = front S2F r04c06
+S2B r04c11 | bg=blue fg=black | prec 12, name "Trodran- / stebr" | = front S2F r04c05
+S2B r04c12 | bg=blue fg=black | prec 11, name "Province / Governor / Shtaliajtlas" | = front S2F r04c04
+S2B r04c13 | bg=blue fg=black | prec 10, name "Chienjistebr" | = front S2F r04c03
+S2B r04c14 | bg=blue fg=black | prec 9, name "Benshatl" | = front S2F r04c02
+S2B r04c15 | bg=blue fg=black | prec 8, name "Vleniziatl" | = front S2F r04c01
+S2B r05c01 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter E (rotated), word 'Overt' | = front S2F r05c15
+S2B r05c02 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter D (rotated), word 'Overt' | = front S2F r05c14
+S2B r05c03 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter C (rotated), word 'Overt' | = front S2F r05c13
+S2B r05c04 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter B (rotated), word 'Overt' | = front S2F r05c12
+S2B r05c05 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter A (rotated), word 'Overt' | = front S2F r05c11
+S2B r05c09 | bg=blue fg=black | ID only "SR 71" (no code/ref/factors) | = front S2F r05c07
+S2B r05c10 | bg=blue fg=black | ID only "SR 72" (no code/ref/factors) | = front S2F r05c06
+S2B r05c11 | bg=blue fg=black | S2 ref=S "SR 67" A-B-D=0-3-2 | = front S2F r05c05
+S2B r05c12 | bg=blue fg=black | A3 ref=S "AR 33" A-B-D=0-0-2 | = front S2F r05c04
+S2B r05c13 | bg=blue fg=black | A3 ref=S "AR 34" A-B-D=0-0-2 | = front S2F r05c03
+S2B r05c14 | bg=blue fg=black | A3 ref=S "AR 35" A-B-D=0-0-2 | = front S2F r05c02
+S2B r05c15 | bg=blue fg=black | A3 ref=S "AR 36" A-B-D=0-0-2 | = front S2F r05c01
+S2B r06c01 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter J (rotated), word 'Overt' | = front S2F r06c15
+S2B r06c02 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter I (rotated), word 'Overt' | = front S2F r06c14
+S2B r06c03 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter H (rotated), word 'Overt' | = front S2F r06c13
+S2B r06c04 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter G (rotated), word 'Overt' | = front S2F r06c12
+S2B r06c05 | bg=light blue fg=black | GUERRILLA back: boxed 'G', ID letter F (rotated), word 'Overt' | = front S2F r06c11
+S2B r06c09 | bg=blue fg=black | ID only "SR 73" (no code/ref/factors) | = front S2F r06c07
+S2B r06c10 | bg=blue fg=black | ID only "SR 74" (no code/ref/factors) | = front S2F r06c06
+S2B r06c11 | bg=blue fg=black | S2 ref=S "SR 68" A-B-D=0-3-3 | = front S2F r06c05
+S2B r06c12 | bg=blue fg=black | A3 ref=S "AR 37" A-B-D=0-0-2 | = front S2F r06c04
+S2B r06c13 | bg=blue fg=black | A3 ref=S "AR 38" A-B-D=0-0-2 | = front S2F r06c03
+S2B r06c14 | bg=blue fg=black | A3 ref=S "AR 39" A-B-D=0-0-2 | = front S2F r06c02
+S2B r06c15 | bg=blue fg=black | A3 ref=S "AR 40" A-B-D=0-0-2 | = front S2F r06c01
+All other back positions are blank (unprinted), i.e. backs of troops, fleets, warrant, blank counter, marines, 4518 bns,
+mercenaries, guerrilla-free cells and the three Guard cells noted in the front files.

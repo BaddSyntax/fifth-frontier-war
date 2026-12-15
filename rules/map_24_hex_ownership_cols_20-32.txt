@@ -1,0 +1,31 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map)
+FILE: map_24_hex_ownership_cols_20-32.txt - political ownership of every display hex, cols 20-32.
+FORMAT: per column, entries HHHHx where HHHH = hex, x = code.
+CODES: Z=Zhodani (inside Zhodani border)  I=Imperial (inside Imperial border)
+S=Sword Worlds  V=Vargr  D=Demilitarized Independent Region (inside the cream border)
+N=neither: outside every border (rules p.15: "controlled by neither player")
+E=Esalin co-dominium (hex 1408; rules p.15 special situation)
+Suffix * = hex contains a world.  Suffix p = partial hex cut by the map outline (ownership
+(inferred) from the border lines + outline; no world in any partial hex).
+METHOD: hexes grouped into regions bounded by the printed border hexsides (map_21/22) and the
+map outline; each region named by its label/capital (Cronor 0708 Z, Jewell 1510 I, Gram
+1627 S, Gireel/Uthilh/Balent V, Quar 1212 D). Every display hex appears exactly once.
+SPECIAL (rules p.15): Quar 1212 and Zircon 1514 are D on the map but count as Imperial-
+controlled for game purposes. Ownership of regions N is "neither player".
+
+col 20: 2005N 2006N 2007N 2008I* 2009I 2010I 2011I* 2012N 2013N 2014N 2015I* 2016I 2017I 2018I 2019I 2020I 2021I 2022I 2023I 2024N 2025Np
+col 21: 2105N 2106N 2107N 2108I 2109I* 2110I* 2111I 2112I 2113N 2114N 2115I* 2116I 2117I 2118I 2119I 2120I 2121I 2122I 2123I* 2124I 2125Np
+col 22: 2205N 2206I* 2207I* 2208I 2209I* 2210I* 2211I* 2212I* 2213N* 2214I* 2215I* 2216I 2217I 2218I 2219I* 2220I 2221I* 2222I 2223I 2224Ip
+col 23: 2305N 2306N 2307I* 2308I* 2309I 2310I 2311I 2312I 2313I* 2314I* 2315I 2316I* 2317I 2318I 2319I 2320I* 2321I 2322I* 2323I 2324I*
+col 24: 2405N 2406I 2407I 2408I 2409I* 2410I 2411I* 2412I 2413I 2414I 2415I* 2416I 2417I 2418I 2419I 2420I 2421I 2422I 2423I 2424Ip
+col 25: 2505N 2506I 2507I 2508I 2509I 2510I* 2511I 2512I 2513I 2514I* 2515I* 2516I* 2517I 2518I 2519I 2520I 2521I 2522I 2523I 2524I
+col 26: 2601V 2602V 2603V 2604N* 2605I* 2606I* 2607I 2608I* 2609I* 2610I 2611I* 2612I 2613I 2614I 2615I 2616I* 2617I 2618I 2619I* 2620I 2621I 2622I 2623I 2624Ip
+col 27: 2702V* 2703V* 2704V* 2705N 2706I 2707I* 2708I 2709I 2710I* 2711I 2712I* 2713I* 2714I 2715I* 2716I 2717I* 2718I* 2719I 2720I 2721I* 2722I 2723I* 2724Ip
+col 28: 2801V 2802V 2803V 2804N 2805N 2806I* 2807I 2808I 2809I* 2810I* 2811I 2812I* 2813I 2814I* 2815I* 2816I 2817I 2818I* 2819I* 2820I* 2821I* 2822I* 2823Ip
+col 29: 2911I 2912I 2913I* 2914I* 2915I 2916I* 2917I 2918I* 2919I 2920I 2921I 2922I 2923Ip
+col 30: 3011I* 3012I 3013I 3014I 3015I 3016I* 3017I* 3018I 3019I 3020I 3021I 3022Ip
+col 31: 3112I* 3113I 3114I 3115I 3116I* 3117I 3118I 3119I* 3120I* 3121I 3122Ip
+col 32: 3212I 3213I 3214I 3215I* 3216I* 3217I 3218I* 3219I 3220I 3221Ip
+
+COUNTS (all 467 display hexes, both files): D=28, E=1, I=257, N=117, S=11, V=9, Z=44
+WORLDS by code: Z=18 I=92 D=13 N=15 S=4 V=3 E=1 (total 146).

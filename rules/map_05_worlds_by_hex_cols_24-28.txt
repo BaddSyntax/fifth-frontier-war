@@ -1,0 +1,47 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 34 (game map), stellar display
+World hexes, columns 24-28 (38 worlds). One line per world hex.
+# Field key: name_style normal = mixed-case white; CAPS-high-pop = ALL-CAPS name (High Population World);
+#   red-subsector-capital = name printed in red (Subsector Capital). disc: white = no zone, amber-zone = yellow disc,
+#   red-zone = red disc. water: the stellar display has NO water coding (rules: water is shown only by the dot in the
+#   world box); value in brackets is copied from the world-box files map_11..14 for convenience. gas_giant = small dot
+#   upper right of the starport letter. bases: naval-imperial = star, scout = triangle, non-imperial-naval = diamond.
+#   Every hex number checked against the printed number AND a fitted pixel->hex transform. [?] = uncertain.
+hex | name (as printed) | name_style | starport | disc | water | gas_giant | bases | notes
+2409 | Feri | normal | B | white | not shown on display (box: yes) | no | scout
+2411 | ROUP | CAPS-high-pop | C | amber-zone | not shown on display (box: yes) | yes | scout
+2415 | Wypoc | normal | C | amber-zone | not shown on display (box: no) | yes | none
+2510 | Pscias | normal | X | red-zone | not shown on display (box: yes) | yes | none
+2514 | Yori | normal | C | white | not shown on display (box: no) | yes | none
+2515 | Djinni | normal | E | red-zone | not shown on display (box: yes) | yes | none
+2516 | Rech | normal | D | white | not shown on display (box: yes) | yes | none
+2604 | Pandrin | normal | B | white | not shown on display (box: no) | no | none
+2605 | Dentus | normal | C | white | not shown on display (box: yes) | no | scout
+2606 | Kinorb | normal | A | white | not shown on display (box: yes) | yes | none | one of two worlds named Kinorb (other is 2916); this one starport A
+2608 | Beck's World | normal | D | white | not shown on display (box: yes) | yes | none
+2609 | ENOPE | CAPS-high-pop | C | white | not shown on display (box: yes) | no | none
+2611 | Wochiers | normal | E | white | not shown on display (box: no) | yes | none
+2616 | KKirka | normal | C | white | not shown on display (box: no) | yes | none
+2619 | Quopist | normal | B | amber-zone | not shown on display (box: yes) | yes | none
+2702 | Gireel | normal | B | white | not shown on display (box: yes) | yes | non-imperial-naval
+2703 | Uthilh | normal | A | white | not shown on display (box: yes) | yes | non-imperial-naval
+2704 | Balent | normal | C | white | not shown on display (box: yes) | yes | non-imperial-naval
+2707 | Yorbund | normal | C | white | not shown on display (box: no) | no | none
+2710 | Shionthy | normal | X | red-zone | not shown on display (box: no) | yes | none | world symbol is a cluster of small RED dots (asteroid-belt style symbol), not a disc; red = Red Zone
+2712 | ALGINE | CAPS-high-pop | X | red-zone | not shown on display (box: yes) | yes | none
+2713 | Yurst | normal | E | white | not shown on display (box: no) | yes | none
+2715 | Treece | normal | D | white | not shown on display (box: yes) | no | none
+2717 | Echiste | normal | C | white | not shown on display (box: yes) | no | none
+2718 | Pirema | normal | D | white | not shown on display (box: yes) | yes | none
+2721 | Rhise | normal | C | amber-zone | not shown on display (box: no) | no | none
+2723 | Ivendo | normal | B | white | not shown on display (box: yes) | yes | naval-imperial, scout
+2806 | Heya | normal | B | white | not shown on display (box: yes) | yes | none
+2809 | Keng | normal | E | white | not shown on display (box: yes) | yes | none
+2810 | Moughas | normal | C | white | not shown on display (box: yes) | yes | none
+2812 | RETHE | CAPS-high-pop | E | white | not shown on display (box: no) | yes | none
+2814 | Inthe | normal | B | white | not shown on display (box: yes) | yes | naval-imperial, scout
+2815 | Keanou | normal | C | white | not shown on display (box: no) | yes | scout
+2818 | Tureded | normal | C | white | not shown on display (box: yes) | yes | none
+2819 | Vreibefger | normal | E | white | not shown on display (box: yes) | yes | none
+2820 | La'Belle | normal | C | white | not shown on display (box: yes) | yes | none
+2821 | Equus | normal | B | white | not shown on display (box: yes) | yes | scout
+2822 | Icetina | normal | B | white | not shown on display (box: yes) | yes | naval-imperial

@@ -1,0 +1,1 @@
+Build the main C# Windows Forms UI shell (MainForm.cs) wrapping our OpenTK map canvas. Add a top menu bar, a side panel showing selected unit details, hex inspection readouts on hover, and a turn-phase control dashboard (Next Phase, End Turn buttons). Verify with dotnet build.

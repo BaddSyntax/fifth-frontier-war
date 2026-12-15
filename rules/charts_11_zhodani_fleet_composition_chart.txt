@@ -1,0 +1,38 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 26 (landscape; header "ZHODANI FLEET COMPOSITION CHART" left, "FIFTH FRONTIER WAR" right; no printed page number)
+CHART: ZHODANI FLEET COMPOSITION CHART (includes "Sword World Fleets" and "Vargr Fleets")
+
+== WHAT THE CHART IS ==
+A player-aid sheet: a grid of large empty rectangular holding boxes, one per fleet. Each
+box shows only a printed fleet counter (top-left corner of the box); the rest of the box
+is blank space for placing that fleet's squadron counters. The chart lists NO squadrons,
+numbers or factors - only the fleet names below.
+Printing: monochrome. Black grid lines and black text; each fleet counter is a small square
+with a black outline, a black fleet symbol and black text. The redux scan is on plain
+cream/white paper. (The second-edition scan of this chart is on LIGHT BLUE paper, rotated
+90 degrees; contents identical.)
+Fleet symbols (graphics):
+  Zhodani fleets ...... [black circle containing a white three-lobed (trefoil) shape]
+  Sword World fleets .. [vertical line crossed by two horizontal bars, each bar with a
+                         small tick - a double-crossbar sword/hilt emblem]
+  Vargr fleets ........ [black eight-pointed sun-burst/star with a white centre]
+
+== ZHODANI FLEETS (3 rows x 5 columns; top-left cell is not a box - it holds the
+   heading "Zhodani Fleets:") ==
+Row | Col 1                        | Col 2        | Col 3      | Col 4        | Col 5
+1   | [heading: "Zhodani Fleets:"] | 40th Fleet   | 68th Fleet | 65th Fleet   | 67th Fleet
+2   | 47th Fleet                   | 28th Fleet   | 35th Fleet | 14th Colonial| 15th Colonial
+3   | 16th Colonial                | 17th Colonial| 1st Assault| 2nd Assault  | 3rd Assault
+
+Zhodani fleet boxes (14), as printed: 40th Fleet; 68th Fleet; 65th Fleet; 67th Fleet;
+47th Fleet; 28th Fleet; 35th Fleet; 14th Colonial; 15th Colonial; 16th Colonial;
+17th Colonial; 1st Assault; 2nd Assault; 3rd Assault.
+
+== SWORD WORLD FLEETS (heading "Sword World Fleets:", bottom left; 1 row x 2 boxes) ==
+Joyeuse Fleet | Gram Fleet
+
+== VARGR FLEETS (heading "Vargr Fleets:", bottom right; 1 row x 2 boxes) ==
+Uthith Fleet | Gireel Fleet
+
+(Spelling as printed: "Joyeuse" [the old OCR text layer misreads it as "Joyeusa"],
+ "Gram", "Uthith", "Gireel". The heading is "Sword World Fleets:" (singular "World"),
+ whereas page 21 and the colour-code key say "Sword Worlds".)

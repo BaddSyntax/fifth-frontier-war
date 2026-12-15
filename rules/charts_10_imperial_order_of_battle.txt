@@ -1,0 +1,98 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 24 (header "IMPERIAL ORDER OF BATTLE CHART" left, "FIFTH FRONTIER WAR" right; no printed page number)
+CHART: IMPERIAL ORDER OF BATTLE CHART
+
+Imperial Forces
+Imperial forces are deployed before all other units (except for Zhodani guerrillas).
+Except for specifically named units (see below), units are selected at random by type
+from the available counters. The Vargr admiral serving with the Imperium is selected at
+random from the Vargr admirals in the game.
+
+Forces Available Initially:
+  16x (all) named colonial squadrons.
+  16x (all) named colonial troops.
+   9x (all) mercenary troops.
+   8x (all) huscarle troops.
+   8x (all) marine troops.
+   8x (all) scout squadrons.
+   2x battle squadrons.
+   6x cruiser squadrons.
+   1x assault carrier squadron.
+   1x 1C-factor troop.
+   4x 10-factor troops.
+   4x 5-factor troops.
+   4x fleets.
+   4x admirals (one must be the Duke of Regina).
+   1x Vargr admiral.
+
+Required Placements: Mercenary division PSG (20-14), one 1C-factor troop, and one assault
+carrier squadron must be placed at Efate (hex 2108). Mercenary brigade SPL (10-12) must be
+placed at Ruie (hex 2213). The Duke of Regina must be placed at Regina (hex 2314). Named
+colonial units are placed in their correspondingly named locations. Troop units are placed
+on world boxes; squadrons are placed in system hexes.
+
+Discretionary Placements: Marines may be placed on any world box having an Imperial naval
+base (including Quar, hex 1212). Scout squadrons may be placed in any system having an
+Imperial scout base (including Zircon, hex 1514). Battle squadrons and cruiser squadrons
+may be placed in any system containing an Imperial naval base. Huscarles and mercenaries
+may be placed on any world box in the Imperium, or at Ruie, Quar, or Zircon. Troops may be
+placed on any world box in the Imperium.
+
+Fleets may be formed using any concentrations of squadrons, and admirals may be placed
+with any squadrons.
+
+Reinforcements: Reinforcements become available through the course of the war and are
+divided into two categories: colonial forces and Imperial forces.
+Colonial forces consist of all numbered colonial squadrons and troops. They are placed in
+the Imperial rimward forces box and are available to enter play on turn 6.
+Colonial Forces:
+  14x (all) numbered colonial squadrons.
+  14x (all) numbered colonial troops.
+Imperial forces begin becoming available on turn 10. Counters should be divided into six
+groups as indicated below. One die is rolled and the Imperial reinforcements table is
+consulted. This table indicates the number of battle squadrons, cruiser squadrons, and
+fleets which become available for placement in the Imperial reinforcements box.
+
+The six groups (printed as a 2-column list):
+  Battle Squadrons:  32x battle squadrons.
+  Cruiser Squadrons: 26x cruiser squadrons.
+  Special:           2x tanker squadrons.
+                     7x assault carrier squadrons.
+                     1x warrant.
+  Troops:            8x 5C-factor troops.
+                     5x 1C-factor troops.
+                     8x 20-factor troops.
+  Fleets:            10x fleets.
+  Admirals:          10x admirals.
+
+If a fleet becomes available, then one counter may be selected at random from the special
+group and one admiral is selected at random from the admirals group.
+On turn 2, the Imperial player automatically receives three fleets (plus the associated
+three admirals and three draws from the special group).
+
+Imperial Reinforcements
+Die Roll | Battle Squadrons | Cruiser Squadrons | Fleets
+1        | 0                | 5                 | 1
+2        | 1                | 4                 | 0
+3        | 2                | 3                 | 0
+4        | 3                | 2                 | 0
+5        | 4                | 1                 | 0
+6        | 1                | 0                 | 1
+(Note: roll 6 = Battle 1 breaks the 0-1-2-3-4 progression; printed so, and identical in
+ the second-edition scan.)
+
+Imperial Replacements (Rule 6)
+type         | Initial | Turns 6-9 | Turns 10-20 | Turns 30+
+squadron RPs | 0       | 3         | 2           | 3
+troop RPs    | 3       | 3         | 1           | 3
+(Note: column headings jump from "Turns 10-20" to "Turns 30+" - turns 21-29 are not
+ listed. Printed so, identical in the second-edition scan.)
+
+[EDITOR'S NOTES - not printed text. Fifth Frontier War Consolidated Errata (11-Mar-2011), see errata_consolidated_2011.txt, section A:
+ - Forces Available Initially: "There are six, not eight huscarle troop units." and "There are ten, not nine
+   mercenary units." (matches the countersheets: 6 huscarle battalions 1/4518-6/4518, 10 mercenary units).
+ - "The GV colonial troop unit is deployed at Garda Villa." (counter S1F r03c10, id GV, 10-10; the world is
+   printed "Garda-Vilis" on the map, hex 1522 - the errata's "Garda Villa" means this world.)
+ - Required Placements: "Efate is in hex 2109, not 2108."
+ - Reinforcements: "There are 30 battle squadrons and 20 cruiser squadrons available as reinforcements, rather
+   than 32 and 26, as indicated." (30+2 initial = 32 and 20+6 initial = 26 = the battle/cruiser counters printed.)
+ - "The entry hex for Imperial Reinforcements is 3218, not 2218." (rules_07)]

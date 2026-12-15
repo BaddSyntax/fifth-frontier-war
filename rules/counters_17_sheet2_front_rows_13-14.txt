@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 30 (countersheet 2, front)
+Rows 13-14. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S2F r13c01 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=5-2-5 | back S2B r13c15: C2 ref=S "CR 7" A-B-D=3-1-3 [front/back differ: jump 3->2]
+S2F r13c02 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=5-2-5 | back S2B r13c14: C2 ref=S "CR 6" A-B-D=3-1-3 [front/back differ: jump 3->2]
+S2F r13c03 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=5-2-5 | back S2B r13c13: C2 ref=S "CR 5" A-B-D=3-1-3 [front/back differ: jump 3->2]
+S2F r13c04 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=5-2-5 | back S2B r13c12: C2 ref=S "CR 4" A-B-D=3-1-3 [front/back differ: jump 3->2]
+S2F r13c05 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S [NO refuelling symbol printed on front; S per back (CR 3 prints the open circle) and per Consolidated Errata C.1: "The Zhodani 5-2-5 cruiser with no streamlining code is streamlined."] sil=dart A-B-D=5-2-5 | back S2B r13c11: C2 ref=S "CR 3" A-B-D=3-1-3 [front/back differ: jump 3->2]
+S2F r13c06 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-1-5 | back S2B r13c10: C2 ref=S "CR 9" A-B-D=1-0-3 [front/back differ: jump 3->2]
+S2F r13c07 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-1-5 | back S2B r13c09: C2 ref=S "CR 8" A-B-D=1-0-3 [front/back differ: jump 3->2]
+S2F r13c08 | bg=blue fg=black | Zhodani regular squadron | SQUADRON T3(tanker,jump 3) ref=P sil=tanker block A-B-D=0-0-4 | back S2B r13c08: C2 ref=P "TR 4" A-B-D=0-0-2 NOTE: back code printed 'C2' although front is T3 (alt edition identical) [front/back differ: type letter T->C, jump 3->2]
+S2F r13c09 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-6 | back S2B r13c07: C2 ref=P "CR 15" A-B-D=1-1-3 [front/back differ: jump 3->2, ref S->P]
+S2F r13c10 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-6 | back S2B r13c06: C2 ref=P "CR 14" A-B-D=1-1-3 [front/back differ: jump 3->2, ref S->P]
+S2F r13c11 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-6 | back S2B r13c05: C2 ref=P "CR 13" A-B-D=1-1-3 [front/back differ: jump 3->2, ref S->P]
+S2F r13c12 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-6 | back S2B r13c04: C2 ref=P "CR 10" A-B-D=1-1-3 [front/back differ: jump 3->2, ref S->P]
+S2F r13c13 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C5(cruiser,jump 5) ref=S sil=dart A-B-D=3-0-5 | back S2B r13c03: C4 ref=S "CR 28" A-B-D=2-0-3 [front/back differ: jump 5->4]
+S2F r13c14 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C5(cruiser,jump 5) ref=S sil=dart A-B-D=3-0-5 | back S2B r13c02: C4 ref=S "CR 27" A-B-D=2-0-3 [front/back differ: jump 5->4]
+S2F r13c15 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C5(cruiser,jump 5) ref=S sil=dart A-B-D=3-0-5 | back S2B r13c01: C4 ref=S "CR 26" A-B-D=2-0-3 [front/back differ: jump 5->4]
+
+S2F r14c01 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=2-5-7 | back S2B r14c15: C3 ref=P "CR 31" A-B-D=1-3-4 [front/back differ: jump 4->3]
+S2F r14c02 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=2-5-7 | back S2B r14c14: C3 ref=P "CR 30" A-B-D=1-3-4 [front/back differ: jump 4->3]
+S2F r14c03 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=2-5-7 | back S2B r14c13: C3 ref=P "CR 23" A-B-D=1-3-4 [front/back differ: jump 4->3]
+S2F r14c04 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=2-5-7 | back S2B r14c12: C3 ref=P "CR 21" A-B-D=1-3-4 [front/back differ: jump 4->3]
+S2F r14c05 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=2-5-7 | back S2B r14c11: C3 ref=P "CR 20" A-B-D=1-3-4 [front/back differ: jump 4->3]
+S2F r14c06 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=1-1-3 | back S2B r14c10: C3 ref=P "CR 25" A-B-D=0-0-2 [front/back differ: jump 4->3]
+S2F r14c07 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C4(cruiser,jump 4) ref=P sil=bust A-B-D=1-1-3 | back S2B r14c09: C3 ref=P "CR 24" A-B-D=0-0-2 [front/back differ: jump 4->3]
+S2F r14c08 | bg=blue fg=black | Zhodani regular squadron | SQUADRON T3(tanker,jump 3) ref=P sil=tanker block A-B-D=0-0-4 | back S2B r14c08: C2 ref=P "TR 8" A-B-D=0-0-2 NOTE: back code printed 'C2' although front is T3 (alt edition identical) [front/back differ: type letter T->C, jump 3->2]
+S2F r14c09 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-6 | back S2B r14c07: C2 ref=P "CR 19" A-B-D=1-1-3 [front/back differ: jump 3->2, ref S->P]
+S2F r14c10 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-6 | back S2B r14c06: C2 ref=P "CR 18" A-B-D=1-1-3 [front/back differ: jump 3->2, ref S->P]
+S2F r14c11 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-6 | back S2B r14c05: C2 ref=P "CR 17" A-B-D=1-1-3 [front/back differ: jump 3->2, ref S->P]
+S2F r14c12 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C3(cruiser,jump 3) ref=S sil=dart A-B-D=3-3-6 | back S2B r14c04: C2 ref=P "CR 16" A-B-D=1-1-3 [front/back differ: jump 3->2, ref S->P]
+S2F r14c13 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C5(cruiser,jump 5) ref=S sil=dart A-B-D=2-0-5 | back S2B r14c03: C4 ref=S "CR 31" A-B-D=1-0-3 [front/back differ: jump 5->4]
+S2F r14c14 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C5(cruiser,jump 5) ref=S sil=dart A-B-D=2-0-5 | back S2B r14c02: C4 ref=S "CR 30" A-B-D=1-0-3 [front/back differ: jump 5->4]
+S2F r14c15 | bg=blue fg=black | Zhodani regular squadron | SQUADRON C5(cruiser,jump 5) ref=S sil=dart A-B-D=2-0-5 | back S2B r14c01: C4 ref=S "CR 29" A-B-D=1-0-3 [front/back differ: jump 5->4]
+

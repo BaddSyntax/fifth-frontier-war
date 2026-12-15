@@ -1,0 +1,52 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page(s) 8-9 (printed page(s) 7-8)
+SECTION: 2. SEQUENCE OF PLAY
+
+2. SEQUENCE OF PLAY
+
+The game is played in turns. Each turn represents one week of time. Movement and activity within the game are simultaneous; that is to say, the players manipulate their forces at the same time during the turn. For most forces (fleets of squadrons) movement is plotted in advance, and the revelation of the moves is simultaneous. When players are allowed to move their forces without preplotting (possible in certain cases), the order of such moves is determined randomly by die roll.
+
+Sequence Within A Turn: Each turn is divided into four phases. Each phase specifically indicates the actions which can be performed by the players.
+
+1. Reinforcement Selection Phase: Reinforcements and replacements are selected and made available for play.
+
+  A. Reinforcements Step: Each player examines the reinforcement units available off map and selects those which should be moved to the various reinforcement boxes at the edge of the stellar display. The orders of battle indicate which forces.
+
+  B. Replacements Step: Replacement points may be used during this phase for reduction of casualties or the selection of replacement units. Replacement points are stated on the orders of battle.
+
+2. Movement Phase: Each player moves various forces in accordance with the proper movement rules.
+
+  A. Discretionary Movement Step: Each player rolls one die. The player with the lower number must move first in all situations allowing discretionary movement.
+
+  B. Xboat Movement Step: Admirals may be moved by xboat by both players. The player with the lower number (as rolled in step A, above) must move all admirals first, before the opposing player may move any admirals.
+
+  C. Scout Squadron Movement Step: Scout squadrons may be moved independently of fleets if so desired. Only scout squadrons which are not currently contained in fleets may be moved independently. The player with the lower number (as rolled in step A, above) must move all scout squadrons first, before the opposing player may move any scout squadrons.
+
+  D. Well-Led Fleet Movement Step: Fleets led by admirals with plotting factors of zero may be moved. The player with the lower number (as rolled in step A, above) must move all such fleets before the opposing player may move any such fleets.
+
+  E. Plotted Movement Step: All fleets which have plotted movement indicated are moved to their correct new positions for the turn.
+
+3. Combat Phase: Combat may occur in all situations where opposing forces are in the same location.
+
+  A. Black Globe Step (Optional): A fleet composed of only black globe squadrons is allowed to perform certain actions, as described in the optional rules.
+
+  B. Space Combat Step: All squadrons present in a system hex conduct space combat until one side emerges the victor.
+
+  C. Interface Combat Step: Interactions between squadrons and the other enemy forces in a hex occur.
+
+    a. System Defense Substep: Squadrons present in a system hex may engage in combat with system defense boats present in the system.
+
+    b. Surface Bombing Substep: Squadrons and system defense boats in a system may bomb enemy troops and defense battalions on the world.
+
+    c. Space-Surface Transfers Substep: Squadrons may load and unload troops at a world.
+
+  D. Surface Combat: Troop units present in a world box may engage in combat.
+
+4. Plotting and Reorganization Phase: Each player examines the forces on the map and makes any proper changes in organization among squadrons and fleets. Future moves are plotted.
+
+  A. Fleet Adjustment Step: Each player may transfer squadrons between fleets in the same hex, remove squadrons from a fleet to a system, or attach squadrons in a system to a fleet in the same hex. Admirals may also be exchanged as allowed by the rules.
+
+  B. Guerrilla Step: Guerrilla units undergo recovery and replacement of casualties, and their status as overt or covert is declared by the Zhodani player.
+
+  C. Plotting Step: Future moves are plotted for fleets as required by appropriate plotting factors.
+
+The phase structure strictly defines when the various game activities may be performed. No activity may be performed outside this sequence.

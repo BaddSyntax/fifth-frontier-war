@@ -1,0 +1,43 @@
+SOURCE: Fifth-Frontier-War-GDW-redux.pdf, PDF page 28 (countersheet 1, front)
+Rows 7-8. Grid per side: 16 rows x 15 columns (left half 7 cols + right half 8 cols on the FRONT;
+8 + 7 on the BACK). Front rXXcYY pairs with back rXX c(16-YY).
+Formats/codes: see counters_00_format_legend.txt. Second witness: alternate-edition scan (agrees unless noted).
+RECORD: <id> | bg=<background> fg=<text color> | <category> | <front contents> | back: <back id>: <back contents>
+  TROOP: size symbol(unit size), NATO type, mob (grav=bar under symbol, motorized=two wheels), id=unit ID printed
+         sideways at right, CF-TL=combat factor-tech level (bottom), elite=dot at top-left.
+  SQUADRON: code (letter=type, digit=jump) top-left, ref=refuelling circle top-right (S=open=streamlined,
+         P=half=partially, U=solid=unstreamlined), sil=silhouette shape (descriptive), A-B-D=attack-bombardment-defense.
+  ADMIRAL: prec=precedence (top-right), stars, plan=planning factor (bottom-left), tac=tactical factor (bottom-right).
+
+S1F r07c01 | bg=red fg=black | Imperial regular | TROOP size=XXXX(field army) type=infantry mob=grav id=94 CF-TL=5C-15 elite=no | back S1B r07c15: blank
+S1F r07c02 | bg=red fg=black | Imperial regular | TROOP size=XXXX(field army) type=tank mob=grav id=37 CF-TL=5C-15 elite=no | back S1B r07c14: blank
+S1F r07c03 | bg=red fg=black | Imperial regular | TROOP size=XXXX(field army) type=armored infantry mob=grav id=95 CF-TL=5C-15 elite=no | back S1B r07c13: blank [?high-res scan unclear: id last digit soft, reads 95 (could be 96)]
+S1F r07c04 | bg=red fg=black | Imperial regular | TROOP size=XXXX(field army) type=armored cavalry mob=grav id=123 CF-TL=5C-15 elite=no | back S1B r07c12: blank
+S1F r07c05 | bg=red fg=black | Imperial regular | TROOP size=XXXX(field army) type=infantry mob=grav id=357 CF-TL=5C-15 elite=no | back S1B r07c11: blank
+S1F r07c06 | bg=red fg=black | Imperial regular | TROOP size=XXXX(field army) type=infantry mob=grav id=85 CF-TL=5C-15 elite=no | back S1B r07c10: blank
+S1F r07c07 | bg=red fg=black | Imperial regular | TROOP size=XXXX(field army) type=infantry mob=grav id=921 CF-TL=5C-15 elite=no | back S1B r07c09: blank
+S1F r07c08 | bg=red fg=black | Imperial regular | TROOP size=XX(division) type=cavalry mob=grav id=2012 CF-TL=20-15 elite=no | back S1B r07c08: blank
+S1F r07c09 | bg=red fg=black | Imperial regular | TROOP size=XX(division) type=cavalry mob=grav id=2013 CF-TL=20-15 elite=no | back S1B r07c07: blank
+S1F r07c10 | bg=red fg=black | Imperial regular | TROOP size=XX(division) type=armored cavalry mob=grav id=3012 CF-TL=20-15 elite=no | back S1B r07c06: blank
+S1F r07c11 | bg=red fg=black | Imperial regular | TROOP size=XX(division) type=armored cavalry mob=grav id=3013 CF-TL=20-15 elite=no | back S1B r07c05: blank
+S1F r07c12 | bg=red fg=black | Imperial regular | TROOP size=XX(division) type=infantry mob=grav id=850 CF-TL=20-15 elite=no | back S1B r07c04: blank
+S1F r07c13 | bg=red fg=black | Imperial regular | TROOP size=XX(division) type=infantry mob=grav id=3014 CF-TL=20-14 elite=no | back S1B r07c03: blank
+S1F r07c14 | bg=red fg=black | Imperial regular | TROOP size=XX(division) type=armored infantry mob=grav id=3512 CF-TL=20-14 elite=no | back S1B r07c02: blank
+S1F r07c15 | bg=red fg=black | Imperial regular | TROOP size=XX(division) type=armored infantry mob=grav id=3513 CF-TL=20-14 elite=no | back S1B r07c01: blank
+
+S1F r08c01 | bg=red fg=black | Imperial regular | TROOP size=XXX(corps) type=tank mob=grav id=854 CF-TL=1C-15 elite=no | back S1B r08c15: blank
+S1F r08c02 | bg=red fg=black | Imperial regular | TROOP size=XXX(corps) type=infantry mob=grav id=812 CF-TL=1C-15 elite=no | back S1B r08c14: blank
+S1F r08c03 | bg=red fg=black | Imperial regular | TROOP size=XXX(corps) type=armored cavalry mob=grav id=437 CF-TL=1C-15 elite=no | back S1B r08c13: blank
+S1F r08c04 | bg=red fg=black | Imperial regular | TROOP size=XXX(corps) type=infantry mob=grav id=923 CF-TL=1C-15 elite=no | back S1B r08c12: blank
+S1F r08c05 | bg=red fg=black | Imperial regular | TROOP size=XXX(corps) type=infantry mob=grav id=1091 CF-TL=1C-14 elite=no | back S1B r08c11: blank
+S1F r08c06 | bg=red fg=black | Imperial regular | TROOP size=XXX(corps) type=infantry mob=grav id=1041 CF-TL=1C-14 elite=no | back S1B r08c10: blank
+S1F r08c07 | bg=red fg=black | Imperial regular | TROOP size=XXXX(field army) type=tank mob=grav id=851 CF-TL=5C-14 elite=no | back S1B r08c09: blank
+S1F r08c08 | bg=red fg=black | Imperial regular | TROOP size=X(brigade) type=infantry mob=grav id=85 CF-TL=10-15 elite=no | back S1B r08c08: blank
+S1F r08c09 | bg=red fg=black | Imperial regular | TROOP size=X(brigade) type=infantry mob=grav id=86 CF-TL=10-15 elite=no | back S1B r08c07: blank
+S1F r08c10 | bg=red fg=black | Imperial regular | TROOP size=X(brigade) type=infantry mob=grav id=87 CF-TL=10-15 elite=no | back S1B r08c06: blank
+S1F r08c11 | bg=red fg=black | Imperial regular | TROOP size=X(brigade) type=infantry mob=grav id=88 CF-TL=10-15 elite=no | back S1B r08c05: blank
+S1F r08c12 | bg=red fg=black | Imperial regular | TROOP size=III(regiment) type=jump troop mob=grav id=3122 CF-TL=5-15 elite=no | back S1B r08c04: blank
+S1F r08c13 | bg=red fg=black | Imperial regular | TROOP size=III(regiment) type=jump troop mob=grav id=3123 CF-TL=5-14 elite=no | back S1B r08c03: blank
+S1F r08c14 | bg=red fg=black | Imperial regular | TROOP size=III(regiment) type=jump troop mob=grav id=45 CF-TL=5-14 elite=no | back S1B r08c02: blank
+S1F r08c15 | bg=red fg=black | Imperial regular | TROOP size=III(regiment) type=tank mob=grav id=616 CF-TL=5-15 elite=no | back S1B r08c01: blank
+
